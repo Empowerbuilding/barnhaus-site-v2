@@ -451,3 +451,14 @@ body.bh-overlay-open #lb-make-it-yours{display:none!important}
 .gmore b{font-size:24px;font-weight:800;letter-spacing:-.02em}
 .gmore span{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--txt3)}
 .gmore:hover{background:rgba(184,134,11,.16);border-color:#DAA520}
+
+/* ============ BOOKING MODAL (free design session scheduler) ============ */
+#book-overlay{display:none;position:fixed;inset:0;z-index:10004;background:rgba(10,10,10,.85);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#book-overlay.active{display:flex;align-items:center;justify-content:center;padding:18px}
+#book-panel{position:relative;background:#141414;border:1px solid rgba(184,134,11,.4);border-radius:16px;width:100%;max-width:940px;height:min(88vh,800px);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+#book-iframe{width:100%;height:100%;border:0;background:#141414}
+#book-close{position:absolute;top:10px;right:12px;z-index:2;background:rgba(28,28,28,.92);border:1px solid #555;color:#fff;border-radius:50%;width:34px;height:34px;font-size:15px;cursor:pointer;line-height:1}
+.rung.bookrung{cursor:pointer;transition:background .2s,border-color .2s;outline:none}
+.rung.bookrung:hover,.rung.bookrung:focus-visible{background:rgba(218,165,32,.14)}
+.rung.bookrung:hover .t,.rung.bookrung:focus-visible .t{color:var(--gold-bright)}
+.rung.bookrung:hover .t span,.rung.bookrung:focus-visible .t span{color:var(--txt2)}

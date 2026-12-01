@@ -121,6 +121,10 @@
             <div class="t">Modify This Plan<span>AI-guided, designer-reviewed — talk it through with our concierge &rarr;</span></div>
             <div class="p">from $500 &rarr;</div>
           </div>
+          <div class="rung bookrung" onclick="openBookModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openBookModal()" title="Talk it through with our design team — free 30-minute session">
+            <div class="t">Book a Free Design Session<span>Not sure yet? Talk it through with our design team &rarr;</span></div>
+            <div class="p">Free &rarr;</div>
+          </div>
           <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
           <a class="txtlink" href="#" onclick="openModModal(); return false;">Need modifications? &rarr;</a>
           <a class="calc-cta" href="#" onclick="return openCalcModal()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h8M8 18h4"/></svg><span>Estimate your build cost — free tool</span><b class="arr">&rarr;</b></a>
@@ -395,6 +399,59 @@ document.querySelectorAll('.player').forEach(function(p){
     <iframe id="calc-iframe" src="" title="Barnhaus Design Concierge" allow="camera; microphone"></iframe>
   </div>
 </div>
+
+<div id="book-overlay">
+  <div id="book-panel">
+    <button id="book-close" onclick="closeBookModal()" aria-label="Close">✕</button>
+    <iframe id="book-iframe" src="" title="Schedule a Free Design Session" allow="payment"></iframe>
+  </div>
+</div>
+<script>
+(function(){
+  var BOOKING_URL = 'https://crm.empowerbuilding.ai/book/30-minute-consultation';
+  var PLAN_SLUG = 'highland', PLAN_NAME = 'Highland';
+  /* attribution passthrough — mirrors site MeetingsEmbed (fbclid/UTMs persisted, fbp/fbc from cookies) */
+  try{
+    var qp = new URLSearchParams(location.search);
+    if (qp.get('fbclid')) localStorage.setItem('bh_fbclid', qp.get('fbclid'));
+    ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){
+      if (qp.get(k)) sessionStorage.setItem('bh_'+k, qp.get(k));
+    });
+  }catch(e){}
+  window.openBookModal = function(source){
+    var u = new URL(BOOKING_URL);
+    try{
+      var qp = new URLSearchParams(location.search);
+      var fb = qp.get('fbclid') || localStorage.getItem('bh_fbclid');
+      if (fb) u.searchParams.set('fbclid', fb);
+      var fbpm = document.cookie.match(/_fbp=([^;]+)/); if (fbpm) u.searchParams.set('fbp', fbpm[1]);
+      var fbcm = document.cookie.match(/_fbc=([^;]+)/); if (fbcm) u.searchParams.set('fbc', fbcm[1]);
+      ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){
+        var v = qp.get(k) || sessionStorage.getItem('bh_'+k);
+        if (v) u.searchParams.set(k, v);
+      });
+    }catch(e){}
+    u.searchParams.set('source', source || ('plan_' + PLAN_SLUG));
+    if (PLAN_NAME) u.searchParams.set('plan', PLAN_NAME);
+    document.getElementById('book-iframe').src = u.toString();
+    document.getElementById('book-overlay').classList.add('active');
+    document.body.style.overflow = 'hidden';
+    return false;
+  };
+  window.closeBookModal = function(){
+    document.getElementById('book-overlay').classList.remove('active');
+    document.body.style.overflow = '';
+    document.getElementById('book-iframe').src = '';
+  };
+  document.getElementById('book-overlay').addEventListener('click', function(e){
+    if (e.target === this) closeBookModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeBookModal();
+  });
+})();
+</script>
+
 
 
 <script>

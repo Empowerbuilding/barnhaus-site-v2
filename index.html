@@ -30,7 +30,7 @@
         </div>
         <div class="nav-cta">
           <a class="btn-outline-dark" href="/project-planner/">Project Planner</a>
-          <a class="btn-gold" href="https://barnhaussteelbuilders.com/contact">Get Started</a>
+          <a class="btn-gold" href="#" onclick="return openBookModal('catalog_nav')">Get Started</a>
         </div>
       </div>
       <div class="mobile-menu" id="mmenu">
@@ -39,7 +39,7 @@
         <a href="/" class="active">Plan Catalog</a>
         <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
         <a href="/project-planner/">Project Planner</a>
-        <a href="https://barnhaussteelbuilders.com/contact">Get Started</a>
+        <a href="#" onclick="return openBookModal('catalog_nav')">Get Started</a>
       </div>
     </div>
   </div>
@@ -1315,5 +1315,58 @@ lb.addEventListener('click', function(){ lb.classList.remove('open'); });
   });
 })();
 </script>
+
+<div id="book-overlay">
+  <div id="book-panel">
+    <button id="book-close" onclick="closeBookModal()" aria-label="Close">✕</button>
+    <iframe id="book-iframe" src="" title="Schedule a Free Design Session" allow="payment"></iframe>
+  </div>
+</div>
+<script>
+(function(){
+  var BOOKING_URL = 'https://crm.empowerbuilding.ai/book/30-minute-consultation';
+  var PLAN_SLUG = 'catalog', PLAN_NAME = '';
+  /* attribution passthrough — mirrors site MeetingsEmbed (fbclid/UTMs persisted, fbp/fbc from cookies) */
+  try{
+    var qp = new URLSearchParams(location.search);
+    if (qp.get('fbclid')) localStorage.setItem('bh_fbclid', qp.get('fbclid'));
+    ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){
+      if (qp.get(k)) sessionStorage.setItem('bh_'+k, qp.get(k));
+    });
+  }catch(e){}
+  window.openBookModal = function(source){
+    var u = new URL(BOOKING_URL);
+    try{
+      var qp = new URLSearchParams(location.search);
+      var fb = qp.get('fbclid') || localStorage.getItem('bh_fbclid');
+      if (fb) u.searchParams.set('fbclid', fb);
+      var fbpm = document.cookie.match(/_fbp=([^;]+)/); if (fbpm) u.searchParams.set('fbp', fbpm[1]);
+      var fbcm = document.cookie.match(/_fbc=([^;]+)/); if (fbcm) u.searchParams.set('fbc', fbcm[1]);
+      ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){
+        var v = qp.get(k) || sessionStorage.getItem('bh_'+k);
+        if (v) u.searchParams.set(k, v);
+      });
+    }catch(e){}
+    u.searchParams.set('source', source || ('plan_' + PLAN_SLUG));
+    if (PLAN_NAME) u.searchParams.set('plan', PLAN_NAME);
+    document.getElementById('book-iframe').src = u.toString();
+    document.getElementById('book-overlay').classList.add('active');
+    document.body.style.overflow = 'hidden';
+    return false;
+  };
+  window.closeBookModal = function(){
+    document.getElementById('book-overlay').classList.remove('active');
+    document.body.style.overflow = '';
+    document.getElementById('book-iframe').src = '';
+  };
+  document.getElementById('book-overlay').addEventListener('click', function(e){
+    if (e.target === this) closeBookModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeBookModal();
+  });
+})();
+</script>
+
 </body>
 </html>
