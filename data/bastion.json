@@ -1,0 +1,27 @@
+{
+ "name": "The Bastion",
+ "slug": "bastion",
+ "style": "Modern Ranch",
+ "filter_style": "modern",
+ "feats": [
+  "Modern Ranch",
+  "En-Suite Bedrooms",
+  "Single Story",
+  "Steel Frame"
+ ],
+ "video": "yt:edW7202Npu0",
+ "handle": "the-bastion",
+ "variants": [
+  {
+   "title": "PDF Study Set (Not for Construction)",
+   "price": "99.00",
+   "vid": 46265658310713
+  },
+  {
+   "title": "PDF Construction Set",
+   "price": "2200.00",
+   "vid": 46265671581753
+  }
+ ],
+ "gallery_count": 12
+}

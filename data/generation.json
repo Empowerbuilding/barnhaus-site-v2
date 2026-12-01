@@ -1,0 +1,28 @@
+{
+ "name": "The Generation",
+ "slug": "generation",
+ "style": "Multi-Generational Barndominium",
+ "filter_style": "modern",
+ "feats": [
+  "Multi-Generational",
+  "Luxury Home",
+  "Home Office",
+  "Home Gym",
+  "Steel Frame"
+ ],
+ "video": "yt:BNKBv_dlFdA",
+ "handle": "the-generation-modern-steel-barndominium-plan",
+ "variants": [
+  {
+   "title": "PDF Study Set (Not for Construction)",
+   "price": "99.00",
+   "vid": 45671681392697
+  },
+  {
+   "title": "PDF Construction Set",
+   "price": "2200.00",
+   "vid": 45671681359929
+  }
+ ],
+ "gallery_count": 12
+}
