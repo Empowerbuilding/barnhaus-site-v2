@@ -109,13 +109,13 @@
           </div><div class="rung">
             <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
             <div class="p">$2,200</div>
-          </div><div class="rung custom modrung" onclick="openCalcModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openCalcModal()" title="Talk through your modifications with the Design Concierge">
+          </div><div class="rung custom modrung" onclick="openModModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openModModal()" title="Talk through your modifications with the Design Concierge">
             <div class="t">Modify This Plan<span>AI-guided, designer-reviewed — talk it through with our concierge &rarr;</span></div>
             <div class="p">from $500 &rarr;</div>
           </div>
           <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com/cart/45795391799353:1">Buy Study Set — $99</a>
           <a class="btn-outline-dark card-btn" href="https://store.barnhaussteelbuilders.com/cart/45795391832121:1">Buy Construction Set — $2,200</a>
-          <a class="txtlink" href="#" onclick="return openCustomizeFlow()">Customize free &rarr;</a>
+          <a class="txtlink" href="#" onclick="openModModal(); return false;">Need modifications? &rarr;</a>
           <a class="calc-cta" href="#" onclick="return openCalcModal()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h8M8 18h4"/></svg><span>Estimate your build cost — free tool</span><b class="arr">&rarr;</b></a>
           <div class="trust">
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
@@ -391,7 +391,7 @@ document.querySelectorAll('.player').forEach(function(p){
 
 <div id="calc-overlay">
   <div id="calc-panel">
-    <button id="calc-close" onclick="closeCalcModal()" aria-label="Close">✕</button>
+    <button id="calc-close" onclick="closeModModal()" aria-label="Close">✕</button>
     <iframe id="calc-iframe" src="" title="Barnhaus Design Concierge" allow="camera; microphone"></iframe>
   </div>
 </div>
@@ -705,7 +705,7 @@ document.querySelectorAll('.player').forEach(function(p){
 
   // Design Concierge calculator overlay (same widget as store product pages)
   var calcLoaded = false;
-  window.openCalcModal = function() {
+  window.openModModal = function() {
     var ifr = document.getElementById('calc-iframe');
     if (!calcLoaded) {
       ifr.src = CONCIERGE_BASE + '?mode=widget&handle=' + encodeURIComponent(PRODUCT_HANDLE);
@@ -716,19 +716,19 @@ document.querySelectorAll('.player').forEach(function(p){
     document.body.classList.add('bh-overlay-open');
     return false;
   };
-  window.closeCalcModal = function() {
+  window.closeModModal = function() {
     document.getElementById('calc-overlay').classList.remove('active');
     document.body.style.overflow = '';
     document.body.classList.remove('bh-overlay-open');
   };
   document.getElementById('calc-overlay').addEventListener('click', function(e) {
-    if (e.target === this) closeCalcModal();
+    if (e.target === this) closeModModal();
   });
   window.addEventListener('message', function(e) {
-    if (e && e.data && e.data.type === 'modConciergeClose') closeCalcModal();
+    if (e && e.data && e.data.type === 'modConciergeClose') closeModModal();
   });
   document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') { closeCalcModal(); closeGateModal(); }
+    if (e.key === 'Escape') { closeModModal(); closeGateModal(); }
   });
 
   if (userEmail) {
@@ -765,5 +765,8 @@ document.querySelectorAll('.player').forEach(function(p){
   }
 })();
 </script>
+<script>window.BH_CALC_PLAN = {key: "the-titan-luxury-modern-steel-barndominium-plan-with-shop", title: "The Titan"};</script>
+<script src="/assets/floor-plans-data.js?v=1"></script>
+<script src="/assets/calculator.js?v=1"></script>
 </body>
 </html>
