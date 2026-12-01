@@ -57,11 +57,13 @@ var CALC_MODAL_HTML = "<div id=\"calc-modal\" style=\"display:none; position:fix
           wrap.innerHTML = CALC_MODAL_HTML;
           document.body.appendChild(wrap.firstElementChild);
           var sel = document.getElementById('calc-location');
-          CALC_CITIES.forEach(function(c){
-            var o = document.createElement('option');
-            o.value = c.id; o.text = c.name;
-            sel.appendChild(o);
-          });
+          if (sel && !sel.options.length){
+            CALC_CITIES.forEach(function(c){
+              var o = document.createElement('option');
+              o.value = c.id; o.text = c.name;
+              sel.appendChild(o);
+            });
+          }
           var key = (window.BH_CALC_PLAN && window.BH_CALC_PLAN.key) || '';
           var planTitle = (window.BH_CALC_PLAN && window.BH_CALC_PLAN.title) || 'Your Plan';
           document.getElementById('calc-plan-name').textContent = planTitle;
