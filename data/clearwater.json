@@ -1,0 +1,403 @@
+{
+ "schema_version": "barnhaus.catalog_shopify_data.v1",
+ "plan_name": "Clearwater",
+ "slug": "clearwater",
+ "plan_code": "BH-CLW-2526",
+ "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Clearwater\\Clearwater.rvt",
+ "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Clearwater\\Clearwater - Marketing Test.rvt",
+ "stories": 1,
+ "archetype": "Single-Story Modern Clerestory Multi-Generational Residence w/ Private In-Law Living & Kitchenette Wing, Home Gym, 2-Car Garage + 2-Car EV Carport & 40'x17' Vaulted Rear Patio",
+ "sqft_breakdown": {
+  "living_sqft_total": 2526,
+  "level1_living_sqft": 2526,
+  "level2_living_sqft": 0,
+  "enclosed_storage_sqft": 0,
+  "total_enclosed_sqft": 3120,
+  "porch_and_deck_sqft": 488,
+  "covered_carport_sqft": 544,
+  "garage_enclosed_sqft": 594,
+  "ground_footprint_under_roof_sqft": 4152,
+  "total_under_roof_sqft": 4152
+ },
+ "program_counts": {
+  "bedrooms": 3,
+  "bedrooms_note": "Vaulted West-Wing Primary Suite + East Multi-Gen En-Suite Bedroom 2 + Bedroom 3 Suite (plus Private Home Gym / Optional 4th Flex Room & Full In-Law Living Room)",
+  "full_bathrooms": 3,
+  "half_bathrooms": 1,
+  "bathrooms_display": "3.5 Bathrooms (Primary Spa Bath w/ Soaking Tub & Rain Shower + ADA Curbless En-Suite Bath 2 + Full Bath 3 + Guest Powder Bath)",
+  "garage_bays": 4,
+  "garage_bays_note": "2-Car Vaulted Enclosed Garage (594 SF) + 2-Car Cantilevered Vaulted Carport w/ EV Charger (544 SF)",
+  "window_count": 44,
+  "door_count": 26,
+  "lighting_fixture_count": 104,
+  "casework_element_count": 46,
+  "plumbing_fixture_count": 18
+ },
+ "envelope_dimensions": {
+  "overall_footprint_display": "82'-0\" x 94'-2\"",
+  "overall_footprint_with_eaves_note": "82'-0\" x 94'-2\" structural under-roof slab (85'-0\" x 94'-5\" overall w/ roof overhangs)",
+  "overall_width_ft": 82.0,
+  "overall_depth_ft": 94.17,
+  "ridge_height_display": "17'-2\"",
+  "ridge_height_ft": 17.17,
+  "levels": [
+   {
+    "id": 722610,
+    "name": "Level 1.0",
+    "elevation": 0.0
+   },
+   {
+    "id": 723660,
+    "name": "Level 2.0",
+    "elevation": 10.0
+   },
+   {
+    "id": 724245,
+    "name": "Level 3.0",
+    "elevation": 20.0
+   }
+  ]
+ },
+ "architectural_features": {
+  "structural_system": "Barnhaus Hybrid Structural Steel + Single-Slope Standing-Seam Metal Shed Roofs + Smooth Stucco & Charcoal Stone Accents",
+  "soaring_clerestory_great_room_and_chefs_kitchen": true,
+  "private_multigenerational_inlaw_living_and_full_kitchenette": true,
+  "ada_friendly_curbless_ensuite_bathroom": true,
+  "dedicated_home_gym_fitness_studio": true,
+  "primary_suite_with_vaulted_ceiling_and_spa_bath": true,
+  "two_car_enclosed_garage_plus_two_car_ev_carport": true,
+  "vaulted_40x17_covered_rear_entertaining_patio": true,
+  "angled_walk_in_pantry_and_mudroom_laundry_hub": true
+ },
+ "shopify_tags": [
+  "Modern Shed Roof",
+  "Multi-Generational",
+  "In-Law Suite",
+  "Single Story",
+  "3 Bedrooms",
+  "3.5 Bathrooms",
+  "Home Gym",
+  "2-Car Garage",
+  "Carport",
+  "EV Charger",
+  "Clerestory Windows",
+  "Barnhaus Hybrid Steel",
+  "2500-3000 Sq Ft"
+ ],
+ "shopify_metafields": [
+  {
+   "namespace": "barnhaus",
+   "key": "living_sqft",
+   "value": "2526",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "level1_living_sqft",
+   "value": "2526",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "level2_living_sqft",
+   "value": "0",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "porch_carport_sqft",
+   "value": "1032",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "garage_sqft",
+   "value": "594",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "total_under_roof_sqft",
+   "value": "4152",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bedrooms",
+   "value": "3",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bathrooms",
+   "value": "3.5",
+   "type": "number_decimal"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "footprint",
+   "value": "82'-0\" x 94'-2\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "ridge_height",
+   "value": "17'-2\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "hero_video_reel_url",
+   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_FullHouse_Marketing_Enscape_v1.mp4",
+   "type": "url"
+  }
+ ],
+ "pricing_inputs": {
+  "study_set_pdf_usd": 2500.0,
+  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+  "full_engineered_steel_cd_total_usd": 7578.0,
+  "variants": [
+   {
+    "option1": "Architectural Study Set (PDF)",
+    "price": "2500.00",
+    "sku": "BH-CLEARWATER-STUDY-V1",
+    "requires_shipping": false
+   },
+   {
+    "option1": "Full Engineered Steel CD Package",
+    "price": "7578.00",
+    "sku": "BH-CLEARWATER-FULLCD-V1",
+    "requires_shipping": false
+   }
+  ]
+ },
+ "room_schedule": [
+  {
+   "number": "44",
+   "name": "Vaulted Clerestory Great Room, Dining & Chef's Kitchen (w/ Waterfall Island)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 579.4,
+   "approx_clear_dims_ft": "29.0' x 20.0'"
+  },
+  {
+   "number": "38",
+   "name": "Vaulted West-Wing Primary Bedroom Suite",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 240.9,
+   "approx_clear_dims_ft": "16.0' x 15.1'"
+  },
+  {
+   "number": "39",
+   "name": "Primary Walk-In Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 92.2,
+   "approx_clear_dims_ft": "10.9' x 8.6'"
+  },
+  {
+   "number": "66",
+   "name": "Primary Spa Bathroom (w/ Freestanding Tub, Walk-In Rain Shower & Dual Vanities)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 128.6,
+   "approx_clear_dims_ft": "12.6' x 13.6'"
+  },
+  {
+   "number": "65",
+   "name": "Primary Spa Bath Private Water Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 21.0,
+   "approx_clear_dims_ft": "5.6' x 5.1'"
+  },
+  {
+   "number": "61",
+   "name": "Private Home Gym / Fitness Studio",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 84.2,
+   "approx_clear_dims_ft": "10.0' x 10.2'"
+  },
+  {
+   "number": "41",
+   "name": "Primary Wing Vestibule",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 20.9,
+   "approx_clear_dims_ft": "4.7' x 4.5'"
+  },
+  {
+   "number": "43",
+   "name": "Guest Powder Bath (Half Bath)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 27.4,
+   "approx_clear_dims_ft": "5.5' x 5.0'"
+  },
+  {
+   "number": "57",
+   "name": "East Multi-Generational / In-Law Living Room & Full Secondary Kitchenette",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 308.4,
+   "approx_clear_dims_ft": "25.8' x 12.4'"
+  },
+  {
+   "number": "45",
+   "name": "Bedroom 2 En-Suite (Multi-Gen / Accessible Suite)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 165.4,
+   "approx_clear_dims_ft": "12.8' x 12.9'"
+  },
+  {
+   "number": "46",
+   "name": "Bedroom 2 ADA-Friendly Curbless En-Suite Full Bathroom",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 62.9,
+   "approx_clear_dims_ft": "6.8' x 9.4'"
+  },
+  {
+   "number": "47",
+   "name": "Bedroom 2 Walk-In Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 42.7,
+   "approx_clear_dims_ft": "6.8' x 6.3'"
+  },
+  {
+   "number": "60",
+   "name": "Bedroom 3 Suite",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 144.5,
+   "approx_clear_dims_ft": "14.6' x 12.3'"
+  },
+  {
+   "number": "59",
+   "name": "Full Bathroom 3 (w/ Walk-In Shower)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 53.2,
+   "approx_clear_dims_ft": "10.3' x 5.2'"
+  },
+  {
+   "number": "52",
+   "name": "Bedroom 3 Reach-In Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 15.6,
+   "approx_clear_dims_ft": "2.1' x 7.7'"
+  },
+  {
+   "number": "58",
+   "name": "East Suite Gallery Hall",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 70.9,
+   "approx_clear_dims_ft": "18.9' x 3.8'"
+  },
+  {
+   "number": "53",
+   "name": "Walk-In Pantry, Angled Mudroom & Drop Zone",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 139.7,
+   "approx_clear_dims_ft": "14.6' x 12.3'"
+  },
+  {
+   "number": "68",
+   "name": "Laundry Washer / Dryer Alcove",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 17.2,
+   "approx_clear_dims_ft": "2.9' x 6.0'"
+  },
+  {
+   "number": "54",
+   "name": "Vaulted 2-Car Enclosed Garage",
+   "zone_type": "garage_enclosed",
+   "level": "Level 1.0",
+   "area_sqft": 593.8,
+   "approx_clear_dims_ft": "23.8' x 25.0'"
+  },
+  {
+   "number": "69",
+   "name": "Cantilevered Vaulted 2-Car Carport (w/ Dedicated EV Charger)",
+   "zone_type": "covered_carport",
+   "level": "Level 1.0",
+   "area_sqft": 544.3,
+   "approx_clear_dims_ft": "24.8' x 21.9'"
+  },
+  {
+   "number": "55",
+   "name": "Covered Front Entry Patio",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 31.6,
+   "approx_clear_dims_ft": "8.0' x 3.9'"
+  },
+  {
+   "number": "56",
+   "name": "Vaulted Covered Rear Entertaining Patio",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 456.4,
+   "approx_clear_dims_ft": "40.1' x 17.3'"
+  }
+ ],
+ "plan_zone_labels": [
+  "Vaulted Clerestory Great Room, Dining & Chef's Kitchen (29'x20')",
+  "West-Wing Vaulted Primary Suite (16'x15') & Walk-In Closet (11'x9')",
+  "Primary Spa Bath w/ Soaking Tub, Rain Shower & Dual Vanities (13'x14')",
+  "Private Home Gym / Fitness Studio (10'x10') & Guest Powder Bath",
+  "East Multi-Generational Living Room & Full In-Law Kitchenette (26'x12.4')",
+  "Bedroom 2 En-Suite (13'x13') w/ ADA Curbless Bath & Walk-In Closet",
+  "Bedroom 3 Suite (14.6'x12.3') & Full Bath 3",
+  "Walk-In Pantry, Angled Mudroom & Laundry Hub (14.6'x12.3')",
+  "Vaulted 2-Car Enclosed Garage (24'x25')",
+  "Cantilevered Vaulted 2-Car Carport w/ EV Charger (25'x22')",
+  "40'x17' Vaulted Covered Rear Patio & Covered Front Entry Porch"
+ ],
+ "media_assets": {
+  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_FullHouse_Marketing_Enscape_v1.mp4",
+  "raw_walkthrough_money_shots_v1_wide": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/bases/Clearwater_Base_01_Exterior_Front_SouthWest_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/bases/Clearwater_Base_02_Exterior_Front_South_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/bases/Clearwater_Base_03_Exterior_Carport_and_SouthEast_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/bases/Clearwater_Base_04_Exterior_Rear_North_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/bases/Clearwater_Base_05_Exterior_Rear_Twilight_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/bases/Clearwater_Base_06_Vaulted_Rear_Covered_Patio.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/bases/Clearwater_Base_07_Vaulted_Clerestory_Great_Room.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/bases/Clearwater_Base_08_Chefs_Kitchen_and_Dining_Sweep.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/bases/Clearwater_Base_09_Chefs_Kitchen_Waterfall_Island.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/bases/Clearwater_Base_10_Primary_Bedroom_Clerestory_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/bases/Clearwater_Base_11_Primary_Spa_Bathroom.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/bases/Clearwater_Base_12_MultiGen_InLaw_Living_and_Kitchenette.png"
+  ],
+  "enhanced_standalone_money_shots": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Enhanced_01_Exterior_Front_SouthWest_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Enhanced_02_Exterior_Front_South_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Enhanced_03_Exterior_Carport_and_SouthEast_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Enhanced_04_Exterior_Rear_North_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Enhanced_05_Exterior_Rear_Twilight_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Enhanced_06_Vaulted_Rear_Covered_Patio.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Enhanced_07_Vaulted_Clerestory_Great_Room.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Enhanced_08_Chefs_Kitchen_and_Dining_Sweep.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Enhanced_09_Chefs_Kitchen_Waterfall_Island.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Enhanced_10_Primary_Bedroom_Clerestory_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Enhanced_11_Primary_Spa_Bathroom.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Enhanced_12_MultiGen_InLaw_Living_and_Kitchenette.png"
+  ],
+  "floorplans": [
+   {
+    "level": "Level 1",
+    "living_sqft": 2526,
+    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_Floor_Plan_Level_1.png"
+   }
+  ]
+ }
+}

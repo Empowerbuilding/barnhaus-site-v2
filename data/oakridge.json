@@ -1,0 +1,366 @@
+{
+ "schema_version": "barnhaus.catalog_shopify_data.v1",
+ "plan_name": "Oakridge",
+ "slug": "oakridge",
+ "plan_code": "BH-OAK-2511",
+ "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Oakridge\\Oakridge.rvt",
+ "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Oakridge\\Oakridge - Marketing Test.rvt",
+ "stories": 1,
+ "archetype": "Single-Story Modern Steel-and-Stone Ranch Barndominium w/ Cut-Limestone Center Entry Gable, Cedar Heavy-Timber King-Post Trusses, Vaulted Fireplace Great Room, Chef's Island Kitchen & Walk-In Pantry, 3 Bedrooms + Dedicated Flex/Study, 3.5 Baths, 76'x20' T-Shaped Covered Rear Patio & Massive 35'x49' (1,813 SF) 3-Car Side-Entry Collector Garage",
+ "sqft_breakdown": {
+  "living_sqft_total": 2511,
+  "level1_living_sqft": 2511,
+  "level2_living_sqft": 0,
+  "net_interior_room_sum_sqft": 2193,
+  "garage_enclosed_sqft": 1813,
+  "total_enclosed_sqft": 4324,
+  "porch_and_deck_sqft": 1146,
+  "front_covered_porch_sqft": 137,
+  "rear_covered_outdoor_kitchen_porch_sqft": 1009,
+  "covered_carport_sqft": 0,
+  "ground_footprint_under_roof_sqft": 5470,
+  "total_under_roof_sqft": 5470
+ },
+ "program_counts": {
+  "bedrooms": 3,
+  "bedrooms_note": "3 Bedrooms + Dedicated 11'x14' Front Flex Room / Home Office / Optional 4th Bedroom (14'x16' Primary Suite w/ His & Hers Walk-In Closet & 15'x11' Spa Bath + 11'x12' En-Suite Guest Bed + 14'x12' Guest Bed + 11'x14' Flex/Study)",
+  "full_bathrooms": 3,
+  "half_bathrooms": 1,
+  "bathrooms_display": "3.5 Bathrooms (Primary Spa Bath w/ Dual Vanities, Soaking Tub, Frameless Shower & Private WC + West Guest En-Suite Full Bath + East Dual-Sink Full Suite Bath + Guest Powder Bath)",
+  "garage_bays": 3,
+  "garage_bays_note": "1,813 SF Gross / 1,699 SF Clear (35'x49') Oversized 3-Car Side-Entry Collector Garage & Workshop Bay w/ Three Cedar Wood-Grain Overhead Doors & Dual 50A EV Chargers",
+  "window_count": 13,
+  "door_count": 29,
+  "lighting_fixture_count": 135,
+  "casework_element_count": 56,
+  "plumbing_fixture_count": 22
+ },
+ "envelope_dimensions": {
+  "overall_footprint_display": "106'-9\" x 50'-8\"",
+  "overall_footprint_with_eaves_note": "106'-9\" x 50'-8\" structural wall & stone wainscot envelope (109'-4\" x 72'-2\" overall roof overhang & covered front/rear porch envelope)",
+  "overall_width_ft": 106.71,
+  "overall_depth_ft": 50.67,
+  "ridge_height_display": "21'-11\"",
+  "ridge_height_ft": 21.88,
+  "levels": [
+   {
+    "id": 722610,
+    "name": "Level 1.0",
+    "elevation": 0.0
+   }
+  ]
+ },
+ "architectural_features": {
+  "structural_system": "Barnhaus Engineered Structural Steel Framing + Matte Charcoal-Black Vertical Corrugated Steel Siding, Natural Gray-Taupe Cut Fieldstone/Limestone Center Entry Gable & 3-ft Perimeter Wainscot, Warm Cedar Heavy-Timber King-Post Gable Trusses & Matte Charcoal-Black Standing-Seam Metal Roof",
+  "vaulted_open_concept_great_room_with_stone_fireplace_and_12ft_sliding_glass_wall": true,
+  "chefs_center_island_kitchen_with_13x5_walk_in_prep_pantry": true,
+  "split_bedroom_wing_privacy_with_primary_retreat_soaking_tub_and_frameless_shower": true,
+  "dedicated_11x14_front_flex_study_plus_two_secondary_suites_and_powder_room": true,
+  "massive_35x49_1813sf_side_entry_3_car_collector_garage_and_workshop_with_ev_chargers": true,
+  "expansive_76x20_t_shaped_vaulted_covered_rear_outdoor_living_pavilion": true
+ },
+ "shopify_tags": [
+  "Single Story",
+  "Modern Ranch",
+  "Barndominium",
+  "Steel and Stone",
+  "3 Bedrooms",
+  "Flex Room",
+  "Home Office",
+  "3.5 Bathrooms",
+  "3 Car Garage",
+  "Oversized Shop Garage",
+  "Side Entry Garage",
+  "Walk-In Pantry",
+  "Vaulted Great Room",
+  "2500+ Sq Ft Living",
+  "5000+ Sq Ft Under Roof"
+ ],
+ "shopify_metafields": [
+  {
+   "namespace": "barnhaus",
+   "key": "living_sqft",
+   "value": "2511",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "level1_living_sqft",
+   "value": "2511",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "level2_living_sqft",
+   "value": "0",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "porch_carport_sqft",
+   "value": "1146",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "garage_sqft",
+   "value": "1813",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "total_under_roof_sqft",
+   "value": "5470",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bedrooms",
+   "value": "3",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bathrooms",
+   "value": "3.5",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "footprint",
+   "value": "106'-9\" x 50'-8\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "ridge_height",
+   "value": "21'-11\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "hero_video_reel_url",
+   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_FullHouse_Marketing_Enscape_v1.mp4",
+   "type": "url"
+  }
+ ],
+ "pricing_inputs": {
+  "study_set_pdf_usd": 2500.0,
+  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+  "full_engineered_steel_cd_total_usd": 7533.0,
+  "variants": [
+   {
+    "option1": "Architectural Study Set (PDF)",
+    "price": "2500.00",
+    "sku": "BH-OAKRIDGE-STUDY-V1",
+    "requires_shipping": false
+   },
+   {
+    "option1": "Full Engineered Steel CD Package",
+    "price": "7533.00",
+    "sku": "BH-OAKRIDGE-FULLCD-V1",
+    "requires_shipping": false
+   }
+  ]
+ },
+ "room_schedule": [
+  {
+   "number": "101",
+   "name": "Primary King Bedroom Retreat",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 213.8,
+   "approx_clear_dims_ft": "13.9' x 15.9'"
+  },
+  {
+   "number": "102",
+   "name": "His & Hers Primary Walk-In Dressing Closet w/ Custom Built-Ins",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 82.7,
+   "approx_clear_dims_ft": "13.9' x 6.1'"
+  },
+  {
+   "number": "103",
+   "name": "Primary En-Suite Spa Bathroom (Dual Vanities, Freestanding Soaking Tub, Frameless Shower & Private WC)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 150.7,
+   "approx_clear_dims_ft": "15.4' x 10.8'"
+  },
+  {
+   "number": "104",
+   "name": "Private Primary Suite Vestibule / Lobby",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 14.4,
+   "approx_clear_dims_ft": "3.9' x 3.7'"
+  },
+  {
+   "number": "105",
+   "name": "Vaulted Great Room, Stone Fireplace Lounge, Dining & Chef's Center-Island Kitchen",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 737.2,
+   "approx_clear_dims_ft": "39.5' x 21.5'"
+  },
+  {
+   "number": "107",
+   "name": "Walk-In Chef's Prep Pantry w/ Built-In Shelving & Countertops",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 64.8,
+   "approx_clear_dims_ft": "12.7' x 5.1'"
+  },
+  {
+   "number": "108",
+   "name": "West Front Guest Bedroom (Bed 3 on Plan) w/ En-Suite Access",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 132.1,
+   "approx_clear_dims_ft": "11.1' x 11.9'"
+  },
+  {
+   "number": "109",
+   "name": "West Guest Walk-In Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 38.1,
+   "approx_clear_dims_ft": "8.2' x 5.2'"
+  },
+  {
+   "number": "110",
+   "name": "West En-Suite Full Bathroom (Bath 3 on Plan) w/ Walk-In Shower",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 59.2,
+   "approx_clear_dims_ft": "9.7' x 6.2'"
+  },
+  {
+   "number": "111",
+   "name": "Vaulted Double-Door Entry Foyer",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 100.3,
+   "approx_clear_dims_ft": "8.4' x 11.9'"
+  },
+  {
+   "number": "112A",
+   "name": "East Front Bedroom (Bed 2 on Plan)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 163.4,
+   "approx_clear_dims_ft": "13.7' x 11.9'"
+  },
+  {
+   "number": "112B",
+   "name": "Dedicated Front Flex Room / Home Office / 4th Bedroom Option",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 150.5,
+   "approx_clear_dims_ft": "10.8' x 13.9'"
+  },
+  {
+   "number": "113",
+   "name": "East Wing Full Suite Bathroom (Bath 2 on Plan \u2014 Dual Sinks & Walk-In Shower)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 136.0,
+   "approx_clear_dims_ft": "15.4' x 11.8'"
+  },
+  {
+   "number": "114",
+   "name": "Guest Powder Bathroom (1/2 Bath)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 28.5,
+   "approx_clear_dims_ft": "5.6' x 5.1'"
+  },
+  {
+   "number": "115",
+   "name": "Utility, Laundry & Mudroom Suite w/ Built-In Cabinetry & Rear Patio Door",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 121.4,
+   "approx_clear_dims_ft": "16.4' x 9.1'"
+  },
+  {
+   "number": "117",
+   "name": "Oversized 3-Car Side-Entry Collector Garage & Workshop Bay w/ Dual EV Chargers",
+   "zone_type": "enclosed_garage",
+   "level": "Level 1.0",
+   "area_sqft": 1699.1,
+   "approx_clear_dims_ft": "34.9' x 48.9'"
+  },
+  {
+   "number": "118",
+   "name": "Vaulted Covered Front Entry Porch w/ Exposed Cedar Timber Truss",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 137.0,
+   "approx_clear_dims_ft": "27.3' x 5.0'"
+  },
+  {
+   "number": "119",
+   "name": "T-Shaped Vaulted Covered Rear Outdoor Living Pavilion & Extended Patios",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 1009.0,
+   "approx_clear_dims_ft": "76.7' x 20.4'"
+  }
+ ],
+ "plan_zone_labels": [
+  "Central Vaulted Gathering Core: 8'x12' Double-Door Foyer, 24'x21' Vaulted Stone-Fireplace Great Room, Dining, 15'x16' Chef's Center-Island Kitchen & 13'x5' Walk-In Pantry",
+  "Private West Primary & En-Suite Wing: 14'x16' Primary Suite w/ His-and-Hers Walk-In Closet & 15'x11' Spa Bath (Dual Vanities, Soaking Tub & Frameless Shower) + 11'x12' En-Suite Guest Bed 3",
+  "East Guest, Flex & Mudroom Wing: 14'x12' Guest Bed 2, 11'x14' Dedicated Front Flex/Office, 15'x12' Dual-Sink Full Suite Bath, Guest Powder Room & 16'x9' Utility/Mudroom",
+  "Oversized Collector Garage & Vaulted Outdoor Living: 35'x49' (1,813 SF) 3-Car Side-Entry Garage/Shop w/ EV Chargers + 27'x5' Covered Front Porch + 76'x20' (1,009 SF) T-Shaped Vaulted Covered Rear Patio"
+ ],
+ "media_assets": {
+  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_FullHouse_Marketing_Enscape_v1.mp4",
+  "raw_walkthrough_money_shots_v1_wide": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_01_Exterior_SouthWest_Front_Left_Stone_Gable_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_02_Exterior_South_Front_Timber_Gable_Elevation_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_03_Exterior_SouthEast_Front_Right_3Car_Garage_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_04_Exterior_East_Side_Load_3Car_Garage_Motor_Court_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_05_Exterior_NorthWest_Rear_Vaulted_Patio_Pavilion_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_06_Exterior_North_Rear_Covered_Patio_and_12ft_Glass_Wall_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_07_Front_Covered_Porch_and_Double_Glass_Entry_Approach.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_08_Vaulted_Foyer_and_Craftsman_Cased_Opening_Reveal.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_09_Vaulted_Great_Room_Stone_Fireplace_and_Built_Ins.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_10_Open_Concept_Dining_and_Chefs_Kitchen_Panorama.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_11_Chefs_Kitchen_Center_Island_and_Range_Wall.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_12_Kitchen_Culinary_Work_Zone_and_Sink_Windows.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_13_Primary_King_Bedroom_Suite_Retreat.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_14_Primary_Spa_Bath_Soaking_Tub_and_Slate_Rain_Shower.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_15_Primary_Spa_Bath_Vanity_and_Custom_Linen_Shelving.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/bases/Oakridge_Base_16_Vaulted_Great_Room_Clerestory_Gable_and_Rear_Patio_View.png"
+  ],
+  "enhanced_standalone_money_shots": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_01_Exterior_SouthWest_Front_Left_Stone_Gable_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_02_Exterior_South_Front_Timber_Gable_Elevation_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_03_Exterior_SouthEast_Front_Right_3Car_Garage_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_04_Exterior_East_Side_Load_3Car_Garage_Motor_Court_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_05_Exterior_NorthWest_Rear_Vaulted_Patio_Pavilion_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_06_Exterior_North_Rear_Covered_Patio_and_12ft_Glass_Wall_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_07_Front_Covered_Porch_and_Double_Glass_Entry_Approach.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_08_Vaulted_Foyer_and_Craftsman_Cased_Opening_Reveal.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_09_Vaulted_Great_Room_Stone_Fireplace_and_Built_Ins.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_10_Open_Concept_Dining_and_Chefs_Kitchen_Panorama.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_11_Chefs_Kitchen_Center_Island_and_Range_Wall.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_12_Kitchen_Culinary_Work_Zone_and_Sink_Windows.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_13_Primary_King_Bedroom_Suite_Retreat.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_14_Primary_Spa_Bath_Soaking_Tub_and_Slate_Rain_Shower.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_15_Primary_Spa_Bath_Vanity_and_Custom_Linen_Shelving.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Enhanced_16_Vaulted_Great_Room_Clerestory_Gable_and_Rear_Patio_View.png"
+  ],
+  "floorplans": [
+   {
+    "level": "Level 1",
+    "living_sqft": 2511,
+    "garage_sqft": 1813,
+    "porch_sqft": 1146,
+    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_Floor_Plan_Level_1.png"
+   }
+  ]
+ }
+}

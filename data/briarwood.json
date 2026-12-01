@@ -1,0 +1,365 @@
+{
+ "schema_version": "barnhaus.catalog_shopify_data.v1",
+ "plan_name": "Briarwood",
+ "slug": "briarwood",
+ "plan_code": "BH-BRW-2404",
+ "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Briarwood\\Briarwood.rvt",
+ "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Briarwood\\Briarwood - Marketing Test.rvt",
+ "stories": 2,
+ "archetype": "2-Story Modern Farmhouse Barndominium w/ Vaulted Loft, 2-Story Timber Balcony Deck & Breezeway 2-Bay Garage",
+ "sqft_breakdown": {
+  "living_sqft_total": 2404,
+  "level1_living_sqft": 2077,
+  "level2_living_sqft": 327,
+  "enclosed_storage_sqft": 0,
+  "total_enclosed_sqft": 3268,
+  "porch_and_deck_sqft": 725,
+  "garage_enclosed_sqft": 864,
+  "ground_footprint_under_roof_sqft": 3357,
+  "total_under_roof_sqft": 3993
+ },
+ "program_counts": {
+  "bedrooms": 3,
+  "bedrooms_note": "2 Main-Level Bedrooms + Private Home Office / Flex 3rd Bedroom + Level 2 Vaulted Loft",
+  "full_bathrooms": 2,
+  "half_bathrooms": 1,
+  "bathrooms_display": "2.5 Bathrooms (Primary Spa Bath w/ Walk-In Shower & Private WC + Guest Full Bath + Mudroom/Foyer Powder Bath)",
+  "garage_bays": 2,
+  "window_count": 35,
+  "door_count": 27,
+  "lighting_fixture_count": 106,
+  "casework_element_count": 36,
+  "plumbing_fixture_count": 12
+ },
+ "envelope_dimensions": {
+  "overall_footprint_display": "92'-0\" x 60'-5\"",
+  "overall_width_ft": 92.0,
+  "overall_depth_ft": 60.42,
+  "ridge_height_display": "25'-0\"",
+  "ridge_height_ft": 25.02,
+  "levels": [
+   {
+    "id": 722610,
+    "name": "Level 1.0",
+    "elevation": 0.0
+   },
+   {
+    "id": 723660,
+    "name": "Level 2.0",
+    "elevation": 10.0
+   },
+   {
+    "id": 724245,
+    "name": "Level 3.0",
+    "elevation": 20.0
+   }
+  ]
+ },
+ "architectural_features": {
+  "structural_system": "Barnhaus Hybrid Structural Steel + Exposed Cedar Gable Trusses + Standing-Seam Metal Roof",
+  "two_story_great_room_with_corner_fireplace": true,
+  "bifold_patio_doors_and_outdoor_passthrough_bar": true,
+  "vaulted_upper_loft_and_overlook": true,
+  "second_floor_covered_timber_truss_balcony_deck": true,
+  "attached_breezeway_two_bay_garage": true,
+  "mudroom_utility_suite_with_sink": true,
+  "dedicated_home_office_study": true,
+  "main_level_primary_suite_with_french_doors": true
+ },
+ "shopify_tags": [
+  "Modern Farmhouse",
+  "Barndominium",
+  "Two Story",
+  "Vaulted Loft",
+  "Upper Balcony Deck",
+  "2-Car Garage",
+  "Home Office",
+  "Indoor-Outdoor Bar",
+  "Bifold Patio Doors",
+  "Main-Level Primary Suite",
+  "Barnhaus Hybrid Steel",
+  "2000-2500 Sq Ft"
+ ],
+ "shopify_metafields": [
+  {
+   "namespace": "barnhaus",
+   "key": "living_sqft",
+   "value": "2404",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "level1_living_sqft",
+   "value": "2077",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "level2_living_sqft",
+   "value": "327",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "porch_carport_sqft",
+   "value": "725",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "garage_sqft",
+   "value": "864",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "total_under_roof_sqft",
+   "value": "3993",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bedrooms",
+   "value": "3",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bathrooms",
+   "value": "2.5",
+   "type": "number_decimal"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "footprint",
+   "value": "92'-0\" x 60'-5\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "ridge_height",
+   "value": "25'-0\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "hero_video_reel_url",
+   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_FullHouse_Marketing_Enscape_v1.mp4",
+   "type": "url"
+  }
+ ],
+ "pricing_inputs": {
+  "study_set_pdf_usd": 2500.0,
+  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+  "full_engineered_steel_cd_total_usd": 7212.0,
+  "variants": [
+   {
+    "option1": "Architectural Study Set (PDF)",
+    "price": "2500.00",
+    "sku": "BH-BRIARWOOD-STUDY-V1",
+    "requires_shipping": false
+   },
+   {
+    "option1": "Full Engineered Steel CD Package",
+    "price": "7212.00",
+    "sku": "BH-BRIARWOOD-FULLCD-V1",
+    "requires_shipping": false
+   }
+  ]
+ },
+ "room_schedule": [
+  {
+   "number": "101",
+   "name": "Entry Foyer",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 77.0,
+   "approx_clear_dims_ft": "7.0' x 11.0'"
+  },
+  {
+   "number": "102",
+   "name": "Great Room & Dining Hall (w/ Corner Fireplace & Open-to-Below)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 595.0,
+   "approx_clear_dims_ft": "17.0' x 35.0'"
+  },
+  {
+   "number": "103",
+   "name": "Chef's Kitchen & Cooktop Island (w/ Patio Pass-Through Bar)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 240.0,
+   "approx_clear_dims_ft": "15.0' x 16.0'"
+  },
+  {
+   "number": "104",
+   "name": "Walk-In Pantry",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 24.0,
+   "approx_clear_dims_ft": "4.0' x 6.0'"
+  },
+  {
+   "number": "105",
+   "name": "Primary Bedroom Suite",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 210.0,
+   "approx_clear_dims_ft": "14.0' x 15.0'"
+  },
+  {
+   "number": "106",
+   "name": "Primary Spa Bathroom (Walk-In Shower + Private WC)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 115.0,
+   "approx_clear_dims_ft": "11.0' x 10.5'"
+  },
+  {
+   "number": "107",
+   "name": "Primary Walk-In Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 84.0,
+   "approx_clear_dims_ft": "14.0' x 6.0'"
+  },
+  {
+   "number": "108",
+   "name": "Guest Bedroom 2 (w/ Reach-In Closet)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 165.0,
+   "approx_clear_dims_ft": "13.0' x 11.0'"
+  },
+  {
+   "number": "109",
+   "name": "Guest Full Bathroom 2 (Tub/Shower)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 45.0,
+   "approx_clear_dims_ft": "8.0' x 5.5'"
+  },
+  {
+   "number": "110",
+   "name": "Private Home Office / Flex Study",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 140.0,
+   "approx_clear_dims_ft": "14.0' x 10.0'"
+  },
+  {
+   "number": "111",
+   "name": "Mudroom & Laundry Utility Suite",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 168.0,
+   "approx_clear_dims_ft": "14.0' x 12.0'"
+  },
+  {
+   "number": "112",
+   "name": "Powder Bathroom 3",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 30.0,
+   "approx_clear_dims_ft": "6.0' x 5.0'"
+  },
+  {
+   "number": "113",
+   "name": "Enclosed Breezeway 2-Bay Garage & Workshop",
+   "zone_type": "garage_enclosed",
+   "level": "Level 1.0",
+   "area_sqft": 864.0,
+   "approx_clear_dims_ft": "35.0' x 23.0'"
+  },
+  {
+   "number": "114",
+   "name": "Covered Front Entry Porch",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 108.0,
+   "approx_clear_dims_ft": "6.0' x 18.0'"
+  },
+  {
+   "number": "115",
+   "name": "Rear Covered Patio (w/ Kitchen Pass-Through Bar)",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 308.0,
+   "approx_clear_dims_ft": "20.0' x 15.4'"
+  },
+  {
+   "number": "201",
+   "name": "Level 2 Vaulted Loft & Overlook",
+   "zone_type": "conditioned_interior",
+   "level": "Level 2.0",
+   "area_sqft": 327.0,
+   "approx_clear_dims_ft": "20.0' x 16.4'"
+  },
+  {
+   "number": "202",
+   "name": "Level 2 Covered Timber-Truss Balcony Deck",
+   "zone_type": "covered_porch",
+   "level": "Level 2.0",
+   "area_sqft": 309.0,
+   "approx_clear_dims_ft": "20.0' x 15.4'"
+  }
+ ],
+ "plan_zone_labels": [
+  "Foyer (7'x11')",
+  "Living & Dining Room (17'x35')",
+  "Chef's Kitchen & Island",
+  "Walk-In Pantry",
+  "Primary Suite (14'x15')",
+  "Primary Bath (11'x6') & WIC (14'x6')",
+  "Guest Bedroom (13'x11') & Bath 2",
+  "Office / Study (14'x10')",
+  "Mudroom / Laundry (14'x12') & Bath 3",
+  "2-Bay Garage (35'x23')",
+  "Rear Covered Patio (20'x15')",
+  "Level 2 Vaulted Loft & Covered Balcony Deck"
+ ],
+ "media_assets": {
+  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_FullHouse_Marketing_Enscape_v1.mp4",
+  "raw_walkthrough_money_shots_v1_wide": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/bases/Briarwood_Base_01_Exterior_Front_SouthWest_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/bases/Briarwood_Base_02_Exterior_Rear_NorthEast_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/bases/Briarwood_Base_03_Exterior_Rear_Outdoor_Living_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/bases/Briarwood_Base_04_Great_Room_and_Dining_Hall.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/bases/Briarwood_Base_05_Great_Room_Stair_and_Kitchen_Vista.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/bases/Briarwood_Base_06_Chefs_Kitchen_and_Waterfall_Island.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/bases/Briarwood_Base_07_Rear_Covered_Patio_and_PassThrough_Bar.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/bases/Briarwood_Base_08_Mudroom_and_Utility_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/bases/Briarwood_Base_09_Primary_Bedroom_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/bases/Briarwood_Base_10_Primary_Spa_Bathroom_and_Closet_Vista.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/bases/Briarwood_Base_11_Level2_Vaulted_Loft_Living.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/bases/Briarwood_Base_12_Level2_Vaulted_Loft_and_Gable_Overlook.png"
+  ],
+  "enhanced_standalone_money_shots": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Enhanced_01_Exterior_Front_SouthWest_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Enhanced_02_Exterior_Rear_NorthEast_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Enhanced_03_Exterior_Rear_Outdoor_Living_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Enhanced_04_Great_Room_and_Dining_Hall.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Enhanced_05_Great_Room_Stair_and_Kitchen_Vista.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Enhanced_06_Chefs_Kitchen_and_Waterfall_Island.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Enhanced_07_Rear_Covered_Patio_and_PassThrough_Bar.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Enhanced_08_Mudroom_and_Utility_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Enhanced_09_Primary_Bedroom_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Enhanced_10_Primary_Spa_Bathroom_and_Closet_Vista.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Enhanced_11_Level2_Vaulted_Loft_Living.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Enhanced_12_Level2_Vaulted_Loft_and_Gable_Overlook.png"
+  ],
+  "floorplans": [
+   {
+    "level": "Level 1",
+    "living_sqft": 2077,
+    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Floor_Plan_Level_1.png"
+   },
+   {
+    "level": "Level 2",
+    "living_sqft": 327,
+    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_Floor_Plan_Level_2.png"
+   }
+  ]
+ }
+}

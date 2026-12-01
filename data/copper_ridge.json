@@ -1,0 +1,431 @@
+{
+ "schema_version": "barnhaus.catalog_shopify_data.v1",
+ "plan_name": "Copper Ridge",
+ "slug": "copper_ridge",
+ "plan_code": "BH-CPR-3525",
+ "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Copper Ridge\\Copper Ridge.rvt",
+ "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Copper Ridge\\Copper Ridge - Marketing Test.rvt",
+ "stories": 1,
+ "archetype": "Single-Story Luxury Modern Ranch Barndominium w/ Vaulted Clerestory Great Room, Executive Office, Walk-In Safe Room, 2-Car Steel-Truss Carport, 60'x32' Outdoor Kitchen Veranda, Cabana Bath & Resort Pool/Spa Courtyard",
+ "sqft_breakdown": {
+  "living_sqft_total": 3525,
+  "level1_living_sqft": 3525,
+  "level2_living_sqft": 0,
+  "net_interior_room_sum_sqft": 2881,
+  "enclosed_storage_sqft": 17,
+  "total_enclosed_sqft": 3525,
+  "porch_and_deck_sqft": 1017,
+  "covered_carport_sqft": 736,
+  "garage_enclosed_sqft": 0,
+  "resort_pool_and_spa_courtyard_sqft": 1248,
+  "ground_footprint_under_roof_sqft": 5277,
+  "total_under_roof_sqft": 5277
+ },
+ "program_counts": {
+  "bedrooms": 3,
+  "bedrooms_note": "Vaulted West-Wing Primary Suite + En-Suite Bedroom 2 + En-Suite Bedroom 3 (plus Dedicated Front Executive Office w/ Built-Ins & Walk-In Safe/Vault Room)",
+  "full_bathrooms": 4,
+  "half_bathrooms": 1,
+  "bathrooms_display": "4.5 Bathrooms (Primary Spa Bath + En-Suite Bath 2 + En-Suite Bath 3 + Exterior-Access Pool/Cabana Full Bath + Guest Powder Bath)",
+  "garage_bays": 2,
+  "garage_bays_note": "Vaulted 2-Car Open Steel-Truss Carport Pavilion (736 SF, 32'x26')",
+  "window_count": 45,
+  "door_count": 32,
+  "lighting_fixture_count": 197,
+  "casework_element_count": 100,
+  "plumbing_fixture_count": 41
+ },
+ "envelope_dimensions": {
+  "overall_footprint_display": "123'-10\" x 66'-8\"",
+  "overall_footprint_with_eaves_note": "123'-10\" x 66'-8\" structural under-roof slab (124'-10\" x 88'-6\" overall including rear pool & spa terrace)",
+  "overall_width_ft": 123.82,
+  "overall_depth_ft": 66.66,
+  "ridge_height_display": "25'-3\"",
+  "ridge_height_ft": 25.29,
+  "levels": [
+   {
+    "id": 722610,
+    "name": "Level 1.0",
+    "elevation": 0.0
+   },
+   {
+    "id": 723660,
+    "name": "Level 2.0",
+    "elevation": 10.0
+   },
+   {
+    "id": 724245,
+    "name": "Level 3.00",
+    "elevation": 16.0
+   }
+  ]
+ },
+ "architectural_features": {
+  "structural_system": "Barnhaus Hybrid Structural Steel (HSS Columns & Exposed King-Post Gable Trusses) + Corrugated Metal Siding, Vertical Wood Plank Gables & Splitface Limestone Wainscoting",
+  "vaulted_wood_plank_clerestory_great_room_with_stone_fireplace": true,
+  "chefs_kitchen_with_waterfall_island_and_arched_butlers_pantry": true,
+  "dedicated_executive_home_office_with_custom_builtins": true,
+  "primary_suite_with_vaulted_ceiling_spa_wetroom_and_safe_vault": true,
+  "dedicated_exterior_access_pool_cabana_full_bathroom": true,
+  "covered_60x32_outdoor_kitchen_veranda_and_resort_pool_spa": true,
+  "vaulted_two_car_exposed_steel_truss_carport_pavilion": true,
+  "dedicated_smart_home_it_av_closet": true
+ },
+ "shopify_tags": [
+  "Modern Ranch Barndominium",
+  "Single Story",
+  "3 Bedrooms",
+  "4.5 Bathrooms",
+  "Executive Office",
+  "Safe Room",
+  "Butler's Pantry",
+  "Outdoor Kitchen",
+  "Pool & Spa Courtyard",
+  "Cabana Bath",
+  "2-Car Carport",
+  "Barnhaus Hybrid Steel",
+  "3500-4000 Sq Ft"
+ ],
+ "shopify_metafields": [
+  {
+   "namespace": "barnhaus",
+   "key": "living_sqft",
+   "value": "3525",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "level1_living_sqft",
+   "value": "3525",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "level2_living_sqft",
+   "value": "0",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "porch_carport_sqft",
+   "value": "1753",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "garage_sqft",
+   "value": "0",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "total_under_roof_sqft",
+   "value": "5277",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bedrooms",
+   "value": "3",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bathrooms",
+   "value": "4.5",
+   "type": "number_decimal"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "footprint",
+   "value": "123'-10\" x 66'-8\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "ridge_height",
+   "value": "25'-3\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "hero_video_reel_url",
+   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_FullHouse_Marketing_Enscape_v1.mp4",
+   "type": "url"
+  }
+ ],
+ "pricing_inputs": {
+  "study_set_pdf_usd": 2500.0,
+  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+  "full_engineered_steel_cd_total_usd": 10575.0,
+  "variants": [
+   {
+    "option1": "Architectural Study Set (PDF)",
+    "price": "2500.00",
+    "sku": "BH-COPPERRIDGE-STUDY-V1",
+    "requires_shipping": false
+   },
+   {
+    "option1": "Full Engineered Steel CD Package",
+    "price": "10575.00",
+    "sku": "BH-COPPERRIDGE-FULLCD-V1",
+    "requires_shipping": false
+   }
+  ]
+ },
+ "room_schedule": [
+  {
+   "number": "306",
+   "name": "Vaulted Wood-Plank Clerestory Great Room & Dining (w/ Full-Height Stone Fireplace)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 674.4,
+   "approx_clear_dims_ft": "33.0' x 23.6'"
+  },
+  {
+   "number": "294",
+   "name": "Vaulted Chef's Kitchen (w/ Calacatta Waterfall Island & Custom Wood Hood)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 407.9,
+   "approx_clear_dims_ft": "27.7' x 23.6'"
+  },
+  {
+   "number": "291",
+   "name": "Arched Walk-Through Butler's Pantry (w/ Wine Fridge & Ice Maker)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 76.5,
+   "approx_clear_dims_ft": "8.1' x 9.5'"
+  },
+  {
+   "number": "312",
+   "name": "Formal Entry Foyer",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 68.7,
+   "approx_clear_dims_ft": "15.0' x 4.6'"
+  },
+  {
+   "number": "288",
+   "name": "Vaulted West-Wing Primary Bedroom Suite",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 309.9,
+   "approx_clear_dims_ft": "16.7' x 19.8'"
+  },
+  {
+   "number": "307",
+   "name": "Primary Spa Bathroom (w/ Pebble-Floor Wet-Room Rain Shower, Backlit Mirror & Linen Cubbies)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 162.4,
+   "approx_clear_dims_ft": "11.0' x 18.7'"
+  },
+  {
+   "number": "289",
+   "name": "Primary Custom Walk-In Wardrobe Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 160.6,
+   "approx_clear_dims_ft": "19.3' x 9.9'"
+  },
+  {
+   "number": "290",
+   "name": "Walk-In Vault / Gun Safe Room",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 55.2,
+   "approx_clear_dims_ft": "5.8' x 9.5'"
+  },
+  {
+   "number": "301",
+   "name": "Front East-Wing Executive Home Office (11' Ceiling & Custom Built-Ins)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 170.9,
+   "approx_clear_dims_ft": "13.0' x 13.2'"
+  },
+  {
+   "number": "295",
+   "name": "Bedroom 3 En-Suite",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 160.3,
+   "approx_clear_dims_ft": "13.0' x 12.3'"
+  },
+  {
+   "number": "296",
+   "name": "Bedroom 3 En-Suite Full Bathroom (w/ Walk-In Tile Shower)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 52.7,
+   "approx_clear_dims_ft": "8.9' x 5.9'"
+  },
+  {
+   "number": "302",
+   "name": "Bedroom 3 Walk-In Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 22.4,
+   "approx_clear_dims_ft": "4.8' x 4.7'"
+  },
+  {
+   "number": "298",
+   "name": "Bedroom 2 En-Suite",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 142.1,
+   "approx_clear_dims_ft": "13.0' x 10.9'"
+  },
+  {
+   "number": "297",
+   "name": "Bedroom 2 En-Suite Full Bathroom (w/ Walk-In Tile Shower)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 63.9,
+   "approx_clear_dims_ft": "9.0' x 7.2'"
+  },
+  {
+   "number": "308",
+   "name": "Bedroom 2 Walk-In Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 32.6,
+   "approx_clear_dims_ft": "9.0' x 3.7'"
+  },
+  {
+   "number": "299",
+   "name": "Dedicated Exterior-Access Pool / Cabana Full Bathroom (w/ Walk-In Shower)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 45.5,
+   "approx_clear_dims_ft": "9.2' x 5.0'"
+  },
+  {
+   "number": "292",
+   "name": "West Breezeway Mudroom & Full Laundry Center",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 131.6,
+   "approx_clear_dims_ft": "15.4' x 8.5'"
+  },
+  {
+   "number": "293",
+   "name": "Guest Powder Bath (Half Bath)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 29.7,
+   "approx_clear_dims_ft": "6.2' x 4.8'"
+  },
+  {
+   "number": "309",
+   "name": "Courtyard Glass Gallery Hallway",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 64.3,
+   "approx_clear_dims_ft": "3.7' x 17.5'"
+  },
+  {
+   "number": "304",
+   "name": "Dedicated IT / Smart-Home AV Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 23.6,
+   "approx_clear_dims_ft": "4.8' x 5.0'"
+  },
+  {
+   "number": "303",
+   "name": "East Hall Linen Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 9.1,
+   "approx_clear_dims_ft": "4.8' x 1.9'"
+  },
+  {
+   "number": "300",
+   "name": "Poolside Equipment & Outdoor Gear Storage Closet",
+   "zone_type": "enclosed_storage",
+   "level": "Level 1.0",
+   "area_sqft": 17.3,
+   "approx_clear_dims_ft": "3.5' x 5.0'"
+  },
+  {
+   "number": "313",
+   "name": "Vaulted Exposed-Steel-Truss 2-Car Carport Pavilion",
+   "zone_type": "covered_carport",
+   "level": "Level 1.0",
+   "area_sqft": 735.5,
+   "approx_clear_dims_ft": "32.1' x 25.7'"
+  },
+  {
+   "number": "311",
+   "name": "Covered Timber-and-Limestone Front Entry Porch",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 98.5,
+   "approx_clear_dims_ft": "16.7' x 6.0'"
+  },
+  {
+   "number": "310",
+   "name": "Covered Rear Entertaining Veranda & Splitface Stone Outdoor Kitchen",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 918.3,
+   "approx_clear_dims_ft": "59.8' x 32.1'"
+  }
+ ],
+ "plan_zone_labels": [
+  "Vaulted Wood-Plank Clerestory Great Room & Stone Fireplace (33'x24')",
+  "Vaulted Chef's Kitchen w/ Waterfall Island (28'x24') & Arched Butler's Pantry (8'x9.5')",
+  "West-Wing Vaulted Primary Suite (17'x20'), Spa Bath (11'x19') & Custom Closet (19'x10')",
+  "Walk-In Vault / Gun Safe Room (6'x9.5'), Mud/Laundry (15'x8.5') & Guest Powder Bath",
+  "Front East-Wing Executive Home Office w/ 11' Ceiling & Built-Ins (13'x13')",
+  "En-Suite Bedrooms 2 & 3 (13'x11' & 13'x12') w/ Walk-In Closets & Private Full Baths",
+  "Dedicated Exterior-Access Pool / Cabana Full Bath, Pool Storage & IT Closet",
+  "Vaulted Exposed-Steel-Truss 2-Car Carport Pavilion (32'x26')",
+  "60'x32' Covered Rear Outdoor Kitchen Veranda + Resort Pool & Spillover Spa Courtyard"
+ ],
+ "media_assets": {
+  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_FullHouse_Marketing_Enscape_v1.mp4",
+  "raw_walkthrough_money_shots_v1_wide": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_01_Exterior_Front_SouthEast_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_02_Exterior_Front_South_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_03_Exterior_Carport_and_SouthWest_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_04_Exterior_Rear_Pool_and_Spa_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_05_Exterior_Rear_NorthEast_Courtyard.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_06_Front_Porch_Axial_Entry.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_07_Vaulted_Great_Room_Panorama.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_08_Great_Room_Stone_Fireplace.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_09_Dining_and_Chefs_Kitchen_Frame.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_10_Chefs_Kitchen_Waterfall_Island.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_11_Executive_Home_Office.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_12_Vaulted_Primary_Bedroom_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_13_Primary_Spa_Bathroom.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/bases/Copper_Ridge_Base_14_Covered_Veranda_and_Outdoor_Kitchen.png"
+  ],
+  "enhanced_standalone_money_shots": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_01_Exterior_Front_SouthEast_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_02_Exterior_Front_South_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_03_Exterior_Carport_and_SouthWest_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_04_Exterior_Rear_Pool_and_Spa_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_05_Exterior_Rear_NorthEast_Courtyard.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_06_Front_Porch_Axial_Entry.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_07_Vaulted_Great_Room_Panorama.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_08_Great_Room_Stone_Fireplace.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_09_Dining_and_Chefs_Kitchen_Frame.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_10_Chefs_Kitchen_Waterfall_Island.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_11_Executive_Home_Office.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_12_Vaulted_Primary_Bedroom_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_13_Primary_Spa_Bathroom.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Enhanced_14_Covered_Veranda_and_Outdoor_Kitchen.png"
+  ],
+  "floorplans": [
+   {
+    "level": "Level 1",
+    "living_sqft": 3525,
+    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_Floor_Plan_Level_1.png"
+   }
+  ]
+ }
+}

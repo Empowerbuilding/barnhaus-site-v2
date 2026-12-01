@@ -1,0 +1,337 @@
+{
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "Boulder Creek",
+  "slug": "boulder_creek",
+  "plan_code": "BH-BLC-5127",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Boulder Creek\\Boulder Creek.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Boulder Creek\\Boulder Creek - Marketing Test.rvt",
+  "stories": 2,
+  "archetype": "2-Story Modern Steel Wedding Venue, Event Barn & Hospitality Lodge",
+  "sqft_breakdown": {
+    "living_sqft_total": 5127,
+    "level1_living_sqft": 4064,
+    "level2_living_sqft": 1063,
+    "enclosed_storage_sqft": 330,
+    "total_enclosed_sqft": 5457,
+    "porch_and_portecochere_sqft": 2841,
+    "garage_enclosed_sqft": 0,
+    "ground_footprint_under_roof_sqft": 7235,
+    "total_under_roof_sqft": 8298
+  },
+  "program_counts": {
+    "bedrooms": 2,
+    "bedrooms_note": "2 Upper Hospitality Suites (Bridal Prep & 6-Station Makeup Suite + VIP Groom's / Green Room Suite) + 49' Mezzanine Balcony + Double-Height Grand Event Hall",
+    "full_bathrooms": 1,
+    "half_bathrooms": 2,
+    "bathrooms_display": "1 En-Suite Bridal Bath + 2 Multi-Stall ADA Commercial Restroom Suites (6 Stalls + 6 Vanity Sinks)",
+    "window_count": 25,
+    "door_count": 15,
+    "lighting_fixture_count": 35,
+    "casework_element_count": 25,
+    "plumbing_fixture_count": 21
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "109'-5\" x 74'-4\"",
+    "overall_width_ft": 109.39,
+    "overall_depth_ft": 74.35,
+    "ridge_height_display": "29'-0\"",
+    "ridge_height_ft": 29.02,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 12.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 22.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Hybrid Structural Steel + Cedar King-Post Scissor Trusses + Standing-Seam Metal Roof",
+    "wrap_around_porches": true,
+    "timber_truss_north_and_south_gables": true,
+    "double_height_vaulted_grand_event_hall": true,
+    "clerestory_natural_daylight_windows": true,
+    "twin_curved_architectural_staircases": true,
+    "level2_mezzanine_overlook_balcony": true,
+    "commercial_catering_kitchen_with_waterfall_island": true,
+    "bridal_prep_and_6_station_makeup_lounge": true,
+    "vip_grooms_suite": true,
+    "dual_commercial_ada_multi_stall_restroom_suites": true,
+    "enclosed_banquet_storage_room": true
+  },
+  "shopify_tags": [
+    "Wedding Venue",
+    "Event Barn",
+    "Hospitality Lodge",
+    "Two Story",
+    "Mezzanine Loft",
+    "Twin Curved Stairs",
+    "Bridal Suite",
+    "Commercial Catering Kitchen",
+    "Wrap-Around Porch",
+    "Timber Trusses",
+    "Barnhaus Hybrid Steel",
+    "5000+ Sq Ft"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "5127",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "4064",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "1063",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "2841",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "0",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "8298",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "2",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "3.0",
+      "type": "number_decimal"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "109'-5\" x 74'-4\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "29'-0\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 15381.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-BOULDERCREEK-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "15381.00",
+        "sku": "BH-BOULDERCREEK-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "id": 3648783,
+      "number": "249",
+      "name": "Double-Height Vaulted Grand Event Hall & East Reception Foyer",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 3189.3,
+      "approx_clear_dims_ft": "84.0' x 49.0'"
+    },
+    {
+      "id": 3648777,
+      "number": "247",
+      "name": "Wrap-Around Covered Event Porch (98'x75')",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 2624.5,
+      "approx_clear_dims_ft": "97.7' x 74.7'"
+    },
+    {
+      "id": 3830659,
+      "number": "258",
+      "name": "Commercial Catering & Chef's Kitchen (23'x20')",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 447.3,
+      "approx_clear_dims_ft": "22.8' x 19.6'"
+    },
+    {
+      "id": 3837046,
+      "number": "259",
+      "name": "Enclosed Table/Chair Storage Room (29'x11')",
+      "zone_type": "enclosed_storage",
+      "level": "Level 1.0",
+      "area_sqft": 330.3,
+      "approx_clear_dims_ft": "29.1' x 11.3'"
+    },
+    {
+      "id": 3648779,
+      "number": "248",
+      "name": "East Covered Reception Entry Portico",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 217.0,
+      "approx_clear_dims_ft": "12.1' x 18.0'"
+    },
+    {
+      "id": 3648789,
+      "number": "251",
+      "name": "Men's Multi-Stall ADA Restroom Suite (3 Stalls + 3 Vanity Sinks)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 205.6,
+      "approx_clear_dims_ft": "11.9' x 19.6'"
+    },
+    {
+      "id": 3648791,
+      "number": "252",
+      "name": "Women's Multi-Stall ADA Restroom Suite (3 Stalls + 3 Vanity Sinks)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 182.9,
+      "approx_clear_dims_ft": "10.5' x 19.6'"
+    },
+    {
+      "id": 3648797,
+      "number": "253",
+      "name": "MEP & Utility Alcove",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 39.3,
+      "approx_clear_dims_ft": "7.8' x 5.1'"
+    },
+    {
+      "id": 3649210,
+      "number": "254",
+      "name": "Level 2 Mezzanine Loft Balcony (9'x49')",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 456.3,
+      "approx_clear_dims_ft": "9.3' x 49.0'"
+    },
+    {
+      "id": 3649214,
+      "number": "255",
+      "name": "Level 2 Bridal Prep & 6-Station Makeup Lounge",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 271.3,
+      "approx_clear_dims_ft": "13.5' x 20.1'"
+    },
+    {
+      "id": 3649222,
+      "number": "257",
+      "name": "Level 2 VIP Groom's / Green Room Suite (w/ Closet)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 232.4,
+      "approx_clear_dims_ft": "13.5' x 20.5'"
+    },
+    {
+      "id": 3649218,
+      "number": "256",
+      "name": "Level 2 Private En-Suite Bridal Bathroom & Vanity",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 103.1,
+      "approx_clear_dims_ft": "13.5' x 7.6'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Grand Event Hall",
+    "East Reception Foyer",
+    "Commercial Catering Kitchen (23'x20')",
+    "Women's Multi-Stall ADA Restroom",
+    "Men's Multi-Stall ADA Restroom",
+    "Enclosed Storage (29'x11')",
+    "Wrap-Around Covered Patio (98'x75')",
+    "Level 2 Mezzanine Loft (9'x49')",
+    "Bridal Prep & 6-Station Makeup Suite",
+    "En-Suite Bridal Bathroom",
+    "VIP Groom's / Green Room Suite"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/bases/Boulder_Creek_Base_01_Exterior_South_Front_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/bases/Boulder_Creek_Base_02_Exterior_NorthWest_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/bases/Boulder_Creek_Base_03_North_Timber_Truss_Porch_Pavilion.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/bases/Boulder_Creek_Base_04_Grand_Event_Hall_Clerestory_Vista.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/bases/Boulder_Creek_Base_05_Grand_Hall_and_Twin_Curved_Stairs.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/bases/Boulder_Creek_Base_06_Head_Table_and_Reception_Lounge.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/bases/Boulder_Creek_Base_07_East_Reception_Foyer_Gallery.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/bases/Boulder_Creek_Base_08_Commercial_Catering_Kitchen_and_Island.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/bases/Boulder_Creek_Base_09_Curved_Architectural_Staircase.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/bases/Boulder_Creek_Base_10_Level2_Mezzanine_Loft_Overlook.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/bases/Boulder_Creek_Base_11_Bridal_Prep_and_Makeup_Lounge.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/bases/Boulder_Creek_Base_12_EnSuite_Bridal_Bathroom_and_Vanity.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Enhanced_01_Exterior_South_Front_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Enhanced_02_Exterior_NorthWest_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Enhanced_04_Grand_Event_Hall_Clerestory_Vista.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Enhanced_05_Grand_Hall_and_Twin_Curved_Stairs.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Enhanced_06_Head_Table_and_Reception_Lounge.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Enhanced_07_East_Reception_Foyer_Gallery.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Enhanced_08_Commercial_Catering_Kitchen_and_Island.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Enhanced_09_Curved_Architectural_Staircase.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Enhanced_10_Level2_Mezzanine_Loft_Overlook.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Enhanced_11_Bridal_Prep_and_Makeup_Lounge.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Enhanced_12_EnSuite_Bridal_Bathroom_and_Vanity.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 4064,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Floor_Plan_Level_1.png"
+      },
+      {
+        "level": "Level 2",
+        "living_sqft": 1063,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_Floor_Plan_Level_2.png"
+      }
+    ]
+  }
+}
