@@ -247,19 +247,26 @@ document.querySelectorAll('.player').forEach(function(p){
   var rung = ladder.querySelector('.rung');
   var price = rung ? rung.querySelector('.p') : null;
   var t = rung ? rung.querySelector('.t') : null;
-  var label = (t ? t.textContent : 'Plan Set').replace(/^PDF\s*/,'').trim();
+  var label = 'Plan Set';
+  if(t && t.childNodes && t.childNodes[0]) label = t.childNodes[0].textContent.replace(/^PDF\s*/,'').trim() || 'Plan Set';
   var p = price ? price.textContent.trim() : '';
   var bar = document.createElement('div');
   bar.className = 'buybar';
   bar.innerHTML = '<div class="bb-price"><b>' + p + '</b><span>' + label + ' · instant download</span></div><a class="btn-gold card-btn bb-btn" href="' + btn.href + '">Buy ' + p + '</a>';
   document.body.appendChild(bar);
-  function upd(){
-    var r = ladder.getBoundingClientRect();
-    var ladderVisible = r.top < innerHeight * 0.8 && r.bottom > 0;
-    bar.classList.toggle('hidden', ladderVisible);
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){ bar.classList.toggle('hidden', e.isIntersecting); });
+    }, {rootMargin: '0px 0px -15% 0px'}).observe(ladder);
+  } else {
+    function upd(){
+      var r = ladder.getBoundingClientRect();
+      bar.classList.toggle('hidden', r.top < innerHeight * 0.8 && r.bottom > 0);
+    }
+    addEventListener('scroll', upd, {passive:true});
+    addEventListener('load', upd);
+    upd();
   }
-  addEventListener('scroll', upd, {passive:true});
-  upd();
 })();
 </script>
 </body>
