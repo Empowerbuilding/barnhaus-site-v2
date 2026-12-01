@@ -303,3 +303,12 @@ body.pdp .detail-head h3{font-size:clamp(26px,4vw,40px)}
 .vplay .vbtn{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold2));display:flex;align-items:center;justify-content:center;box-shadow:0 15px 35px rgba(0,0,0,.45);transition:transform .15s}
 .vplay:hover .vbtn{transform:scale(1.06)}
 .vplay .vbtn svg{width:24px;height:24px;fill:#fff;margin-left:3px}
+
+/* lightbox nav (v13) */
+.lb-btn{position:fixed;top:50%;transform:translateY(-50%);z-index:101;width:52px;height:52px;border-radius:50%;border:1px solid rgba(184,134,11,.45);background:rgba(28,28,28,.78);color:var(--gold-bright,#DAA520);display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(4px);transition:background .2s,border-color .2s}
+.lb-btn:hover{background:rgba(184,134,11,.3);border-color:var(--gold-bright,#DAA520)}
+.lb-btn svg{width:26px;height:26px}
+.lb-prev{left:18px}
+.lb-next{right:18px}
+.lb-count{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);z-index:101;color:#fff;font-size:13px;font-weight:600;background:rgba(28,28,28,.78);border:1px solid rgba(184,134,11,.35);border-radius:999px;padding:6px 14px;letter-spacing:.06em}
+@media(max-width:640px){.lb-btn{width:44px;height:44px}.lb-prev{left:8px}.lb-next{right:8px}}
