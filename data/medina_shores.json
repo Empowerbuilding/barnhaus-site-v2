@@ -1,0 +1,30 @@
+{
+ "source": "shopify_store",
+ "slug": "medina_shores",
+ "name": "The Medina Shores",
+ "style": "Luxury Barndominium",
+ "archetype": "Luxury Barndominium Plan",
+ "beds": "2",
+ "baths": "2",
+ "sqft": null,
+ "feats": [
+  "2 Story",
+  "Barndominium",
+  "Contemporary Design",
+  "Steel Framed Home"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/cbcadc927a1c4c1a96153763861687cc/cbcadc927a1c4c1a96153763861687cc.HD-720p-1.6Mbps-61378163.mp4"
+ },
+ "handle": "medina-shores-2-bed-2-bath-mid-century-modern-steel-house-plan",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/medina-shores-2-bed-2-bath-mid-century-modern-steel-house-plan",
+ "variants": [
+  {
+   "title": "Default Title",
+   "price": "1200.00",
+   "vid": "45071137210425"
+  }
+ ],
+ "gallery_count": 8
+}

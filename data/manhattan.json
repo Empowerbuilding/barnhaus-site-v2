@@ -1,0 +1,31 @@
+{
+ "source": "shopify_store",
+ "slug": "manhattan",
+ "name": "The Manhattan",
+ "style": "Mid-Century Modern House",
+ "archetype": "Mid-Century Modern House Plan",
+ "beds": "3",
+ "baths": "2",
+ "sqft": null,
+ "feats": [
+  "Barndominium",
+  "Midcentury Modern",
+  "Riverfront Home",
+  "Single Slope Roof",
+  "Steel Framed Home"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/9ce4028a9a26429fb23aa2dea5309570/9ce4028a9a26429fb23aa2dea5309570.HD-720p-1.6Mbps-61378159.mp4"
+ },
+ "handle": "mid-century-modern-house-plan-the-manhattan-2547-sf-pdf-plan",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/mid-century-modern-house-plan-the-manhattan-2547-sf-pdf-plan",
+ "variants": [
+  {
+   "title": "Default Title",
+   "price": "1600.00",
+   "vid": "45071137112121"
+  }
+ ],
+ "gallery_count": 6
+}

@@ -1,0 +1,37 @@
+{
+ "source": "shopify_store",
+ "slug": "evergreen",
+ "name": "The Evergreen",
+ "style": "Studio Loft Barndominium",
+ "archetype": "Studio Loft Barndominium Plan",
+ "beds": null,
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "Barndominium",
+  "Barndominium Shop",
+  "Metal Building",
+  "Rollup Doors",
+  "Shop With Loft",
+  "Steel Building"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/70763c14f759438985a127e571a20664/70763c14f759438985a127e571a20664.HD-720p-1.6Mbps-61378166.mp4"
+ },
+ "handle": "the-evergreen-barndominium-shop-with-studio-loft-45-x-95-footprint-shop-design-build-plan",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/the-evergreen-barndominium-shop-with-studio-loft-45-x-95-footprint-shop-design-build-plan",
+ "variants": [
+  {
+   "title": "PDF Study Set (Not For Construction)",
+   "price": "99.00",
+   "vid": "45438937989177"
+  },
+  {
+   "title": "PDF Construction Set",
+   "price": "850.00",
+   "vid": "45438937956409"
+  }
+ ],
+ "gallery_count": 9
+}

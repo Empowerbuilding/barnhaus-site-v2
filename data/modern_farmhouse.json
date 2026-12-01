@@ -1,0 +1,31 @@
+{
+ "source": "shopify_store",
+ "slug": "modern_farmhouse",
+ "name": "The Modern Farmhouse",
+ "style": "Barndominium",
+ "archetype": "Barndominium Plan",
+ "beds": null,
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "Barndominium",
+  "Barndominium Design",
+  "Metal Building",
+  "Rustic",
+  "Steel Framing"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/d7630772fcb6439ab6d11532c785dcff/d7630772fcb6439ab6d11532c785dcff.HD-720p-1.6Mbps-61378156.mp4"
+ },
+ "handle": "modern-farmhouse-barndominium-plan-4-bed-2-5-bath-pdf-plan",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/modern-farmhouse-barndominium-plan-4-bed-2-5-bath-pdf-plan",
+ "variants": [
+  {
+   "title": "Default Title",
+   "price": "1600.00",
+   "vid": "45071136718905"
+  }
+ ],
+ "gallery_count": 8
+}

@@ -1,0 +1,32 @@
+{
+ "source": "shopify_store",
+ "slug": "vatican",
+ "name": "The Vatican",
+ "style": "Modern Italian Farmhouse",
+ "archetype": "Modern Italian Farmhouse Plan",
+ "beds": "7",
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "3 Generation Home",
+  "Barndominium",
+  "Italian Architecture",
+  "Multigeneration Home",
+  "Multigenerational",
+  "Ranch Home"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/416360353c6d47a998df06ddd00b7880/416360353c6d47a998df06ddd00b7880.HD-720p-1.6Mbps-61378174.mp4"
+ },
+ "handle": "the-vatican-modern-italian-farmhouse-7-bedrooms-4-5-bathrooms-multigenerational-house-plan",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/the-vatican-modern-italian-farmhouse-7-bedrooms-4-5-bathrooms-multigenerational-house-plan",
+ "variants": [
+  {
+   "title": "Default Title",
+   "price": "2200.00",
+   "vid": "45071136653369"
+  }
+ ],
+ "gallery_count": 7
+}

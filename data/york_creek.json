@@ -1,0 +1,33 @@
+{
+ "source": "shopify_store",
+ "slug": "york_creek",
+ "name": "The York Creek",
+ "style": "Barndominium",
+ "archetype": "Barndominium Plan",
+ "beds": "4",
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "Barndo",
+  "Barndominium"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/c8a17bcfd6b944098121ebe22cb2fdec/c8a17bcfd6b944098121ebe22cb2fdec.HD-720p-1.6Mbps-61378170.mp4"
+ },
+ "handle": "york-creek-barndominium-plan-modern-farmhouse-steel-framed-4-bed-3-5-baths-design-blueprints",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/york-creek-barndominium-plan-modern-farmhouse-steel-framed-4-bed-3-5-baths-design-blueprints",
+ "variants": [
+  {
+   "title": "PDF Study Set (Not For Construction)",
+   "price": "99.00",
+   "vid": "45434049986617"
+  },
+  {
+   "title": "PDF Construction Set",
+   "price": "1600.00",
+   "vid": "45434049953849"
+  }
+ ],
+ "gallery_count": 9
+}

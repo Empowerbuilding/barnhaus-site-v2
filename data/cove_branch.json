@@ -1,0 +1,34 @@
+{
+ "source": "shopify_store",
+ "slug": "cove_branch",
+ "name": "The Cove Branch",
+ "style": "Hill Country Barndominium",
+ "archetype": "Hill Country Barndominium Plan",
+ "beds": "3",
+ "baths": "2",
+ "sqft": null,
+ "feats": [
+  "Barndominium",
+  "Barnhaus Plans",
+  "Single Slope Home"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/8545886f51ee46f8a7297d005e453d7a/8545886f51ee46f8a7297d005e453d7a.HD-720p-1.6Mbps-61378155.mp4"
+ },
+ "handle": "cove-branch-barndominium-plan-modern-farmhouse-3-bed-pdf-download",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/cove-branch-barndominium-plan-modern-farmhouse-3-bed-pdf-download",
+ "variants": [
+  {
+   "title": "PDF Study Set (Not For Construction)",
+   "price": "99.00",
+   "vid": "45438944903225"
+  },
+  {
+   "title": "PDF Construction Set",
+   "price": "1200.00",
+   "vid": "45438944870457"
+  }
+ ],
+ "gallery_count": 6
+}

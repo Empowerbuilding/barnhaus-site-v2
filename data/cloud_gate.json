@@ -1,0 +1,31 @@
+{
+ "source": "shopify_store",
+ "slug": "cloud_gate",
+ "name": "The Cloud Gate",
+ "style": "Modern Farmhouse Barndominium",
+ "archetype": "Modern Farmhouse Barndominium Plan",
+ "beds": null,
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "Attached Shop",
+  "Barndominium",
+  "Barndominium Shop",
+  "Metal Building",
+  "Modern Barn"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/a7c38f947dbc4f6cbb27cdf0e39e703b/a7c38f947dbc4f6cbb27cdf0e39e703b.HD-720p-1.6Mbps-61378165.mp4"
+ },
+ "handle": "cloud-gate-barndominium-plan-modern-farmhouse-2275-sf-pdf-download",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/cloud-gate-barndominium-plan-modern-farmhouse-2275-sf-pdf-download",
+ "variants": [
+  {
+   "title": "Default Title",
+   "price": "1200.00",
+   "vid": "45071137079353"
+  }
+ ],
+ "gallery_count": 9
+}

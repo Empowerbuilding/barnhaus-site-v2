@@ -1,0 +1,36 @@
+{
+ "source": "shopify_store",
+ "slug": "villa",
+ "name": "The Villa",
+ "style": "Mid-Century Modern Barndominium",
+ "archetype": "Mid-Century Modern Barndominium Plan",
+ "beds": "2",
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "Barndominium",
+  "Mid Century",
+  "Mid Century Modern",
+  "Steel",
+  "Steel Framed Home"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/b7ab53136ece4249966a1caabceb239a/b7ab53136ece4249966a1caabceb239a.HD-720p-1.6Mbps-61378160.mp4"
+ },
+ "handle": "mid-century-modern-barndominium-plan-2-bed-carport-pdf",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/mid-century-modern-barndominium-plan-2-bed-carport-pdf",
+ "variants": [
+  {
+   "title": "PDF Study Set (Not For Construction)",
+   "price": "99.00",
+   "vid": "45433930940473"
+  },
+  {
+   "title": "PDF Construction Set",
+   "price": "1600.00",
+   "vid": "45433922682937"
+  }
+ ],
+ "gallery_count": 9
+}

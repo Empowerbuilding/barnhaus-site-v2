@@ -1,0 +1,32 @@
+{
+ "source": "shopify_store",
+ "slug": "rhone_river",
+ "name": "The Rhone River",
+ "style": "House",
+ "archetype": "House Plan",
+ "beds": "4",
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "Barndominium",
+  "Contemporary Home",
+  "Custom Home Design",
+  "Industrial Home",
+  "Industrial Loft",
+  "Steel Framed"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/cef0dd1cc1c3471eab2af343cba087d6/cef0dd1cc1c3471eab2af343cba087d6.HD-720p-1.6Mbps-61378167.mp4"
+ },
+ "handle": "rhone-river-house-plan-4-bed-industrial-loft-blueprints-pdf-download",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/rhone-river-house-plan-4-bed-industrial-loft-blueprints-pdf-download",
+ "variants": [
+  {
+   "title": "Default Title",
+   "price": "1600.00",
+   "vid": "45071136849977"
+  }
+ ],
+ "gallery_count": 8
+}

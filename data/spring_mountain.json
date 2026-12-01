@@ -1,0 +1,30 @@
+{
+ "source": "shopify_store",
+ "slug": "spring_mountain",
+ "name": "The Spring Mountain",
+ "style": "Modern Mountain Barndominium",
+ "archetype": "Modern Mountain Barndominium Plan",
+ "beds": null,
+ "baths": null,
+ "sqft": null,
+ "feats": [],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/2cf291fcdf924b2bbf23f53b292b43ea/2cf291fcdf924b2bbf23f53b292b43ea.HD-1080p-7.2Mbps-83768982.mp4"
+ },
+ "handle": "spring-mountain",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/spring-mountain",
+ "variants": [
+  {
+   "title": "PDF Study Set (Not for Construction)",
+   "price": "99.00",
+   "vid": "45828587978809"
+  },
+  {
+   "title": "PDF Construction Set",
+   "price": "2200.00",
+   "vid": "45828587946041"
+  }
+ ],
+ "gallery_count": 12
+}

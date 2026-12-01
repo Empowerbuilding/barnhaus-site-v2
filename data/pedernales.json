@@ -1,0 +1,37 @@
+{
+ "source": "shopify_store",
+ "slug": "pedernales",
+ "name": "The Pedernales",
+ "style": "Modern Farmhouse",
+ "archetype": "Modern Farmhouse Plan",
+ "beds": "4",
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "Barndominium",
+  "Metal Framing",
+  "Mid Century",
+  "Mid Century Modern",
+  "River Home",
+  "Riverfront Home"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/4a47bd3f03e64efb94b7abf12614e1f4/4a47bd3f03e64efb94b7abf12614e1f4.HD-720p-1.6Mbps-61378157.mp4"
+ },
+ "handle": "the-pedernales-barndominium-4-bedrooms-3-baths-2-973-sf-living-riverfront-home-design-blueprints",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/the-pedernales-barndominium-4-bedrooms-3-baths-2-973-sf-living-riverfront-home-design-blueprints",
+ "variants": [
+  {
+   "title": "PDF Study Set (Not For Construction)",
+   "price": "99.00",
+   "vid": "45434011680825"
+  },
+  {
+   "title": "PDF Construction Set",
+   "price": "1600.00",
+   "vid": "45434011648057"
+  }
+ ],
+ "gallery_count": 6
+}

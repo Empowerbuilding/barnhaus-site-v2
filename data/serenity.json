@@ -1,0 +1,40 @@
+{
+ "source": "shopify_store",
+ "slug": "serenity",
+ "name": "The Serenity",
+ "style": "Mid-Century Modern House",
+ "archetype": "Mid-Century Modern House Plan",
+ "beds": "3",
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "Luxury Home",
+  "Midcentury",
+  "Midcentury Home",
+  "Midcentury Modern"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/d1f8864858e4445783dbd6867beea99c/d1f8864858e4445783dbd6867beea99c.HD-720p-2.1Mbps-61378172.mp4"
+ },
+ "handle": "serenity-a-mid-century-modern-luxury-house-plan-3-bedroom-3-bath-design-blueprints",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/serenity-a-mid-century-modern-luxury-house-plan-3-bedroom-3-bath-design-blueprints",
+ "variants": [
+  {
+   "title": "PDF Study Set (Not for Construction)",
+   "price": "99.00",
+   "vid": "45392513728569"
+  },
+  {
+   "title": "PDF Construction Set",
+   "price": "1600.00",
+   "vid": "45392513695801"
+  },
+  {
+   "title": "PDF Construction Set (Mirrored)",
+   "price": "1800.00",
+   "vid": "45392513761337"
+  }
+ ],
+ "gallery_count": 9
+}

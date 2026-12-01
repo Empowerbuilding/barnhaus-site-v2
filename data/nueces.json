@@ -1,0 +1,28 @@
+{
+ "source": "shopify_store",
+ "slug": "nueces",
+ "name": "The Nueces",
+ "style": "Barndominium",
+ "archetype": "Barndominium Plan",
+ "beds": "2",
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "Barndominium",
+  "Pole Barn"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/903ea0346d784274be33d2fde6bcdf05/903ea0346d784274be33d2fde6bcdf05.HD-720p-1.6Mbps-61378161.mp4"
+ },
+ "handle": "the-nueces-barndominium-2-bedroom-2-bathroom-modern-farmhouse-metal-building-plan-drawing",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/the-nueces-barndominium-2-bedroom-2-bathroom-modern-farmhouse-metal-building-plan-drawing",
+ "variants": [
+  {
+   "title": "Default Title",
+   "price": "1200.00",
+   "vid": "45071136686137"
+  }
+ ],
+ "gallery_count": 8
+}

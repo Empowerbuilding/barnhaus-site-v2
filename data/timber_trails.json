@@ -1,0 +1,31 @@
+{
+ "source": "shopify_store",
+ "slug": "timber_trails",
+ "name": "The Timber Trails",
+ "style": "Barndominium",
+ "archetype": "Barndominium Plan",
+ "beds": "5",
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "2 Story Home",
+  "Barndominium",
+  "Country Home",
+  "Metal Framing",
+  "Steel Framed Home"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/a39aa9c388794a9aa44c489b8dac4a8c/a39aa9c388794a9aa44c489b8dac4a8c.HD-720p-1.6Mbps-61378164.mp4"
+ },
+ "handle": "timber-trails-barndominium-plan-modern-farmhouse-design-pdf-download",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/timber-trails-barndominium-plan-modern-farmhouse-design-pdf-download",
+ "variants": [
+  {
+   "title": "Default Title",
+   "price": "2200.00",
+   "vid": "45071137013817"
+  }
+ ],
+ "gallery_count": 6
+}

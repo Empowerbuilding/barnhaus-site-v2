@@ -1,0 +1,35 @@
+{
+ "source": "shopify_store",
+ "slug": "whiskey",
+ "name": "The Whiskey",
+ "style": "Modern Steel Farmhouse",
+ "archetype": "Modern Steel Farmhouse Plan",
+ "beds": null,
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "Barndominium",
+  "Barndominium Design",
+  "Outdoor Patio",
+  "Steel Frame"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/47fd2fb366634f1989f6f9e7400c0b81/47fd2fb366634f1989f6f9e7400c0b81.HD-720p-1.6Mbps-61378169.mp4"
+ },
+ "handle": "the-whiskey-barndominium-a-modern-steel-framed-farmhouse-3-bed-3-5-baths-design-blueprints",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/the-whiskey-barndominium-a-modern-steel-framed-farmhouse-3-bed-3-5-baths-design-blueprints",
+ "variants": [
+  {
+   "title": "PDF Study Set (Not For Construction)",
+   "price": "99.00",
+   "vid": "45433996640313"
+  },
+  {
+   "title": "PDF Construction Set",
+   "price": "1600.00",
+   "vid": "45433996607545"
+  }
+ ],
+ "gallery_count": 9
+}

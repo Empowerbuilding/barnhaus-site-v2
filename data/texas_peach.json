@@ -1,0 +1,30 @@
+{
+ "source": "shopify_store",
+ "slug": "texas_peach",
+ "name": "The Texas Peach",
+ "style": "Barndominium",
+ "archetype": "Barndominium Plan",
+ "beds": "1",
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "Barndominium",
+  "Ensuite",
+  "Mid Century",
+  "Mid Century Modern"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/aa9f29d1eb5a4959b6b21ca39ca479de/aa9f29d1eb5a4959b6b21ca39ca479de.HD-720p-1.6Mbps-61378158.mp4"
+ },
+ "handle": "texas-peach-barndominium-blueprint-mid-century-modern-1-bed-1-5-bath",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/texas-peach-barndominium-blueprint-mid-century-modern-1-bed-1-5-bath",
+ "variants": [
+  {
+   "title": "Default Title",
+   "price": "850.00",
+   "vid": "45071136751673"
+  }
+ ],
+ "gallery_count": 5
+}

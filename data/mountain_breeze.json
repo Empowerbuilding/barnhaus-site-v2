@@ -1,0 +1,28 @@
+{
+ "source": "shopify_store",
+ "slug": "mountain_breeze",
+ "name": "The Mountain Breeze",
+ "style": "Barndominium",
+ "archetype": "Barndominium Plan",
+ "beds": "4",
+ "baths": null,
+ "sqft": null,
+ "feats": [
+  "Barndominium",
+  "Rustic"
+ ],
+ "video": {
+  "type": "mp4",
+  "url": "https://cdn.shopify.com/videos/c/vp/9f08a953f52c498a8d556320b1e201a4/9f08a953f52c498a8d556320b1e201a4.HD-720p-1.6Mbps-61378173.mp4"
+ },
+ "handle": "mountain-breeze-barndominium-4-bedroom-3-baths-2-784-sf-living-home-design-blueprints",
+ "store_url": "https://store.barnhaussteelbuilders.com/products/mountain-breeze-barndominium-4-bedroom-3-baths-2-784-sf-living-home-design-blueprints",
+ "variants": [
+  {
+   "title": "Default Title",
+   "price": "1600.00",
+   "vid": "45071136784441"
+  }
+ ],
+ "gallery_count": 8
+}
