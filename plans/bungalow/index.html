@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=18">
+<link rel="stylesheet" href="/assets/style.css?v=19">
 </head>
 <body class="pdp">
 
@@ -97,8 +97,8 @@
           </div>
           <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com/cart/45071137046585:1">Buy Plan Set — $850</a>
           
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free &rarr;</a>
-          <a class="calc-cta" href="https://barnhaussteelbuilders.com/cost-calculator"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h8M8 18h4"/></svg><span>Estimate your build cost — free tool</span><b class="arr">&rarr;</b></a>
+          <a class="txtlink" href="#" onclick="return openCustomizeFlow()">Customize free &rarr;</a>
+          <a class="calc-cta" href="#" onclick="return openCalcModal()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h8M8 18h4"/></svg><span>Estimate your build cost — free tool</span><b class="arr">&rarr;</b></a>
           <div class="trust">
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
@@ -266,5 +266,452 @@ document.querySelectorAll('.player').forEach(function(p){
   }
 })();
 </script>
+
+<!-- ==== Style Swap + Calc Concierge (ported from store) ==== -->
+<div id="sd-drawer-overlay" style="display:none;position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,0.3);" onclick="closeStyleDrawer()"></div>
+
+<div id="style-drawer" style="display:none;position:fixed;bottom:0;left:50%;transform:translateX(-50%);z-index:10001;background:#1C1C1C;border-radius:20px 20px 0 0;border-top:1px solid #333;max-height:55vh;overflow:hidden;width:100%;max-width:600px;" onclick="event.stopPropagation()">
+  <div id="sd-drag-handle" style="width:100%;padding:20px 0 20px;text-align:center;cursor:grab;user-select:none;-webkit-tap-highlight-color:transparent;">
+    <div style="width:40px;height:4px;background:#555;border-radius:2px;margin:0 auto;pointer-events:none;"></div>
+  </div>
+  <div id="sd-inner" style="overflow-y:auto;-webkit-overflow-scrolling:touch;padding:0 16px 24px;max-height:calc(55vh - 34px);">
+    <div id="sd-header" style="text-align:center;margin-bottom:12px;">
+      <h4 style="color:#fff;margin:0 0 4px;font-size:1rem;font-weight:700;">Make It Yours</h4>
+      <p style="color:#9ca3af;font-size:0.8rem;margin:0;">Pick a style to visualize this plan</p>
+    </div>
+    <div id="sd-presets" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:16px;">
+      <button class="sd-preset-btn" onclick="runDrawerSwap('Modern')" style="padding:8px 14px;border-radius:8px;border:1px solid #333;background:#252525;color:#d1d5db;font-size:0.82rem;cursor:pointer;">Modern</button>
+      <button class="sd-preset-btn" onclick="runDrawerSwap('Rustic')" style="padding:8px 14px;border-radius:8px;border:1px solid #333;background:#252525;color:#d1d5db;font-size:0.82rem;cursor:pointer;">Rustic</button>
+      <button class="sd-preset-btn" onclick="runDrawerSwap('Hill Country')" style="padding:8px 14px;border-radius:8px;border:1px solid #333;background:#252525;color:#d1d5db;font-size:0.82rem;cursor:pointer;">Hill Country</button>
+      <button class="sd-preset-btn" onclick="runDrawerSwap('Traditional')" style="padding:8px 14px;border-radius:8px;border:1px solid #333;background:#252525;color:#d1d5db;font-size:0.82rem;cursor:pointer;">Traditional</button>
+      <button class="sd-preset-btn" onclick="runDrawerSwap('Farmhouse')" style="padding:8px 14px;border-radius:8px;border:1px solid #333;background:#252525;color:#d1d5db;font-size:0.82rem;cursor:pointer;">Farmhouse</button>
+      <button class="sd-preset-btn" onclick="runDrawerSwap('Contemporary')" style="padding:8px 14px;border-radius:8px;border:1px solid #333;background:#252525;color:#d1d5db;font-size:0.82rem;cursor:pointer;">Contemporary</button>
+      <button class="sd-preset-btn" onclick="runDrawerSwap('Modern Farmhouse')" style="padding:8px 14px;border-radius:8px;border:1px solid #333;background:#252525;color:#d1d5db;font-size:0.82rem;cursor:pointer;">Modern Farmhouse</button>
+      <button class="sd-preset-btn" onclick="runDrawerSwap('Coastal')" style="padding:8px 14px;border-radius:8px;border:1px solid #333;background:#252525;color:#d1d5db;font-size:0.82rem;cursor:pointer;">Coastal</button>
+      <button class="sd-preset-btn" onclick="runDrawerSwap('Industrial')" style="padding:8px 14px;border-radius:8px;border:1px solid #333;background:#252525;color:#d1d5db;font-size:0.82rem;cursor:pointer;">Industrial</button>
+      <button class="sd-preset-btn" onclick="runDrawerSwap('Mediterranean')" style="padding:8px 14px;border-radius:8px;border:1px solid #333;background:#252525;color:#d1d5db;font-size:0.82rem;cursor:pointer;">Mediterranean</button>
+    </div>
+    <div id="sd-custom-area" style="border-top:1px solid #333;padding-top:12px;">
+      <p style="color:#9ca3af;font-size:0.8rem;margin:0 0 8px;text-align:center;">or describe your own style</p>
+      <textarea id="sd-custom-prompt" style="width:100%;background:#252525;border:1px solid #333;border-radius:8px;color:#e5e5e5;padding:10px;font-size:0.85rem;resize:none;box-sizing:border-box;" rows="2" placeholder="e.g. dark cedar siding with black metal roof…"></textarea>
+      <div class="sd-btn-row" style="display:flex;gap:8px;margin-top:8px;">
+        <button onclick="enhanceDrawerPrompt()" title="Rewrites your description to get better AI results" style="flex:1;padding:9px;border-radius:8px;border:1px solid #B8860B;background:transparent;color:#B8860B;font-size:0.82rem;cursor:pointer;">✨ Improve Prompt</button>
+        <button onclick="runDrawerCustom()" style="flex:1;padding:9px;border-radius:8px;border:none;background:#B8860B;color:#fff;font-size:0.82rem;font-weight:700;cursor:pointer;">Apply Style</button>
+      </div>
+    </div>
+    <div id="sd-generating" style="display:none;text-align:center;padding:16px 0;">
+      <p style="color:#B8860B;font-size:0.9rem;margin:0;">✨ Generating your style…</p>
+    </div>
+    <div id="sd-upsell" style="display:none;text-align:center;padding:12px 0;">
+      <p style="color:#9ca3af;font-size:0.85rem;margin:0 0 10px;">You've used all your style credits.</p>
+      <a href="https://store.barnhaussteelbuilders.com/products/5-style-credits" style="display:inline-block;padding:10px 20px;background:#B8860B;color:#fff;border-radius:8px;text-decoration:none;font-size:0.85rem;font-weight:600;">Buy 5 credits for $5 →</a>
+    </div>
+    <div id="sd-credit-bar" style="display:none;text-align:center;margin-top:12px;">
+      <span id="sd-credit-count" style="color:#B8860B;font-size:0.82rem;font-weight:600;"></span>
+    </div>
+  </div>
+</div>
+
+<div id="sd-modal" style="display:none;position:fixed;inset:0;z-index:10002;">
+  <div style="position:absolute;inset:0;background:rgba(0,0,0,0.8);" onclick="closeGateModal()"></div>
+  <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#1C1C1C;border:1px solid #333;border-radius:12px;padding:28px;width:90%;max-width:380px;max-height:90vh;overflow-y:auto;">
+    <h4 style="color:#fff;margin:0 0 8px;font-size:1.1rem;">Unlock More Styles</h4>
+    <p style="color:#9ca3af;font-size:0.85rem;margin:0 0 16px;">Enter your info to get <strong style="color:#fff;">3 free style credits</strong>.</p>
+    <input id="sd-modal-name" type="text" placeholder="Your name" autocomplete="name" style="width:100%;background:#252525;border:1px solid #333;border-radius:8px;color:#e5e5e5;padding:10px;font-size:0.9rem;margin-bottom:10px;box-sizing:border-box;">
+    <input id="sd-modal-email" type="email" placeholder="Email address" autocomplete="email" style="width:100%;background:#252525;border:1px solid #333;border-radius:8px;color:#e5e5e5;padding:10px;font-size:0.9rem;margin-bottom:10px;box-sizing:border-box;">
+    <input id="sd-modal-phone" type="tel" placeholder="Phone number" autocomplete="tel" style="width:100%;background:#252525;border:1px solid #333;border-radius:8px;color:#e5e5e5;padding:10px;font-size:0.9rem;margin-bottom:12px;box-sizing:border-box;">
+    <div style="margin-bottom:12px;">
+      <p style="color:#9ca3af;font-size:0.78rem;font-weight:600;margin:0 0 6px;">What are you planning to build?</p>
+      <div id="sd-pill-project" style="display:flex;flex-wrap:wrap;gap:6px;">
+        <button type="button" data-value="custom_home" data-label="Custom home" style="padding:6px 11px;border-radius:8px;border:1px solid #444;background:#252525;color:#d1d5db;font-size:0.78rem;font-weight:500;cursor:pointer;">Custom home</button>
+        <button type="button" data-value="barndominium" data-label="Barndominium" style="padding:6px 11px;border-radius:8px;border:1px solid #444;background:#252525;color:#d1d5db;font-size:0.78rem;font-weight:500;cursor:pointer;">Barndominium</button>
+        <button type="button" data-value="shop_garage" data-label="Shop / garage" style="padding:6px 11px;border-radius:8px;border:1px solid #444;background:#252525;color:#d1d5db;font-size:0.78rem;font-weight:500;cursor:pointer;">Shop / garage</button>
+        <button type="button" data-value="unsure" data-label="Not sure" style="padding:6px 11px;border-radius:8px;border:1px solid #444;background:#252525;color:#d1d5db;font-size:0.78rem;font-weight:500;cursor:pointer;">Not sure</button>
+      </div>
+    </div>
+    <div style="margin-bottom:12px;">
+      <p style="color:#9ca3af;font-size:0.78rem;font-weight:600;margin:0 0 6px;">What's your budget range (roughly)?</p>
+      <div id="sd-pill-budget" style="display:flex;flex-wrap:wrap;gap:6px;">
+        <button type="button" data-value="under_150k" data-label="Under $150k" style="padding:6px 11px;border-radius:8px;border:1px solid #444;background:#252525;color:#d1d5db;font-size:0.78rem;font-weight:500;cursor:pointer;">Under $150k</button>
+        <button type="button" data-value="150_300k" data-label="$150–300k" style="padding:6px 11px;border-radius:8px;border:1px solid #444;background:#252525;color:#d1d5db;font-size:0.78rem;font-weight:500;cursor:pointer;">$150–300k</button>
+        <button type="button" data-value="300_600k" data-label="$300–600k" style="padding:6px 11px;border-radius:8px;border:1px solid #444;background:#252525;color:#d1d5db;font-size:0.78rem;font-weight:500;cursor:pointer;">$300–600k</button>
+        <button type="button" data-value="600k_1m" data-label="$600k–$1M" style="padding:6px 11px;border-radius:8px;border:1px solid #444;background:#252525;color:#d1d5db;font-size:0.78rem;font-weight:500;cursor:pointer;">$600k–$1M</button>
+        <button type="button" data-value="1m_3m" data-label="$1M–$3M" style="padding:6px 11px;border-radius:8px;border:1px solid #444;background:#252525;color:#d1d5db;font-size:0.78rem;font-weight:500;cursor:pointer;">$1M–$3M</button>
+        <button type="button" data-value="unsure" data-label="Not sure" style="padding:6px 11px;border-radius:8px;border:1px solid #444;background:#252525;color:#d1d5db;font-size:0.78rem;font-weight:500;cursor:pointer;">Not sure</button>
+      </div>
+    </div>
+    <div id="sd-kit-offer" style="display:none;background:rgba(184,134,11,0.1);border:1px solid rgba(184,134,11,0.35);border-radius:8px;padding:12px;margin-bottom:12px;">
+      <p style="color:#d1d5db;font-size:0.78rem;margin:0;">💡 <strong style="color:#fff;">Steel building kits can stretch your budget a lot further</strong> — many of our barndominium and shop customers go this route.</p>
+      <p style="color:#9ca3af;font-size:0.78rem;margin:6px 0 8px;">Want us to connect you with kit suppliers?</p>
+      <div style="display:flex;gap:6px;">
+        <button type="button" id="sd-kit-yes" data-label="Yes" style="padding:6px 11px;border-radius:8px;border:1px solid #444;background:#252525;color:#d1d5db;font-size:0.78rem;font-weight:500;cursor:pointer;">Yes</button>
+        <button type="button" id="sd-kit-no" data-label="No" style="padding:6px 11px;border-radius:8px;border:1px solid #444;background:#252525;color:#d1d5db;font-size:0.78rem;font-weight:500;cursor:pointer;">No</button>
+      </div>
+    </div>
+    <label style="display:flex;align-items:flex-start;gap:8px;margin-bottom:14px;cursor:pointer;">
+      <input id="sd-modal-sms-consent" type="checkbox" style="margin-top:3px;">
+      <span style="color:#9ca3af;font-size:0.75rem;">Text me design tips and offers (no spam)</span>
+    </label>
+    <button id="sd-modal-submit" onclick="submitGateModal()" style="width:100%;padding:12px;border-radius:8px;border:none;background:linear-gradient(135deg,#B8860B,#DAA520);color:#fff;font-size:0.95rem;font-weight:700;cursor:pointer;">Get My 3 Free Credits</button>
+    <div id="sd-modal-error" style="display:none;color:#f87171;font-size:0.8rem;margin-top:10px;text-align:center;"></div>
+  </div>
+</div>
+
+<button id="lb-make-it-yours" onclick="event.stopPropagation(); openStyleDrawer()">🎨 Style This Image</button>
+<div id="lb-compare-bar" style="position:fixed;bottom:84px;left:50%;transform:translateX(-50%);z-index:10000;display:none;background:rgba(0,0,0,0.7);border-radius:20px;padding:4px;white-space:nowrap;align-items:center;gap:4px;">
+  <button id="lb-show-generated" onclick="event.stopPropagation(); lbShowView('generated')" style="padding:6px 14px;border-radius:16px;border:none;font-size:0.8rem;font-weight:600;cursor:pointer;background:#B8860B;color:#fff;">Generated</button>
+  <button id="lb-show-original" onclick="event.stopPropagation(); lbShowView('original')" style="padding:6px 14px;border-radius:16px;border:none;font-size:0.8rem;font-weight:600;cursor:pointer;background:transparent;color:#fff;">Original</button>
+  <button id="lb-download-btn" onclick="event.stopPropagation(); lbDownload()" title="Download styled image" style="padding:6px 10px;border-radius:16px;border:none;font-size:0.85rem;cursor:pointer;background:transparent;color:#fff;line-height:1;">⬇️</button>
+</div>
+
+<div id="calc-overlay">
+  <div id="calc-panel">
+    <button id="calc-close" onclick="closeCalcModal()" aria-label="Close">✕</button>
+    <iframe id="calc-iframe" src="" title="Barnhaus Design Concierge" allow="camera; microphone"></iframe>
+  </div>
+</div>
+
+
+<script>
+(function(){
+  var SWAP_API = 'https://n8n.empowerbuilding.ai/webhook/barnhaus-style-swap';
+  var CREDIT_API = 'https://n8n.empowerbuilding.ai/webhook/barnhaus-style-credits';
+  var ENHANCE_API = 'https://n8n.empowerbuilding.ai/webhook/enhance-prompt';
+  var LS_EMAIL = 'bh_style_email', LS_COUNT = 'bh_swap_count';
+  var PRODUCT_HANDLE = 'the-bungalow-barndominium-3-bedrooms-2-baths-860-sf-living-tiny-home-design-blueprints';
+  var PRODUCT_TITLE = "The Bungalow";
+  var CONCIERGE_BASE = 'https://modify.barnhaussteelbuilders.com';
+
+  function getOrCreateAnonId() {
+    var m = document.cookie.match(/(^|;\s*)bh_anon_id=([^;]+)/);
+    if (m) return m[2];
+    var id = 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
+      var r = Math.random() * 16 | 0;
+      return (c === 'x' ? r : (r & 0x3 | 0x8)).toString(16);
+    });
+    var exp = new Date(Date.now() + 365*24*60*60*1000).toUTCString();
+    document.cookie = 'bh_anon_id=' + id + '; expires=' + exp + '; path=/; SameSite=Lax';
+    return id;
+  }
+  var ANON_ID = getOrCreateAnonId();
+  var userEmail = localStorage.getItem(LS_EMAIL) || null;
+  var swapCount = parseInt(localStorage.getItem(LS_COUNT) || '0');
+  var creditsRemaining = null;
+  var pendingPreset = null, pendingCustom = null;
+  var aiResults = {};
+  var currentOriginalUrl = null;
+  var viewingGenerated = true;
+
+  var lb = document.getElementById('lightbox'), lbi = document.getElementById('lightbox-img');
+  var zoomables = [].slice.call(document.querySelectorAll('.zoomable'));
+  var makeBtn = document.getElementById('lb-make-it-yours');
+  var cmpBar = document.getElementById('lb-compare-bar');
+
+  function syncCurrentImage() {
+    if (typeof lbIdx === 'undefined' || lbIdx < 0 || !zoomables[lbIdx]) return;
+    currentOriginalUrl = zoomables[lbIdx].src;
+    if (aiResults[currentOriginalUrl] && viewingGenerated) {
+      lbi.src = aiResults[currentOriginalUrl];
+    } else if (lbi.src !== currentOriginalUrl) {
+      lbi.src = currentOriginalUrl;
+    }
+    updateCompareBar();
+  }
+
+  // wrap the page's lightbox navigation so every view change syncs
+  var origLbShow = window.lbShow;
+  window.lbShow = function(i) { if (origLbShow) origLbShow(i); requestAnimationFrame(syncCurrentImage); };
+
+  // show/hide Style This Image with lightbox open state
+  if (lb) new MutationObserver(function() {
+    var open = lb.classList.contains('open');
+    makeBtn.style.display = open ? 'block' : 'none';
+    if (!open) { cmpBar.style.display = 'none'; }
+  }).observe(lb, { attributes: true, attributeFilter: ['class'] });
+
+  function updateCompareBar() {
+    if (currentOriginalUrl && aiResults[currentOriginalUrl] && lb && lb.classList.contains('open')) {
+      cmpBar.style.display = 'flex';
+      updateCompareButtons();
+    } else {
+      cmpBar.style.display = 'none';
+    }
+  }
+  function updateCompareButtons() {
+    document.getElementById('lb-show-generated').style.background = viewingGenerated ? '#B8860B' : 'transparent';
+    document.getElementById('lb-show-original').style.background = !viewingGenerated ? '#B8860B' : 'transparent';
+  }
+  window.lbShowView = function(which) {
+    if (!currentOriginalUrl || !aiResults[currentOriginalUrl]) return;
+    viewingGenerated = which === 'generated';
+    if (viewingGenerated) { lbi.src = aiResults[currentOriginalUrl]; }
+    else { lbi.src = currentOriginalUrl; }
+    updateCompareButtons();
+  };
+  window.lbDownload = async function() {
+    if (!currentOriginalUrl || !aiResults[currentOriginalUrl]) return;
+    var url = aiResults[currentOriginalUrl];
+    try {
+      var res = await fetch(url);
+      var blob = await res.blob();
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'barnhaus-styled-plan.jpg';
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      URL.revokeObjectURL(a.href);
+    } catch(e) { window.open(url, '_blank'); }
+  };
+
+  window.openStyleDrawer = function() {
+    var d = document.getElementById('style-drawer');
+    d.style.display = 'block';
+    d.style.transform = 'translateX(-50%)';
+    document.getElementById('sd-drawer-overlay').style.display = 'block';
+    document.body.classList.add('bh-overlay-open');
+    setDrawerState('presets');
+    updateCreditBar();
+  };
+  window.closeStyleDrawer = function() {
+    var d = document.getElementById('style-drawer');
+    d.style.transition = 'transform 0.25s ease';
+    d.style.transform = 'translateX(-50%) translateY(100%)';
+    setTimeout(function() {
+      d.style.display = 'none';
+      d.style.transform = 'translateX(-50%)';
+      d.style.transition = '';
+      document.body.classList.remove('bh-overlay-open');
+    }, 250);
+    document.getElementById('sd-drawer-overlay').style.display = 'none';
+  };
+  // swipe down to dismiss
+  (function() {
+    var d = document.getElementById('style-drawer');
+    var startY = 0, lastY = 0, active = false;
+    d.addEventListener('touchstart', function(e) {
+      var rect = d.getBoundingClientRect();
+      var y = e.touches[0].clientY;
+      if (y - rect.top <= 80) { startY = y; lastY = y; active = true; d.style.transition = 'none'; }
+    }, { passive: false });
+    d.addEventListener('touchmove', function(e) {
+      if (!active) return;
+      var delta = e.touches[0].clientY - startY;
+      if (delta > 0) { e.preventDefault(); lastY = e.touches[0].clientY; d.style.transform = 'translateX(-50%) translateY(' + delta + 'px)'; }
+    }, { passive: false });
+    d.addEventListener('touchend', function() {
+      if (!active) return;
+      active = false;
+      var delta = lastY - startY;
+      if (delta > 50) { closeStyleDrawer(); }
+      else { d.style.transition = 'transform 0.2s ease'; d.style.transform = 'translateX(-50%)'; setTimeout(function(){ d.style.transition=''; }, 200); }
+    }, { passive: false });
+  })();
+
+  function updateCreditBar() {
+    var bar = document.getElementById('sd-credit-bar');
+    var count = document.getElementById('sd-credit-count');
+    if (creditsRemaining !== null) {
+      bar.style.display = 'block';
+      count.textContent = '✨ ' + creditsRemaining + ' credit' + (creditsRemaining !== 1 ? 's' : '') + ' remaining';
+    }
+  }
+  function setDrawerState(state) {
+    ['sd-header','sd-presets','sd-custom-area','sd-generating','sd-upsell','sd-credit-bar'].forEach(function(id) {
+      var el = document.getElementById(id); if (el) el.style.display = 'none';
+    });
+    if (state === 'presets') {
+      ['sd-header','sd-presets','sd-custom-area'].forEach(function(id) {
+        var el = document.getElementById(id); if (el) el.style.display = id === 'sd-presets' ? 'flex' : 'block';
+      });
+      if (creditsRemaining !== null) { var cb = document.getElementById('sd-credit-bar'); if (cb) cb.style.display = 'block'; }
+    } else if (state === 'generating') {
+      var el = document.getElementById('sd-generating'); if (el) el.style.display = 'block';
+    } else if (state === 'upsell') {
+      ['sd-upsell','sd-credit-bar'].forEach(function(id) { var el = document.getElementById(id); if (el) el.style.display = 'block'; });
+    }
+  }
+
+  async function doSwap(preset, customPrompt) {
+    if (!currentOriginalUrl) return;
+    var swapTargetUrl = currentOriginalUrl;
+    setDrawerState('generating');
+    try {
+      var body = { email: userEmail || '', imageUrl: swapTargetUrl, is_free_swap: swapCount <= 1, anonymous_id: ANON_ID, product_handle: PRODUCT_HANDLE, product_title: PRODUCT_TITLE };
+      if (customPrompt) body.customPrompt = customPrompt; else body.preset = preset;
+      var res = await fetch(SWAP_API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      var data = await res.json();
+      if (data.success && data.resultUrl) {
+        aiResults[swapTargetUrl] = data.resultUrl;
+        if (data.creditsRemaining !== null && data.creditsRemaining !== undefined) creditsRemaining = data.creditsRemaining;
+        if (currentOriginalUrl === swapTargetUrl) {
+          lbi.src = data.resultUrl;
+          viewingGenerated = true;
+          updateCompareBar();
+        }
+        closeStyleDrawer();
+        setDrawerState('presets');
+      } else {
+        setDrawerState('upsell');
+      }
+    } catch(e) {
+      setDrawerState('presets');
+      alert('Something went wrong. Please try again.');
+    }
+  }
+
+  window.runDrawerSwap = function(preset) {
+    swapCount++;
+    localStorage.setItem(LS_COUNT, swapCount);
+    if (swapCount <= 1) doSwap(preset, null);
+    else if (!userEmail) { pendingPreset = preset; pendingCustom = null; closeStyleDrawer(); openGateModal(); }
+    else if (creditsRemaining !== null && creditsRemaining <= 0) setDrawerState('upsell');
+    else doSwap(preset, null);
+  };
+  window.runDrawerCustom = function() {
+    var prompt = document.getElementById('sd-custom-prompt').value.trim();
+    if (!prompt) return;
+    swapCount++;
+    localStorage.setItem(LS_COUNT, swapCount);
+    if (swapCount <= 1) doSwap(null, prompt);
+    else if (!userEmail) { pendingPreset = null; pendingCustom = prompt; closeStyleDrawer(); openGateModal(); }
+    else if (creditsRemaining !== null && creditsRemaining <= 0) setDrawerState('upsell');
+    else doSwap(null, prompt);
+  };
+  window.enhanceDrawerPrompt = async function() {
+    var el = document.getElementById('sd-custom-prompt');
+    var prompt = el.value.trim();
+    if (!prompt || !currentOriginalUrl) return;
+    el.value = 'Enhancing…';
+    try {
+      var res = await fetch(ENHANCE_API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ prompt: prompt, imageUrl: currentOriginalUrl }) });
+      var data = await res.json();
+      el.value = data.enhancedPrompt || prompt;
+    } catch(e) { el.value = prompt; }
+  };
+
+  // lead routing pills
+  window.__sdRouting = { projectType: '', budgetRange: '', kitConsent: false, kitAnswered: false, showKitOffer: false };
+  function sdStylePill(btn, selected) {
+    btn.style.background = selected ? 'linear-gradient(135deg,#DAA520,#B8860B)' : '#252525';
+    btn.style.borderColor = selected ? '#DAA520' : '#444';
+    btn.style.color = selected ? '#fff' : '#d1d5db';
+    btn.style.fontWeight = selected ? '700' : '500';
+    var base = btn.dataset.label || (btn.dataset.label = btn.textContent.replace(/^\u2713\s*/, '').trim());
+    btn.textContent = selected ? '\u2713 ' + base : base;
+  }
+  function sdUpdateKitOffer() {
+    var r = window.__sdRouting;
+    r.showKitOffer = r.budgetRange === 'under_150k' || r.budgetRange === '150_300k' || r.projectType === 'shop_garage' || r.projectType === 'barndominium';
+    var offer = document.getElementById('sd-kit-offer');
+    if (offer) offer.style.display = r.showKitOffer ? 'block' : 'none';
+    if (!r.showKitOffer) { r.kitConsent = false; r.kitAnswered = false; }
+    var yes = document.getElementById('sd-kit-yes'), no = document.getElementById('sd-kit-no');
+    if (yes && no) { sdStylePill(yes, r.kitAnswered && r.kitConsent); sdStylePill(no, r.kitAnswered && !r.kitConsent); }
+  }
+  function sdWirePillGroup(groupId, key) {
+    var group = document.getElementById(groupId);
+    if (!group) return;
+    group.querySelectorAll('button[data-value]').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var r = window.__sdRouting;
+        r[key] = (r[key] === btn.dataset.value) ? '' : btn.dataset.value;
+        group.querySelectorAll('button[data-value]').forEach(function(b) { sdStylePill(b, b.dataset.value === r[key]); });
+        sdUpdateKitOffer();
+      });
+      sdStylePill(btn, false);
+    });
+  }
+  sdWirePillGroup('sd-pill-project', 'projectType');
+  sdWirePillGroup('sd-pill-budget', 'budgetRange');
+  var sdKitYes = document.getElementById('sd-kit-yes'), sdKitNo = document.getElementById('sd-kit-no');
+  if (sdKitYes) sdKitYes.addEventListener('click', function() { window.__sdRouting.kitConsent = true; window.__sdRouting.kitAnswered = true; sdUpdateKitOffer(); });
+  if (sdKitNo) sdKitNo.addEventListener('click', function() { window.__sdRouting.kitConsent = false; window.__sdRouting.kitAnswered = true; sdUpdateKitOffer(); });
+  sdUpdateKitOffer();
+
+  function openGateModal() {
+    document.getElementById('sd-modal').style.display = 'block';
+    document.getElementById('sd-modal-error').style.display = 'none';
+    document.body.classList.add('bh-overlay-open');
+    document.getElementById('sd-modal-name').focus();
+  }
+  window.closeGateModal = function() {
+    document.getElementById('sd-modal').style.display = 'none';
+    document.body.classList.remove('bh-overlay-open');
+  };
+  window.submitGateModal = async function() {
+    var name = document.getElementById('sd-modal-name').value.trim();
+    var email = document.getElementById('sd-modal-email').value.trim();
+    var phone = document.getElementById('sd-modal-phone').value.trim();
+    var errEl = document.getElementById('sd-modal-error');
+    if (!name || !email || !phone) { errEl.textContent = 'All fields required.'; errEl.style.display = 'block'; return; }
+    if (!/\S+@\S+\.\S+/.test(email)) { errEl.textContent = 'Enter a valid email.'; errEl.style.display = 'block'; return; }
+    var r = window.__sdRouting;
+    var btn = document.getElementById('sd-modal-submit');
+    btn.textContent = 'Getting credits…'; btn.disabled = true;
+    try {
+      var res = await fetch(CREDIT_API, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email, name: name, phone: phone, action: 'capture', product_handle: PRODUCT_HANDLE, product_title: PRODUCT_TITLE,
+          consent_sms: !!document.getElementById('sd-modal-sms-consent').checked,
+          consent_captured_at: (document.getElementById('sd-modal-sms-consent').checked || (r.showKitOffer && r.kitConsent)) ? new Date().toISOString() : undefined,
+          consent_source_url: window.location.href,
+          consent_text_version: 'v1',
+          project_type: r.projectType || undefined,
+          budget_range: r.budgetRange || undefined,
+          consent_kit: r.showKitOffer ? r.kitConsent : false }) });
+      var data = await res.json();
+      userEmail = email;
+      localStorage.setItem(LS_EMAIL, email);
+      creditsRemaining = data.credits_remaining;
+      closeGateModal();
+      if (pendingPreset || pendingCustom) {
+        openStyleDrawer();
+        doSwap(pendingPreset, pendingCustom);
+        pendingPreset = null; pendingCustom = null;
+      }
+    } catch(e) { errEl.textContent = 'Something went wrong.'; errEl.style.display = 'block'; }
+    btn.textContent = 'Get My 3 Free Credits'; btn.disabled = false;
+  };
+
+  // Customize free flow: pull the picture up + drawer from the bottom
+  window.openCustomizeFlow = function() {
+    if (zoomables.length) { lbShow(0); lb.classList.add('open'); }
+    openStyleDrawer();
+    return false;
+  };
+
+  // Design Concierge calculator overlay (same widget as store product pages)
+  var calcLoaded = false;
+  window.openCalcModal = function() {
+    var ifr = document.getElementById('calc-iframe');
+    if (!calcLoaded) {
+      ifr.src = CONCIERGE_BASE + '?mode=widget&handle=' + encodeURIComponent(PRODUCT_HANDLE);
+      calcLoaded = true;
+    }
+    document.getElementById('calc-overlay').classList.add('active');
+    document.body.style.overflow = 'hidden';
+    document.body.classList.add('bh-overlay-open');
+    return false;
+  };
+  window.closeCalcModal = function() {
+    document.getElementById('calc-overlay').classList.remove('active');
+    document.body.style.overflow = '';
+    document.body.classList.remove('bh-overlay-open');
+  };
+  document.getElementById('calc-overlay').addEventListener('click', function(e) {
+    if (e.target === this) closeCalcModal();
+  });
+  window.addEventListener('message', function(e) {
+    if (e && e.data && e.data.type === 'modConciergeClose') closeCalcModal();
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') { closeCalcModal(); closeGateModal(); }
+  });
+
+  if (userEmail) {
+    fetch(CREDIT_API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: userEmail, action: 'check' }) })
+      .then(function(r) { return r.json(); }).then(function(d) { creditsRemaining = d.credits_remaining; }).catch(function() {});
+  }
+})();
+</script>
+
 </body>
 </html>
