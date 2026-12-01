@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=20">
+<link rel="stylesheet" href="/assets/style.css?v=21">
 </head>
 <body class="pdp">
 
@@ -29,7 +29,7 @@
           <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
         </div>
         <div class="nav-cta">
-          <a class="btn-outline-dark" href="https://barnhaussteelbuilders.com/cost-calculator">Cost Calculator</a>
+          <a class="btn-outline-dark" href="/project-planner/">Project Planner</a>
           <a class="btn-gold" href="https://barnhaussteelbuilders.com/contact">Get Started</a>
         </div>
       </div>
@@ -38,7 +38,7 @@
         <a href="https://barnhaussteelbuilders.com/our-process">Our Process</a>
         <a href="/" class="active">Plan Catalog</a>
         <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
-        <a href="https://barnhaussteelbuilders.com/cost-calculator">Cost Calculator</a>
+        <a href="/project-planner/">Project Planner</a>
         <a href="https://barnhaussteelbuilders.com/contact">Get Started</a>
       </div>
     </div>
@@ -383,7 +383,7 @@ document.querySelectorAll('.player').forEach(function(p){
   </div>
 </div>
 
-<button id="lb-make-it-yours" onclick="event.stopPropagation(); openStyleDrawer()">🎨 Style This Image</button>
+<button id="lb-make-it-yours" onclick="event.stopPropagation(); openStyleDrawer()">Style This Image</button>
 <div id="lb-compare-bar" style="position:fixed;bottom:84px;left:50%;transform:translateX(-50%);z-index:10000;display:none;background:rgba(0,0,0,0.7);border-radius:20px;padding:4px;white-space:nowrap;align-items:center;gap:4px;">
   <button id="lb-show-generated" onclick="event.stopPropagation(); lbShowView('generated')" style="padding:6px 14px;border-radius:16px;border:none;font-size:0.8rem;font-weight:600;cursor:pointer;background:#B8860B;color:#fff;">Generated</button>
   <button id="lb-show-original" onclick="event.stopPropagation(); lbShowView('original')" style="padding:6px 14px;border-radius:16px;border:none;font-size:0.8rem;font-weight:600;cursor:pointer;background:transparent;color:#fff;">Original</button>

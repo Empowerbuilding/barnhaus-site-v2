@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Planner | Barnhaus Steel Builders</title>
+<meta name="description" content="Start planning your project. Map your site, place your home, and find the plan that fits your land.">
+<link rel="icon" href="/assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=21">
+<style>
+.pp-sel{position:absolute;top:12px;right:12px;z-index:6;background:rgba(20,20,20,.95);border:1px solid rgba(184,134,11,.5);border-radius:12px;padding:10px 12px;min-width:196px;box-shadow:0 12px 32px rgba(0,0,0,.5)}
+.pp-sel .t{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:8px}
+.pp-sel .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.pp-sel input[type=number]{width:58px;background:var(--card2);border:1px solid var(--bdark2);border-radius:6px;padding:5px 7px;color:var(--txt);font-size:13px;font-family:inherit;outline:none;text-align:center}
+.pp-sel input[type=number]:focus{border-color:rgba(184,134,11,.6)}
+.pp-sel .unit{font-size:10px;color:var(--txt4);font-weight:600}
+.pp-sel .pp-sbtn{background:var(--card2);border:1px solid var(--bdark2);color:var(--txt2);border-radius:6px;padding:6px 9px;font-size:11.5px;font-weight:600;cursor:pointer;font-family:inherit}
+.pp-sel .pp-sbtn:hover{border-color:rgba(184,134,11,.5);color:var(--txt)}
+.pp-sel .pp-sbtn.del{border-color:rgba(180,67,47,.5);color:#E07A5F}
+.pp-sel .pp-sbtn.del:hover{background:rgba(180,67,47,.14)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="nav-inner">
+      <div class="nav-row">
+        <a class="nav-logo" href="https://barnhaussteelbuilders.com/"><img src="/assets/logo.png" alt="Barnhaus Steel Builders Logo"></a>
+        <button class="burger" aria-label="Open menu" onclick="document.getElementById('mmenu').classList.toggle('open')">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+        <div class="nav-links">
+          <a href="https://barnhaussteelbuilders.com/services">Services</a>
+          <a href="https://barnhaussteelbuilders.com/our-process">Our Process</a>
+          <a href="/">Plan Catalog</a>
+          <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
+        </div>
+        <div class="nav-cta">
+          <a class="btn-outline-dark" href="/">Plan Catalog</a>
+          <a class="btn-gold" href="https://barnhaussteelbuilders.com/contact">Get Started</a>
+        </div>
+      </div>
+      <div class="mobile-menu" id="mmenu">
+        <a href="https://barnhaussteelbuilders.com/services">Services</a>
+        <a href="https://barnhaussteelbuilders.com/our-process">Our Process</a>
+        <a href="/">Plan Catalog</a>
+        <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
+        <a href="https://barnhaussteelbuilders.com/contact">Get Started</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="pp-hero">
+  <div class="wrap">
+    <span class="eyebrow">Barnhaus Project Planner</span>
+    <h1>Plan it <span class="grad">on your land</span> first.</h1>
+    <p>The best projects start with the site, not the floor plan. Map your property, place your home, and see how it all fits — then find the plan that matches.</p>
+    <div class="pp-steps">
+      <span class="pp-step now"><span class="n">1</span>Site Map</span>
+      <a class="pp-step link" href="/"><span class="n">2</span>Choose Your Plan</a>
+      <a class="pp-step link" href="/" title="Free estimate on every plan page"><span class="n">3</span>Estimate Costs</a>
+      <span class="pp-step link" id="pp-step-designer"><span class="n">4</span>Talk to a Designer</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-bottom:56px">
+  <div class="wrap">
+
+    <div class="pp-tool">
+      <div class="pp-bar" id="pp-bar">
+        <button class="pp-t on" data-tool="select" title="Select and move">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 3 7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/></svg>Select</button>
+        <button class="pp-t" data-tool="lot" title="Draw your property boundary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l4 13 13-4-2-9z"/></svg>Draw Lot</button>
+        <button class="pp-t" data-tool="house" title="Place your home footprint">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>House</button>
+        <button class="pp-t" data-tool="drive" title="Draw your driveway">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20c4 0 4-16 9-16s4 16 11 16"/></svg>Driveway</button>
+        <button class="pp-t" data-tool="tree" title="Mark trees to keep">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-4"/><path d="M12 2 6 12h4l-3 6h10l-3-6h4z"/></svg>Trees</button>
+        <button class="pp-t" data-tool="water" title="Mark water or wet areas">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c1.5-2 3-2 4.5 0S10 14 11.5 12 15 10 16.5 12 20 14 22 12"/></svg>Water</button>
+        <button class="pp-t" data-tool="label" title="Add a note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Label</button>
+        <button class="pp-t util" id="pp-undo" title="Undo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M3 13a9 9 0 1 0 3-7.7L3 7"/></svg>Undo</button>
+        <button class="pp-t util danger" id="pp-clear" title="Clear everything">Clear</button>
+      </div>
+
+      <div class="pp-canvas-wrap">
+        <div class="pp-canvas-hint" id="pp-hint">Tap <b>Draw Lot</b> and trace your property boundaries</div>
+        <div class="pp-hint-done" id="pp-finishwrap" style="display:none">
+          <button class="pp-t on" id="pp-finish">Finish</button>
+          <button class="pp-t" id="pp-quicklot" title="Start with a simple rectangle lot">Quick Rectangle</button>
+        </div>
+        <div class="pp-sel" id="pp-sel" style="display:none"></div>
+        <svg id="pp-svg" viewBox="0 0 800 512" preserveAspectRatio="xMidYMid meet" aria-label="Site map canvas — north is up, each grid square is 10 feet"></svg>
+        <div class="pp-canvas-tip">North is up · grid = 10 ft · scale 200 × 128 ft</div>
+      </div>
+
+      <div class="pp-name">
+        <label for="pp-planname">Plan name</label>
+        <input id="pp-planname" type="text" value="My Site Plan" maxlength="40" autocomplete="off">
+      </div>
+
+      <div class="pp-stats">
+        <div class="pp-stat"><b id="st-lot">—</b><span>Lot Area</span></div>
+        <div class="pp-stat"><b id="st-house">—</b><span>Home Footprint</span></div>
+        <div class="pp-stat"><b id="st-cov">—</b><span>Lot Coverage</span></div>
+        <div class="pp-stat"><b id="st-drive">—</b><span>Driveway</span></div>
+      </div>
+
+      <div class="pp-actions">
+        <button class="pp-t" id="pp-share" title="Copy a link to this exact plan">Share Plan</button>
+        <button class="pp-t" id="pp-download" title="Download your site plan as an image">Download Plan</button>
+        <span class="grow"></span>
+        <a class="btn-outline-dark" href="javascript:void(0)" id="pp-concierge">Talk to a Designer</a>
+        <a class="btn-gold" href="/">Find Your Plan →</a>
+      </div>
+    </div>
+
+    <p class="pp-note">Your plan saves automatically in this browser. Nothing is sent anywhere until you share or download it.</p>
+
+    <div class="pp-cta">
+      <h3>Got your site mapped?</h3>
+      <p>Every plan in our catalog shows you how it sits on a lot like yours — and the build-cost estimate is built right into every plan page.</p>
+      <div class="row">
+        <a class="btn-gold" href="/">Browse the 40-Plan Catalog</a>
+        <a class="btn-outline-dark" href="javascript:void(0)" id="pp-concierge2">Ask a Designer</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div id="calc-overlay">
+  <div id="calc-panel">
+    <button id="calc-close" onclick="closeCalcModal()" aria-label="Close">✕</button>
+    <iframe id="calc-iframe" src="" title="Barnhaus Design Concierge" allow="camera; microphone"></iframe>
+  </div>
+</div>
+
+<div class="pp-toast" id="pp-toast"></div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-card">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <h3>Barnhaus Steel</h3>
+          <div class="desc">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+            <span>Premium Steel Frame Home Design &amp; Engineering</span>
+          </div>
+          <h4>CONNECT WITH US</h4>
+          <div class="socials">
+            <a href="https://www.facebook.com/barnhaussteelbuilders" target="_blank" rel="noopener noreferrer" aria-label="Facebook" style="background-color:rgb(24,119,242)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="https://www.instagram.com/barnhaussteelbuilders/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" style="background-color:rgb(228,64,95)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="https://www.youtube.com/@barnhaussteelbuilders" target="_blank" rel="noopener noreferrer" aria-label="YouTube" style="background-color:rgb(255,0,0)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h3>Quick Links</h3>
+          <div class="foot-links">
+            <a href="https://barnhaussteelbuilders.com/services">Services</a>
+            <a href="https://barnhaussteelbuilders.com/our-process">Our Process</a>
+            <a href="/">Plan Catalog</a>
+            <a href="/project-planner/">Project Planner</a>
+            <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
+            <a href="https://barnhaussteelbuilders.com/contact">Contact Us</a>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h3>Contact</h3>
+          <div class="foot-contact">
+            <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>larry@barnhaussteelbuilders.com</span></div>
+            <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>(830) 407-6296</span></div>
+            <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px"><circle cx="12" cy="12" r="10"/><path d="m17 12-5-5-5 5"/><path d="M12 17V7"/></svg><span>Spring Branch, TX</span></div>
+          </div>
+        </div>
+        <div class="foot-col">
+          <a class="foot-cta" href="https://barnhaussteelbuilders.com/contact">Schedule Consultation</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <p>© 2026 Barnhaus Steel. All rights reserved.</p>
+        <div class="foot-legal">
+          <a href="https://barnhaussteelbuilders.com/terms">Terms of Service</a>
+          <a href="https://barnhaussteelbuilders.com/privacy">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ================= Barnhaus Project Planner — v1 site map ================= */
+var PXF = 4;                 /* 4 px = 1 ft */
+var VW = 800, VH = 512;      /* 200 x 128 ft */
+var svg = document.getElementById('pp-svg');
+var svgNS = 'http://www.w3.org/2000/svg';
+
+var S = { lot: [], house: null, trees: [], water: [], drive: [], labels: [] };
+var MODE = 'select';
+var SEL = null;              /* {kind, idx} */
+var UNDO = [];
+var DRAW = [];               /* temp points while drawing lot/drive */
+var drag = null;
+
+function el(n, attrs, parent){
+  var e = document.createElementNS(svgNS, n);
+  for (var k in attrs) e.setAttribute(k, attrs[k]);
+  (parent || svg).appendChild(e);
+  return e;
+}
+function fmt(n){ return n >= 1000 ? (Math.round(n/100)/10).toLocaleString() + 'k' : Math.round(n).toLocaleString(); }
+
+/* ---------- coords ---------- */
+function evPt(e){
+  var r = svg.getBoundingClientRect();
+  var x = (e.clientX - r.left) / r.width * VW;
+  var y = (e.clientY - r.top) / r.height * VH;
+  return { x: x / PXF, y: y / PXF };
+}
+function dist(a, b){ var dx = a.x - b.x, dy = a.y - b.y; return Math.sqrt(dx*dx + dy*dy); }
+
+/* ---------- geometry ---------- */
+function polyArea(pts){
+  var a = 0;
+  for (var i = 0; i < pts.length; i++){
+    var p = pts[i], q = pts[(i+1) % pts.length];
+    a += p.x * q.y - q.x * p.y;
+  }
+  return Math.abs(a) / 2;
+}
+function polyLen(pts){
+  var L = 0;
+  for (var i = 1; i < pts.length; i++) L += dist(pts[i-1], pts[i]);
+  return L;
+}
+function inHouse(p, h){
+  var rad = (h.rot || 0) * Math.PI / 180;
+  var dx = p.x - h.x, dy = p.y - h.y;
+  var lx = dx * Math.cos(rad) + dy * Math.sin(rad);
+  var ly = -dx * Math.sin(rad) + dy * Math.cos(rad);
+  return Math.abs(lx) <= h.w/2 + 1.2 && Math.abs(ly) <= h.d/2 + 1.2;
+}
+
+/* ---------- persistence ---------- */
+var LS = 'bh_planner_v1';
+function save(){
+  try { localStorage.setItem(LS, JSON.stringify(S)); } catch(e){}
+  refresh();
+}
+function snapshot(){ UNDO.push(JSON.stringify(S)); if (UNDO.length > 40) UNDO.shift(); }
+
+/* ---------- render ---------- */
+function render(){
+  svg.innerHTML = '';
+  /* grid */
+  var grid = el('g', {});
+  for (var x = 0; x <= VW; x += 40){
+    el('line', { x1:x, y1:0, x2:x, y2:VH, stroke: x % 200 === 0 ? 'rgba(184,134,11,.22)' : 'rgba(255,255,255,.05)', 'stroke-width': x % 200 === 0 ? 1.2 : .7 }, grid);
+  }
+  for (var y = 0; y <= VH; y += 40){
+    el('line', { x1:0, y1:y, x2:VW, y2:y, stroke: y % 200 === 0 ? 'rgba(184,134,11,.22)' : 'rgba(255,255,255,.05)', 'stroke-width': y % 200 === 0 ? 1.2 : .7 }, grid);
+  }
+  /* lot */
+  if (S.lot.length > 2){
+    var pts = S.lot.map(function(p){ return (p.x*PXF) + ',' + (p.y*PXF); }).join(' ');
+    el('polygon', { points: pts, fill: 'rgba(184,134,11,.07)', stroke: selIs('lot') ? '#DAA520' : 'rgba(184,134,11,.85)', 'stroke-width': selIs('lot') ? 2.6 : 2, 'stroke-linejoin': 'round' });
+  }
+  /* water */
+  S.water.forEach(function(w, i){
+    el('ellipse', { cx: w.x*PXF, cy: w.y*PXF, rx: w.rx*PXF, ry: w.ry*PXF, fill: 'rgba(56,132,190,.30)', stroke: selIs('water', i) ? '#DAA520' : 'rgba(110,170,220,.75)', 'stroke-width': selIs('water', i) ? 2.4 : 1.6 });
+  });
+  /* driveway */
+  if (S.drive.length > 1){
+    var dp = S.drive.map(function(p){ return (p.x*PXF) + ',' + (p.y*PXF); }).join(' ');
+    el('polyline', { points: dp, fill: 'none', stroke: 'rgba(160,160,160,.55)', 'stroke-width': 12*PXF, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'stroke-dasharray': '14 10' });
+    el('polyline', { points: dp, fill: 'none', stroke: 'rgba(220,220,220,.85)', 'stroke-width': 1.6, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+  }
+  /* house */
+  if (S.house){
+    var h = S.house;
+    var g = el('g', { transform: 'translate(' + (h.x*PXF) + ',' + (h.y*PXF) + ') rotate(' + (h.rot||0) + ')' });
+    el('rect', { x: -h.w*PXF/2, y: -h.d*PXF/2, width: h.w*PXF, height: h.d*PXF, rx: 3, fill: 'rgba(184,134,11,.16)', stroke: SEL && SEL.kind === 'house' ? '#DAA520' : 'rgba(218,165,32,.9)', 'stroke-width': SEL && SEL.kind === 'house' ? 2.8 : 2 }, g);
+    el('line', { x1: -h.w*PXF/2+6, y1: 0, x2: h.w*PXF/2-6, y2: 0, stroke: 'rgba(218,165,32,.30)', 'stroke-width': 1, 'stroke-dasharray': '6 6' }, g);
+    el('line', { x1: 0, y1: -h.d*PXF/2+6, x2: 0, y2: h.d*PXF/2-6, stroke: 'rgba(218,165,32,.30)', 'stroke-width': 1, 'stroke-dasharray': '6 6' }, g);
+    var lbl = el('text', { x: 0, y: 4, 'text-anchor': 'middle', fill: '#F4D78A', 'font-size': 11, 'font-weight': 700, 'font-family': 'Inter,Arial,sans-serif', 'pointer-events': 'none' }, g);
+    lbl.textContent = Math.round(h.w) + '×' + Math.round(h.d) + ' ft';
+    if (SEL && SEL.kind === 'house'){
+      var rad = (h.rot||0) * Math.PI / 180;
+      var hx = h.x*PXF + Math.sin(rad) * (h.d*PXF/2 + 22);
+      var hy = h.y*PXF - Math.cos(rad) * (h.d*PXF/2 + 22);
+      el('line', { x1: h.x*PXF + Math.sin(rad)*(h.d*PXF/2), y1: h.y*PXF - Math.cos(rad)*(h.d*PXF/2), x2: hx, y2: hy, stroke: '#DAA520', 'stroke-width': 1.4, 'stroke-dasharray': '4 3', 'pointer-events': 'none' });
+      el('circle', { cx: hx, cy: hy, r: 9, fill: '#DAA520', stroke: '#141414', 'stroke-width': 2, class: 'pp-rot', style: 'cursor:grab' });
+    }
+  }
+  /* trees */
+  S.trees.forEach(function(t, i){
+    el('circle', { cx: t.x*PXF, cy: t.y*PXF, r: t.r*PXF, fill: 'rgba(74,124,74,.32)', stroke: selIs('tree', i) ? '#DAA520' : 'rgba(120,180,120,.8)', 'stroke-width': selIs('tree', i) ? 2.4 : 1.5 });
+    el('circle', { cx: t.x*PXF, cy: t.y*PXF, r: 2.5, fill: 'rgba(150,200,150,.9)', 'pointer-events': 'none' });
+  });
+  /* labels */
+  S.labels.forEach(function(l, i){
+    var t = el('text', { x: l.x*PXF, y: l.y*PXF, fill: selIs('label', i) ? '#DAA520' : '#D1D5DB', 'font-size': 13, 'font-weight': 600, 'font-family': 'Inter,Arial,sans-serif' });
+    t.textContent = l.text;
+  });
+  /* lot + drive vertices (drag handles) */
+  S.lot.forEach(function(p, i){
+    var first = i === 0 && DRAW.length === 0;
+    el('circle', { cx: p.x*PXF, cy: p.y*PXF, r: MODE === 'lot' && first ? 7 : 5.5, fill: first && MODE === 'lot' ? '#DAA520' : '#252525', stroke: 'rgba(218,165,32,.9)', 'stroke-width': 1.5, class: 'pp-vtx' });
+  });
+  if (MODE === 'select' && S.drive.length){
+    S.drive.forEach(function(p){
+      el('circle', { cx: p.x*PXF, cy: p.y*PXF, r: 4.5, fill: '#252525', stroke: 'rgba(220,220,220,.7)', 'stroke-width': 1.3, class: 'pp-vtx' });
+    });
+  }
+  /* live draw preview */
+  if (DRAW.length){
+    var prev = DRAW.concat([ mouse ]);
+    var prp = prev.map(function(p){ return (p.x*PXF) + ',' + (p.y*PXF); }).join(' ');
+    el('polyline', { points: prp, fill: 'none', stroke: 'rgba(218,165,32,.9)', 'stroke-width': 1.8, 'stroke-dasharray': '7 5', 'pointer-events': 'none' });
+    DRAW.forEach(function(p){
+      el('circle', { cx: p.x*PXF, cy: p.y*PXF, r: 5.5, fill: '#DAA520', stroke: '#141414', 'stroke-width': 1.5, 'pointer-events': 'none' });
+    });
+  }
+  /* compass + scale bar */
+  var comp = el('g', { transform: 'translate(752,44)', 'pointer-events': 'none' });
+  el('circle', { cx: 0, cy: 0, r: 20, fill: 'rgba(20,20,20,.6)', stroke: 'rgba(184,134,11,.45)', 'stroke-width': 1 }, comp);
+  var np = el('path', { d: 'M0,-14 L4,4 L0,1 L-4,4 Z', fill: '#DAA520' }, comp);
+  var nt = el('text', { x: 0, y: -24, 'text-anchor': 'middle', fill: '#DAA520', 'font-size': 10, 'font-weight': 700, 'font-family': 'Inter,Arial,sans-serif' }, comp);
+  nt.textContent = 'N';
+  var sb = el('g', { transform: 'translate(20,492)', 'pointer-events': 'none' });
+  el('line', { x1: 0, y1: 0, x2: 50*PXF, y2: 0, stroke: 'rgba(255,255,255,.55)', 'stroke-width': 2 }, sb);
+  el('line', { x1: 0, y1: -5, x2: 0, y2: 5, stroke: 'rgba(255,255,255,.55)', 'stroke-width': 2 }, sb);
+  el('line', { x1: 50*PXF, y1: -5, x2: 50*PXF, y2: 5, stroke: 'rgba(255,255,255,.55)', 'stroke-width': 2 }, sb);
+  var st = el('text', { x: 50*PXF/2, y: -8, 'text-anchor': 'middle', fill: 'rgba(255,255,255,.55)', 'font-size': 10, 'font-family': 'Inter,Arial,sans-serif' }, sb);
+  st.textContent = '50 ft';
+}
+var mouse = { x: 100, y: 64 };
+svg.addEventListener('pointermove', function(e){ mouse = evPt(e); if (DRAW.length) render(); });
+
+function selIs(kind, idx){ return SEL && SEL.kind === kind && (idx === undefined || SEL.idx === idx); }
+
+/* ---------- stats ---------- */
+function refresh(){
+  var lotSF = S.lot.length > 2 ? polyArea(S.lot) : 0;
+  var hSF = S.house ? S.house.w * S.house.d : 0;
+  document.getElementById('st-lot').textContent = lotSF ? fmt(lotSF) + ' sf · ' + (lotSF/43560).toFixed(2) + ' ac' : '—';
+  document.getElementById('st-house').textContent = hSF ? fmt(hSF) + ' sf' : '—';
+  document.getElementById('st-cov').textContent = (lotSF && hSF) ? Math.min(100, hSF/lotSF*100).toFixed(1) + '%' : '—';
+  document.getElementById('st-drive').textContent = S.drive.length > 1 ? Math.round(polyLen(S.drive)) + ' ft' : '—';
+}
+
+/* ---------- selection panel ---------- */
+var selBox = document.getElementById('pp-sel');
+function selPanel(){
+  if (!SEL){ selBox.style.display = 'none'; return; }
+  var html = '';
+  if (SEL.kind === 'house'){
+    var h = S.house;
+    html = '<div class="t">Home Footprint</div><div class="row">'
+      + '<input type="number" id="pp-hw" min="20" max="180" step="1" value="' + Math.round(h.w) + '"><span class="unit">W ft</span>'
+      + '<input type="number" id="pp-hd" min="20" max="160" step="1" value="' + Math.round(h.d) + '"><span class="unit">D ft</span>'
+      + '<button class="pp-sbtn" id="pp-rot90">⟳ 90°</button>'
+      + '<button class="pp-sbtn del" id="pp-del">Remove</button></div>';
+  } else if (SEL.kind === 'tree'){
+    var t = S.trees[SEL.idx];
+    html = '<div class="t">Tree — Canopy</div><div class="row">'
+      + '<input type="number" id="pp-tr" min="4" max="30" step="1" value="' + Math.round(t.r) + '"><span class="unit">ft radius</span>'
+      + '<button class="pp-sbtn del" id="pp-del">Remove</button></div>';
+  } else if (SEL.kind === 'water'){
+    html = '<div class="t">Water / Wet Area</div><div class="row"><button class="pp-sbtn del" id="pp-del">Remove</button></div>';
+  } else if (SEL.kind === 'label'){
+    html = '<div class="t">Label</div><div class="row"><button class="pp-sbtn del" id="pp-del">Remove</button></div>';
+  } else if (SEL.kind === 'lot'){
+    html = '<div class="t">Lot Boundary</div><div class="row"><button class="pp-sbtn del" id="pp-del">Clear boundary</button></div>';
+  } else if (SEL.kind === 'vtx'){
+    html = '<div class="t">Corner Point</div><div class="row"><button class="pp-sbtn del" id="pp-del">Remove point</button></div>';
+  } else if (SEL.kind === 'dpt'){
+    html = '<div class="t">Driveway Point</div><div class="row"><button class="pp-sbtn del" id="pp-del">Remove point</button></div>';
+  }
+  selBox.innerHTML = html;
+  selBox.style.display = html ? 'block' : 'none';
+  if (SEL.kind === 'house'){
+    document.getElementById('pp-hw').addEventListener('input', function(){ snapshot(); S.house.w = clamp(+this.value || 60, 20, 180); render(); saveSoon(); });
+    document.getElementById('pp-hd').addEventListener('input', function(){ snapshot(); S.house.d = clamp(+this.value || 40, 20, 160); render(); saveSoon(); });
+    document.getElementById('pp-rot90').addEventListener('click', function(){ snapshot(); S.house.rot = ((S.house.rot || 0) + 90) % 360; render(); save(); });
+  }
+  if (SEL.kind === 'tree'){
+    document.getElementById('pp-tr').addEventListener('input', function(){ S.trees[SEL.idx].r = clamp(+this.value || 12, 4, 30); render(); saveSoon(); });
+  }
+  var del = document.getElementById('pp-del');
+  if (del) del.addEventListener('click', removeSel);
+}
+function clamp(v, a, b){ return Math.max(a, Math.min(b, v)); }
+function removeSel(){
+  snapshot();
+  if (!SEL) return;
+  if (SEL.kind === 'house') S.house = null;
+  else if (SEL.kind === 'tree') S.trees.splice(SEL.idx, 1);
+  else if (SEL.kind === 'water') S.water.splice(SEL.idx, 1);
+  else if (SEL.kind === 'label') S.labels.splice(SEL.idx, 1);
+  else if (SEL.kind === 'lot') S.lot = [];
+  else if (SEL.kind === 'vtx'){ if (S.lot.length > 3) S.lot.splice(SEL.idx, 1); }
+  else if (SEL.kind === 'dpt'){ if (S.drive.length > 2) S.drive.splice(SEL.idx, 1); }
+  SEL = null;
+  selPanel(); render(); save();
+}
+
+/* ---------- hit testing ---------- */
+function hitTest(p){
+  /* labels */
+  for (var i = S.labels.length - 1; i >= 0; i--){
+    if (Math.abs(p.x - S.labels[i].x) < 6 && Math.abs(p.y - S.labels[i].y) < 4) return { kind: 'label', idx: i };
+  }
+  /* lot/drive vertices */
+  for (i = 0; i < S.lot.length; i++){
+    if (dist(p, S.lot[i]) < 2.4) return { kind: 'vtx', idx: i };
+  }
+  for (i = 0; i < S.drive.length; i++){
+    if (dist(p, S.drive[i]) < 2.2) return { kind: 'dpt', idx: i };
+  }
+  /* trees */
+  for (i = S.trees.length - 1; i >= 0; i--){
+    if (dist(p, S.trees[i]) < S.trees[i].r) return { kind: 'tree', idx: i };
+  }
+  /* house */
+  if (S.house && inHouse(p, S.house)) return { kind: 'house', idx: 0 };
+  /* water */
+  for (i = S.water.length - 1; i >= 0; i--){
+    var w = S.water[i];
+    var dx = (p.x - w.x) / w.rx, dy = (p.y - w.y) / w.ry;
+    if (dx*dx + dy*dy <= 1) return { kind: 'water', idx: i };
+  }
+  /* lot polygon */
+  if (S.lot.length > 2 && inPoly(p, S.lot)) return { kind: 'lot', idx: 0 };
+  return null;
+}
+function inPoly(p, pts){
+  var c = false;
+  for (var i = 0, j = pts.length - 1; i < pts.length; j = i++){
+    if (((pts[i].y > p.y) !== (pts[j].y > p.y)) &&
+        (p.x < (pts[j].x - pts[i].x) * (p.y - pts[i].y) / (pts[j].y - pts[i].y) + pts[i].x)) c = !c;
+  }
+  return c;
+}
+function rotHandlePt(){
+  var h = S.house; if (!h) return null;
+  var rad = (h.rot||0) * Math.PI / 180;
+  return { x: h.x*PXF + Math.sin(rad) * (h.d*PXF/2 + 22), y: h.y*PXF - Math.cos(rad) * (h.d*PXF/2 + 22) };
+}
+
+/* ---------- tools ---------- */
+var HINTS = {
+  select: 'Drag anything to move it · tap to select',
+  lot: 'Tap to drop boundary corners — tap your first point again to close the lot',
+  house: 'Tap to place your home footprint — then drag to position, handle to rotate',
+  drive: 'Tap along your driveway path from the road to the house',
+  tree: 'Tap to mark trees you want to keep',
+  water: 'Tap to mark a creek, pond, or wet area',
+  label: 'Tap where the note should sit'
+};
+document.querySelectorAll('.pp-t[data-tool]').forEach(function(b){
+  b.addEventListener('click', function(){
+    if (DRAW.length){ /* leaving mid-draw = cancel */ DRAW = []; }
+    MODE = b.dataset.tool;
+    document.querySelectorAll('.pp-t[data-tool]').forEach(function(x){ x.classList.toggle('on', x === b); });
+    svg.classList.toggle('mode-select', MODE === 'select');
+    document.getElementById('pp-hint').innerHTML = HINTS[MODE] || '';
+    document.getElementById('pp-finishwrap').style.display = (MODE === 'lot' || MODE === 'drive') ? 'block' : 'none';
+    if (MODE !== 'select') { SEL = null; selPanel(); }
+    render();
+  });
+});
+document.getElementById('pp-finish').addEventListener('click', function(){
+  if (MODE === 'lot' && DRAW.length > 2){ snapshot(); S.lot = DRAW.slice(); }
+  if (MODE === 'drive' && DRAW.length > 1){ snapshot(); S.drive = DRAW.slice(); }
+  DRAW = [];
+  setTool('select'); save();
+});
+document.getElementById('pp-quicklot').addEventListener('click', function(){
+  snapshot();
+  S.lot = [{x:34,y:22},{x:166,y:22},{x:166,y:106},{x:34,y:106}];
+  DRAW = [];
+  setTool('select'); save(); toast('Starter lot placed — drag the corners to match your land');
+});
+function setTool(t){ document.querySelector('.pp-t[data-tool="' + t + '"]').click(); }
+
+document.getElementById('pp-undo').addEventListener('click', function(){
+  if (!UNDO.length){ toast('Nothing to undo'); return; }
+  S = JSON.parse(UNDO.pop());
+  SEL = null; selPanel(); render(); save();
+});
+var clearBtn = document.getElementById('pp-clear');
+clearBtn.addEventListener('click', function(){
+  if (clearBtn.dataset.armed){ delete clearBtn.dataset.armed; clearBtn.textContent = 'Clear';
+    snapshot(); S = { lot: [], house: null, trees: [], water: [], drive: [], labels: [] };
+    SEL = null; DRAW = []; selPanel(); render(); save(); toast('Cleared');
+  } else { clearBtn.dataset.armed = '1'; clearBtn.textContent = 'Really clear?';
+    setTimeout(function(){ delete clearBtn.dataset.armed; clearBtn.textContent = 'Clear'; }, 2600); }
+});
+
+/* ---------- pointer interaction ---------- */
+var downP = null, moved = false;
+svg.addEventListener('pointerdown', function(e){
+  e.preventDefault();
+  svg.setPointerCapture(e.pointerId);
+  var p = evPt(e);
+  downP = p; moved = false;
+  if (MODE === 'select'){
+    var rh = (SEL && SEL.kind === 'house') ? rotHandlePt() : null;
+    if (rh && dist({ x: p.x*PXF, y: p.y*PXF }, rh) < 12){
+      drag = { kind: 'rotate' }; snapshot(); return;
+    }
+    var hit = hitTest(p);
+    SEL = hit; selPanel(); render();
+    if (hit){
+      snapshot();
+      if (hit.kind === 'house') drag = { kind: 'house', ox: p.x - S.house.x, oy: p.y - S.house.y };
+      else if (hit.kind === 'tree') drag = { kind: 'obj', arr: 'trees', idx: hit.idx, ox: p.x - S.trees[hit.idx].x, oy: p.y - S.trees[hit.idx].y };
+      else if (hit.kind === 'water') drag = { kind: 'obj', arr: 'water', idx: hit.idx, ox: p.x - S.water[hit.idx].x, oy: p.y - S.water[hit.idx].y };
+      else if (hit.kind === 'label') drag = { kind: 'obj', arr: 'labels', idx: hit.idx, ox: p.x - S.labels[hit.idx].x, oy: p.y - S.labels[hit.idx].y };
+      else if (hit.kind === 'vtx') drag = { kind: 'vtx', idx: hit.idx };
+      else if (hit.kind === 'dpt') drag = { kind: 'dpt', idx: hit.idx };
+    }
+  }
+});
+svg.addEventListener('pointermove', function(e){
+  if (!downP) return;
+  var p = evPt(e);
+  if (dist(p, downP) > 1.5) moved = true;
+  if (!drag || !moved) return;
+  p.x = clamp(p.x, 2, 198); p.y = clamp(p.y, 2, 126);
+  if (drag.kind === 'house'){ S.house.x = p.x - drag.ox; S.house.y = p.y - drag.oy; }
+  else if (drag.kind === 'rotate'){
+    var h = S.house;
+    var a = Math.atan2(p.x - h.x, -(p.y - h.y)) * 180 / Math.PI;
+    var snap = Math.round(a / 15) * 15;
+    h.rot = Math.abs(a - snap) < 4 ? snap : a;
+  }
+  else if (drag.kind === 'obj'){ S[drag.arr][drag.idx].x = p.x - drag.ox; S[drag.arr][drag.idx].y = p.y - drag.oy; }
+  else if (drag.kind === 'vtx'){ S.lot[drag.idx].x = p.x; S.lot[drag.idx].y = p.y; }
+  else if (drag.kind === 'dpt'){ S.drive[drag.idx].x = p.x; S.drive[drag.idx].y = p.y; }
+  render();
+});
+svg.addEventListener('pointerup', function(e){
+  var p = evPt(e);
+  if (downP && !moved){
+    /* click */
+    if (MODE === 'lot'){
+      if (DRAW.length > 2 && dist(p, DRAW[0]) < 4){ snapshot(); S.lot = DRAW.slice(); DRAW = []; setTool('select'); save(); }
+      else { DRAW.push(p); render(); }
+    } else if (MODE === 'drive'){
+      if (DRAW.length > 1 && dist(p, DRAW[0]) < 4){ snapshot(); S.drive = DRAW.slice(); DRAW = []; setTool('select'); save(); }
+      else { DRAW.push(p); render(); }
+    } else if (MODE === 'house'){
+      snapshot();
+      S.house = { x: p.x, y: p.y, w: 60, d: 40, rot: 0 };
+      SEL = { kind: 'house', idx: 0 }; selPanel();
+      setTool('select'); save(); toast('Placed — drag to move, gold handle to rotate');
+    } else if (MODE === 'tree'){
+      snapshot(); S.trees.push({ x: p.x, y: p.y, r: 12 }); render(); save();
+    } else if (MODE === 'water'){
+      snapshot(); S.water.push({ x: p.x, y: p.y, rx: 20, ry: 12 }); render(); save();
+    } else if (MODE === 'label'){
+      var txt = prompt('Note text (e.g. "septic here", "north slope")');
+      if (txt && txt.trim()){ snapshot(); S.labels.push({ x: p.x, y: p.y, text: txt.trim().slice(0, 60) }); render(); save(); }
+    } else if (MODE === 'select'){
+      if (!SEL){ selPanel(); }
+    }
+  } else if (drag && moved){
+    save();
+  }
+  drag = null; downP = null;
+});
+document.addEventListener('keydown', function(e){
+  if (e.key === 'Escape'){
+    if (DRAW.length){ DRAW = []; render(); }
+    else if (MODE !== 'select'){ setTool('select'); }
+    else { SEL = null; selPanel(); render(); }
+  }
+  if ((e.key === 'Delete' || e.key === 'Backspace') && SEL && document.activeElement.tagName !== 'INPUT'){ e.preventDefault(); removeSel(); }
+});
+
+/* ---------- debounce save ---------- */
+var saveT = null;
+function saveSoon(){ clearTimeout(saveT); saveT = setTimeout(save, 250); }
+
+/* ---------- toast ---------- */
+var toastT = null;
+function toast(msg){
+  var t = document.getElementById('pp-toast');
+  t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(function(){ t.classList.remove('show'); }, 2800);
+}
+
+/* ---------- share ---------- */
+document.getElementById('pp-share').addEventListener('click', function(){
+  try {
+    var payload = btoa(unescape(encodeURIComponent(JSON.stringify(S))));
+    var url = location.origin + '/project-planner/#p=' + payload;
+    history.replaceState(null, '', '#p=' + payload);
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('Plan link copied — paste it anywhere'); },
+        function(){ toast('Link is in your address bar — copy it from there'); });
+    } else toast('Link is in your address bar — copy it from there');
+  } catch(e){ toast('Could not build share link'); }
+});
+
+/* ---------- download ---------- */
+document.getElementById('pp-download').addEventListener('click', function(){
+  try {
+    var name = (document.getElementById('pp-planname').value || 'My Site Plan').replace(/[<>]/g, '');
+    var stats = [];
+    if (S.lot.length > 2){ var a = polyArea(S.lot); stats.push('Lot ' + fmt(a) + ' sf · ' + (a/43560).toFixed(2) + ' ac'); }
+    if (S.house) stats.push('Home ' + fmt(S.house.w * S.house.d) + ' sf');
+    if (S.lot.length > 2 && S.house) stats.push('Coverage ' + (S.house.w * S.house.d / polyArea(S.lot) * 100).toFixed(1) + '%');
+    if (S.drive.length > 1) stats.push('Driveway ' + Math.round(polyLen(S.drive)) + ' ft');
+    var inner = svg.innerHTML;
+    var W = 1600, H = 1024 + 96, HDR = 72;
+    var exportSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '">'
+      + '<rect width="' + W + '" height="' + H + '" fill="#141414"/>'
+      + '<text x="40" y="46" fill="#DAA520" font-family="Arial,sans-serif" font-size="26" font-weight="bold">BARNHAUS STEEL BUILDERS</text>'
+      + '<text x="' + (W-40) + '" y="46" text-anchor="end" fill="#D1D5DB" font-family="Arial,sans-serif" font-size="18">' + esc(name) + ' · ' + new Date().toLocaleDateString() + '</text>'
+      + '<line x1="40" y1="62" x2="' + (W-40) + '" y2="62" stroke="#4A4A4A"/>'
+      + '<g transform="translate(40,' + HDR + ')">' + inner + '</g>'
+      + '<line x1="40" y1="' + (H-84) + '" x2="' + (W-40) + '" y2="' + (H-84) + '" stroke="#4A4A4A"/>'
+      + '<text x="40" y="' + (H-56) + '" fill="#F5F5F5" font-family="Arial,sans-serif" font-size="20" font-weight="bold">' + esc(stats.join('  ·  ') || 'Site map') + '</text>'
+      + '<text x="40" y="' + (H-30) + '" fill="#737373" font-family="Arial,sans-serif" font-size="15">Sketch-level site map — not a survey. barnhaussteelbuilders.com</text>'
+      + '</svg>';
+    var img = new Image();
+    img.onload = function(){
+      var c = document.createElement('canvas');
+      c.width = W; c.height = H;
+      c.getContext('2d').drawImage(img, 0, 0);
+      var a = document.createElement('a');
+      a.download = name.replace(/[^a-z0-9]+/gi, '-').toLowerCase() + '.png';
+      a.href = c.toDataURL('image/png');
+      a.click();
+      toast('Downloaded — bring it to your builder or designer');
+    };
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(exportSvg);
+  } catch(e){ toast('Export failed on this browser'); }
+});
+function esc(s){ return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;'); }
+
+/* ---------- plan name ---------- */
+document.getElementById('pp-planname').addEventListener('input', saveSoon);
+/* name is export-only, but keep in storage */
+var _origSave = save;
+save = function(){ try { S._name = document.getElementById('pp-planname').value; } catch(e){} _origSave(); };
+
+/* ---------- concierge ---------- */
+function openCalcModal(){
+  var f = document.getElementById('calc-iframe');
+  if (!f.src) f.src = 'https://modify.barnhaussteelbuilders.com/?mode=widget&handle=project-planner';
+  document.getElementById('calc-overlay').classList.add('active');
+  document.body.classList.add('bh-overlay-open');
+}
+function closeCalcModal(){
+  document.getElementById('calc-overlay').classList.remove('active');
+  document.body.classList.remove('bh-overlay-open');
+}
+document.getElementById('calc-overlay').addEventListener('click', function(e){
+  if (e.target === this) closeCalcModal();
+});
+['pp-concierge', 'pp-concierge2', 'pp-step-designer'].forEach(function(id){
+  document.getElementById(id).addEventListener('click', openCalcModal);
+});
+
+/* ---------- boot: hash > localStorage > fresh ---------- */
+(function boot(){
+  var loaded = false;
+  try {
+    var m = location.hash.match(/#p=([A-Za-z0-9+/=]+)/);
+    if (m){ S = JSON.parse(decodeURIComponent(escape(atob(m[1])))); loaded = true; }
+    else if (localStorage.getItem(LS)){
+      var s = JSON.parse(localStorage.getItem(LS));
+      if (s && (s.lot || s.house || s.trees || s.drive)){ S = s; loaded = true; }
+    }
+  } catch(e){}
+  if (S._name) document.getElementById('pp-planname').value = S._name;
+  render(); refresh(); selPanel();
+  if (loaded) toast('Picked up your saved site map');
+})();
+</script>
+</body>
+</html>
