@@ -514,7 +514,7 @@ clearBtn.addEventListener('click', function(){
 var downP = null, moved = false;
 svg.addEventListener('pointerdown', function(e){
   e.preventDefault();
-  svg.setPointerCapture(e.pointerId);
+  try { svg.setPointerCapture(e.pointerId); } catch(err) {}
   var p = evPt(e);
   downP = p; moved = false;
   if (MODE === 'select'){
