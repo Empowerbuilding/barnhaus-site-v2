@@ -1,0 +1,449 @@
+{
+ "schema_version": "barnhaus.catalog_shopify_data.v1",
+ "plan_name": "Silverton",
+ "slug": "silverton",
+ "plan_code": "BH-SLV-4735",
+ "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Silverton\\Silverton.rvt",
+ "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Silverton\\Silverton - Marketing Test.rvt",
+ "stories": 2,
+ "archetype": "Two-Story Modern Hillside Inverted-Living Multi-Wing Barndominium w/ Angled 90-Degree Corner-Glass Pavilion, Two-Story Storefront Glass Breezeway & Three-Flight Floating Staircase, Main-Level Owner's Retreat (Sitting/Study/Coffee Lounge, Dual Closets w/ Laundry & 2-Sided Fireplace Spa Bath) + Bunk/Family & Guest Wing, Inverted Level 2 Panoramic Vaulted Great Room & Chef's Waterfall Kitchen, Billiards/Wet-Bar/Golf-Sim Game Hall, Dedicated Stadium-Tiered Cinema & 2-Car EV Garage",
+ "sqft_breakdown": {
+  "living_sqft_total": 4735,
+  "level1_living_sqft": 2315,
+  "level2_living_sqft": 2420,
+  "net_interior_room_sum_sqft": 4306,
+  "level2_bonus_attic_sqft": 373,
+  "garage_enclosed_sqft": 665,
+  "total_enclosed_sqft": 5773,
+  "porch_and_deck_sqft": 256,
+  "front_covered_porch_sqft": 256,
+  "rear_covered_outdoor_kitchen_porch_sqft": 0,
+  "covered_carport_sqft": 0,
+  "ground_footprint_under_roof_sqft": 3236,
+  "total_under_roof_sqft": 6029
+ },
+ "program_counts": {
+  "bedrooms": 3,
+  "bedrooms_note": "3 Private Suites + Twin Built-In Bunk Alcoves + Dedicated Stadium Cinema + Owner's Study/Sitting Lounge (26'x15' Primary Suite w/ Sitting/Office Lounge + 13'x12' Guest Murphy/Salon Suite + 13'x12' Bedroom 3 + Twin Bunk Alcoves in 39'x15' Family Lounge)",
+  "full_bathrooms": 2,
+  "half_bathrooms": 2,
+  "bathrooms_display": "2 Full + 2 Half Bathrooms (Primary Spa Bath w/ Dual Vanities, Soaking Tub, Dual-Head Rain Shower & Private WC + Level 1 Full Bath 2 w/ Dual Vanities & Walk-In Tile Shower + Two Level 2 Guest Powder Baths + Pre-Plumbed Future L2 Bath Rough-In)",
+  "garage_bays": 2,
+  "garage_bays_note": "665 SF Gross / 615 SF Clear (24'x26') Oversized 2-Car EV Garage w/ Dual 50A EV Chargers, 18'x8' Cedar Wood-Look Glass-Lite Overhead Door & Side Storage",
+  "window_count": 11,
+  "door_count": 35,
+  "lighting_fixture_count": 295,
+  "casework_element_count": 111,
+  "plumbing_fixture_count": 31
+ },
+ "envelope_dimensions": {
+  "overall_footprint_display": "120'-1\" x 39'-0\"",
+  "overall_footprint_with_eaves_note": "120'-1\" x 39'-0\" structural wall envelope (124'-10\" x 39'-11\" overall roof eave & angled pavilion envelope)",
+  "overall_width_ft": 120.08,
+  "overall_depth_ft": 39.03,
+  "ridge_height_display": "34'-2\"",
+  "ridge_height_ft": 34.15,
+  "levels": [
+   {
+    "id": 722610,
+    "name": "Level 1.0",
+    "elevation": 0.0
+   },
+   {
+    "id": 723660,
+    "name": "Level 2.0",
+    "elevation": 12.0
+   },
+   {
+    "id": 724245,
+    "name": "Level 3.0",
+    "elevation": 22.0
+   }
+  ]
+ },
+ "architectural_features": {
+  "structural_system": "Barnhaus Engineered Structural Steel & Hybrid Framing (HSS Columns & 10x4 Structural I-Beams) + Matte Charcoal-Black Smooth Architectural Stucco, Warm Natural Honey-Cedar Vertical Accent Cladding, Matte-Black Standing-Seam Metal Roofs, Black Anodized Storefront Curtain Walls & Stepped Concrete Hillside Foundation",
+  "inverted_upper_level_panoramic_vaulted_great_room_and_chefs_waterfall_kitchen": true,
+  "two_story_storefront_glass_breezeway_foyer_and_three_flight_floating_staircase": true,
+  "angled_90_degree_corner_curtain_wall_primary_wing_with_sitting_study_coffee_lounge": true,
+  "level2_39x23_billiards_waterfall_wet_bar_shuffleboard_and_golf_simulator_wing": true,
+  "dedicated_stadium_tiered_home_cinema_and_level1_twin_built_in_bunk_family_lounge": true,
+  "oversized_2car_ev_garage_with_dual_50a_chargers_and_dual_laundry_centers": true
+ },
+ "shopify_tags": [
+  "Modern Hillside Barndominium",
+  "Inverted Living",
+  "Two Story",
+  "Glass Breezeway",
+  "Corner Curtain Wall",
+  "Home Theater Cinema",
+  "Game Room and Wet Bar",
+  "Golf Simulator Ready",
+  "Built-In Bunks",
+  "EV Garage",
+  "3 Bedrooms plus Bunks",
+  "4700+ Sq Ft Living",
+  "6000+ Sq Ft Under Roof"
+ ],
+ "shopify_metafields": [
+  {
+   "namespace": "barnhaus",
+   "key": "living_sqft",
+   "value": "4735",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "level1_living_sqft",
+   "value": "2315",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "level2_living_sqft",
+   "value": "2420",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "porch_carport_sqft",
+   "value": "256",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "garage_sqft",
+   "value": "665",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "total_under_roof_sqft",
+   "value": "6029",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bedrooms",
+   "value": "3",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bathrooms",
+   "value": "2 Full + 2 Half",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "footprint",
+   "value": "120'-1\" x 39'-0\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "ridge_height",
+   "value": "34'-2\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "hero_video_reel_url",
+   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_FullHouse_Marketing_Enscape_v1.mp4",
+   "type": "url"
+  }
+ ],
+ "pricing_inputs": {
+  "study_set_pdf_usd": 2500.0,
+  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+  "full_engineered_steel_cd_total_usd": 14205.0,
+  "variants": [
+   {
+    "option1": "Architectural Study Set (PDF)",
+    "price": "2500.00",
+    "sku": "BH-SILVERTON-STUDY-V1",
+    "requires_shipping": false
+   },
+   {
+    "option1": "Full Engineered Steel CD Package",
+    "price": "14205.00",
+    "sku": "BH-SILVERTON-FULLCD-V1",
+    "requires_shipping": false
+   }
+  ]
+ },
+ "room_schedule": [
+  {
+   "number": "101",
+   "name": "Glass Curtain-Wall Breezeway Foyer, Three-Flight Oak-and-Steel Staircase & Under-Stair Storage",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 229.2,
+   "approx_clear_dims_ft": "20.6' x 11.9'"
+  },
+  {
+   "number": "102",
+   "name": "Owner's Private Sitting Lounge, Fluted-Walnut Dual Study Desk & Morning Coffee Bar w/ UC Fridge",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 274.0,
+   "approx_clear_dims_ft": "18.8' x 19.5'"
+  },
+  {
+   "number": "103",
+   "name": "Primary Master Bedroom Retreat w/ 90-Degree Corner Storefront Glass Curtain Wall & 2-Sided Fireplace",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 283.4,
+   "approx_clear_dims_ft": "26.5' x 15.0'"
+  },
+  {
+   "number": "104",
+   "name": "Primary En-Suite Spa Bathroom (His & Her Vanities, Freestanding Soaking Tub & 2-Sided Fireplace)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 120.2,
+   "approx_clear_dims_ft": "16.0' x 11.0'"
+  },
+  {
+   "number": "105",
+   "name": "Primary Walk-In Dual-Head Rain Shower",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 37.2,
+   "approx_clear_dims_ft": "7.5' x 6.5'"
+  },
+  {
+   "number": "106",
+   "name": "Primary Private Water Closet (WC)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 26.3,
+   "approx_clear_dims_ft": "7.3' x 4.9'"
+  },
+  {
+   "number": "107",
+   "name": "Primary Walk-In Dressing Closet, Center Island, Makeup Vanity & Stacked Washer/Dryer Suite",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 211.2,
+   "approx_clear_dims_ft": "17.0' x 13.0'"
+  },
+  {
+   "number": "108",
+   "name": "Secondary Owner's Walk-In Wardrobe Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 61.9,
+   "approx_clear_dims_ft": "13.2' x 5.0'"
+  },
+  {
+   "number": "109",
+   "name": "Level 1 Family Lounge & Twin Built-In Bunk Alcove Gallery",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 414.6,
+   "approx_clear_dims_ft": "39.5' x 14.6'"
+  },
+  {
+   "number": "110",
+   "name": "Guest Suite 2 / Murphy Bed & Salon Suite",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 149.2,
+   "approx_clear_dims_ft": "12.5' x 11.9'"
+  },
+  {
+   "number": "111",
+   "name": "Bedroom 3 (East Guest Suite)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 150.9,
+   "approx_clear_dims_ft": "12.7' x 11.9'"
+  },
+  {
+   "number": "112",
+   "name": "Bedroom 3 Reach-In Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 14.0,
+   "approx_clear_dims_ft": "8.0' x 1.8'"
+  },
+  {
+   "number": "113",
+   "name": "Full Bathroom 2 (Dual Quartz Vanities, Linen Storage & WC)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 79.6,
+   "approx_clear_dims_ft": "10.0' x 8.0'"
+  },
+  {
+   "number": "114",
+   "name": "Bathroom 2 Walk-In Tile Shower",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 26.1,
+   "approx_clear_dims_ft": "3.3' x 7.9'"
+  },
+  {
+   "number": "115",
+   "name": "East Wing Laundry / Mudroom Alcove",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 26.2,
+   "approx_clear_dims_ft": "5.3' x 5.0'"
+  },
+  {
+   "number": "116",
+   "name": "Guest Hallway Coat & Storage Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 23.6,
+   "approx_clear_dims_ft": "4.8' x 4.9'"
+  },
+  {
+   "number": "117",
+   "name": "Oversized 2-Car EV Garage (Dual 50A EV Chargers, Side Storage & 18'x8' Wood-Look Glass Door)",
+   "zone_type": "enclosed_garage",
+   "level": "Level 1.0",
+   "area_sqft": 614.9,
+   "approx_clear_dims_ft": "24.3' x 26.0'"
+  },
+  {
+   "number": "118",
+   "name": "Covered Front Breezeway Entry Terrace",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 245.4,
+   "approx_clear_dims_ft": "22.1' x 11.6'"
+  },
+  {
+   "number": "201",
+   "name": "Inverted Level 2 Vaulted Great Room, Chef's Waterfall-Island Kitchen, Brass Bar & Panoramic Dining",
+   "zone_type": "conditioned_interior",
+   "level": "Level 2.0",
+   "area_sqft": 972.9,
+   "approx_clear_dims_ft": "38.1' x 36.6'"
+  },
+  {
+   "number": "202",
+   "name": "Walk-In Culinary Pantry",
+   "zone_type": "conditioned_interior",
+   "level": "Level 2.0",
+   "area_sqft": 62.8,
+   "approx_clear_dims_ft": "5.0' x 12.6'"
+  },
+  {
+   "number": "203",
+   "name": "West Culinary Wing Powder Bathroom (1/2 Bath)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 2.0",
+   "area_sqft": 30.0,
+   "approx_clear_dims_ft": "6.1' x 6.4'"
+  },
+  {
+   "number": "204",
+   "name": "Vaulted Glass Sunroom Bridge & Upper Stair Landing",
+   "zone_type": "conditioned_interior",
+   "level": "Level 2.0",
+   "area_sqft": 191.4,
+   "approx_clear_dims_ft": "20.5' x 11.6'"
+  },
+  {
+   "number": "205",
+   "name": "Central Entertainment Powder Bathroom (1/2 Bath)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 2.0",
+   "area_sqft": 31.6,
+   "approx_clear_dims_ft": "6.5' x 4.8'"
+  },
+  {
+   "number": "206",
+   "name": "Panoramic Game Room, Billiards Hall, Waterfall Wet Bar, Shuffleboard & Golf Simulator Lounge",
+   "zone_type": "conditioned_interior",
+   "level": "Level 2.0",
+   "area_sqft": 725.5,
+   "approx_clear_dims_ft": "39.3' x 23.0'"
+  },
+  {
+   "number": "207",
+   "name": "Dedicated Stadium-Tiered Home Cinema & Media Lounge",
+   "zone_type": "conditioned_interior",
+   "level": "Level 2.0",
+   "area_sqft": 164.4,
+   "approx_clear_dims_ft": "12.8' x 12.8'"
+  },
+  {
+   "number": "208",
+   "name": "Walk-In East Bonus Attic / Mechanical Storage Suite Over Garage",
+   "zone_type": "bonus_storage",
+   "level": "Level 2.0",
+   "area_sqft": 373.1,
+   "approx_clear_dims_ft": "24.3' x 15.3'"
+  }
+ ],
+ "plan_zone_labels": [
+  "Main-Level Angled West Owner's Sanctuary: 26'x15' Corner-Glass Primary Bedroom w/ 2-Sided Fireplace, 19'x19' Sitting/Dual-Study/Coffee Lounge, Spa Bath (Dual Vanities, Soaking Tub, Rain Shower & WC) & 17'x13' Walk-In Closet w/ Stacked Laundry",
+  "Central Glass Curtain-Wall Breezeway: 22'x12' Covered Front Entry Terrace, 21'x12' Storefront Glass Foyer & Custom Three-Flight White-Oak & Matte-Black Steel Staircase",
+  "Main-Level East Guest, Bunk & EV Garage Wing: 39'x15' Family Lounge w/ Twin Built-In Bunk Alcoves, Two 13'x12' Guest Suites (Murphy/Salon + Bed 3), Dual-Vanity Full Bath 2, Secondary Laundry Alcove & 24'x26' 2-Car Dual-50A EV Garage",
+  "Inverted Level 2 West Culinary & Great Room Pavilion: 973 SF Open-Concept Vaulted Great Room w/ Linear Fireplace, Calacatta Waterfall-Island Chef's Kitchen w/ Brushed-Brass Shelving, Walk-In Pantry, Powder Bath & Panoramic Dining",
+  "Level 2 East Entertainment & Cinema Wing: 21'x12' Vaulted Glass Sunroom Bridge, Guest Powder Bath, 39'x23' Panoramic Billiards, Waterfall Wet Bar, Shuffleboard & Golf-Sim Hall, 13'x13' Stadium-Tiered Cinema & 373 SF Walk-In Bonus Attic"
+ ],
+ "media_assets": {
+  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_FullHouse_Marketing_Enscape_v1.mp4",
+  "raw_walkthrough_money_shots_v1_wide": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_01_Exterior_SouthEast_Hillside_Pavilion_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_02_Exterior_South_Two_Story_Breezeway_Elevation_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_03_Exterior_SouthWest_Angled_Glass_Pavilion_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_04_Exterior_NorthEast_Motor_Court_and_EV_Garage_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_05_Exterior_NorthWest_Rear_Culinary_and_Primary_Wing_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_06_Covered_Front_Terrace_and_Glass_Breezeway_Portal.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_07_Glass_Breezeway_Foyer_and_Floating_Stair_Gallery.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_08_Owners_Sitting_Lounge_Study_and_Coffee_Bar.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_09_Primary_Walk_In_Dressing_Closet_and_Laundry_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_10_Primary_King_Bedroom_Corner_Curtain_Wall_Retreat.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_11_Primary_EnSuite_Spa_Bathroom_Dual_Vanities_and_Shower.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_12_Level1_Family_and_Built_In_Bunk_Lounge.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_13_Floating_Three_Flight_Oak_and_Steel_Staircase.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_14_Level2_Chefs_Kitchen_Waterfall_Island_and_Range.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_15_Level2_Vaulted_Great_Room_and_Linear_Fireplace.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_16_Level2_Game_Room_Billiards_and_Waterfall_Wet_Bar.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/bases/Silverton_Base_17_Level2_Dedicated_Tiered_Cinema_Media_Lounge.png"
+  ],
+  "enhanced_standalone_money_shots": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_01_Exterior_SouthEast_Hillside_Pavilion_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_02_Exterior_South_Two_Story_Breezeway_Elevation_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_03_Exterior_SouthWest_Angled_Glass_Pavilion_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_04_Exterior_NorthEast_Motor_Court_and_EV_Garage_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_05_Exterior_NorthWest_Rear_Culinary_and_Primary_Wing_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_06_Covered_Front_Terrace_and_Glass_Breezeway_Portal.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_07_Glass_Breezeway_Foyer_and_Floating_Stair_Gallery.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_08_Owners_Sitting_Lounge_Study_and_Coffee_Bar.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_09_Primary_Walk_In_Dressing_Closet_and_Laundry_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_10_Primary_King_Bedroom_Corner_Curtain_Wall_Retreat.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_11_Primary_EnSuite_Spa_Bathroom_Dual_Vanities_and_Shower.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_12_Level1_Family_and_Built_In_Bunk_Lounge.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_13_Floating_Three_Flight_Oak_and_Steel_Staircase.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_14_Level2_Chefs_Kitchen_Waterfall_Island_and_Range.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_15_Level2_Vaulted_Great_Room_and_Linear_Fireplace.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_16_Level2_Game_Room_Billiards_and_Waterfall_Wet_Bar.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Enhanced_17_Level2_Dedicated_Tiered_Cinema_Media_Lounge.png"
+  ],
+  "floorplans": [
+   {
+    "level": "Level 1",
+    "living_sqft": 2315,
+    "garage_sqft": 665,
+    "porch_sqft": 256,
+    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Floor_Plan_Level_1.png"
+   },
+   {
+    "level": "Level 2",
+    "living_sqft": 2420,
+    "garage_sqft": 0,
+    "porch_sqft": 0,
+    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/silverton/Silverton_Floor_Plan_Level_2.png"
+   }
+  ]
+ }
+}
