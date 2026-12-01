@@ -1,0 +1,436 @@
+{
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "Stonebridge",
+  "slug": "stonebridge",
+  "plan_code": "BH-SBD-4000",
+  "source_rvt": "H:Shared drivesBarnhausRevitRevitBlueprintRevit FilesStonebridgeStonebridge.rvt",
+  "working_rvt": "H:Shared drivesBarnhausRevitRevitBlueprintMarketing TestStonebridgeStonebridge - Marketing Test.rvt",
+  "stories": 2,
+  "archetype": "Two-Story Luxury Modern Estate Barndominium w/ Soaring Timber-Framed Clerestory Great Room, Full-Height Stacked-Stone Fireplace, Main-Level Primary & Guest Suites, Upper Entertainment Loft w/ Expansive 830 SF Covered Balcony, Gourmet Chef's Waterfall Kitchen & 953 SF 4-Car Shop Garage",
+  "sqft_breakdown": {
+    "living_sqft_total": 4000,
+    "level1_living_sqft": 2650,
+    "level2_living_sqft": 1350,
+    "net_interior_room_sum_sqft": 3783,
+    "garage_enclosed_sqft": 953,
+    "total_enclosed_sqft": 4953,
+    "porch_and_deck_sqft": 2068,
+    "front_covered_porch_sqft": 225,
+    "rear_covered_patio_sqft": 1013,
+    "upper_covered_balcony_sqft": 830,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 4841,
+    "total_under_roof_sqft": 7021
+  },
+  "program_counts": {
+    "bedrooms": 4,
+    "bedrooms_note": "4 Private Bedroom Suites (Main-Floor Master Sanctuary w/ Spa Bath & Walk-In Wardrobe + Main-Floor Guest En-Suite Suite 4 + Upper Bedroom Suite 2 + Upper Bedroom Suite 3 + Second-Floor 635 SF Entertainment Loft)",
+    "full_bathrooms": 3,
+    "half_bathrooms": 1,
+    "bathrooms_display": "3 Full + 1 Half Bathrooms (Primary Spa En-Suite w/ Double Floating Vanity & Wet Room + Main-Floor Guest En-Suite Bath + Upper Bath 2 + Upper Bath 3 + Main-Floor Powder Bath)",
+    "garage_bays": 4,
+    "garage_bays_note": "953 SF Oversized 4-Car Shop & Collector Garage Bay w/ High Ceilings & Quad Sectional Doors w/ Modern Tinted Glass Lites",
+    "window_count": 37,
+    "door_count": 36,
+    "lighting_fixture_count": 221,
+    "casework_element_count": 75,
+    "plumbing_fixture_count": 33
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "107'-8\" x 71'-7\"",
+    "overall_footprint_with_eaves_note": "107'-8\" x 71'-7\" structural wall envelope (109'-3\" x 72'-11\" overall roof eave and outdoor veranda envelope)",
+    "overall_width_ft": 107.68,
+    "overall_depth_ft": 71.57,
+    "ridge_height_display": "41'-1\"",
+    "ridge_height_ft": 41.09,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 11.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 20.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Heavy Timber & Structural Steel Hybrid Framing + Matte Dark Charcoal Corrugated Steel Siding, Dark Charcoal-Gray Stacked Stone Foundation Plinth & Fireplace Chimney, Matte Dark Charcoal Standing-Seam Gable Roofs & Black Anodized Aluminum Storefront Mullions",
+    "two_story_estate_layout_with_central_timber_framed_vaulted_great_room": true,
+    "full_height_dark_stacked_stone_fireplace_breast_with_integrated_media_hearth": true,
+    "gourmet_chefs_kitchen_with_waterfall_island_and_butlers_pantry": true,
+    "main_floor_primary_sanctuary_and_separate_guest_ensuite_suite": true,
+    "second_story_entertainment_loft_with_830_sf_covered_balcony_overlook": true,
+    "massive_1013_sf_ground_floor_covered_rear_outdoor_living_veranda": true,
+    "oversized_953_sf_4_car_shop_garage_with_quad_overhead_doors": true
+  },
+  "shopify_tags": [
+    "Two Story",
+    "Luxury Modern Barndominium",
+    "Estate Floor Plan",
+    "Timber Truss Great Room",
+    "Dark Stacked Stone Fireplace",
+    "Chef Kitchen Waterfall Island",
+    "Butler Pantry Scullery",
+    "Main Level Primary Suite",
+    "Upper Entertainment Loft",
+    "Massive Rear Veranda",
+    "Second Floor Covered Balcony",
+    "4-Car Shop Garage",
+    "4 Bedrooms",
+    "3.5 Bathrooms",
+    "4000 Sq Ft Living",
+    "7000+ Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "4000",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "2650",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "1350",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "2068",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "953",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "7021",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "4",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "3 Full + 1 Half",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "107'-8\" x 71'-7\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "41'-1\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 12000.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-STONEBRIDGE-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "12000.00",
+        "sku": "BH-STONEBRIDGE-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "number": "297",
+      "name": "Covered Front Entrance Porch & Timber-Framed Portal",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 224.9,
+      "approx_clear_dims_ft": "15.0' x 15.0'"
+    },
+    {
+      "number": "287",
+      "name": "Soaring Two-Story Clerestory Great Room & Dining Hall",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 833.5,
+      "approx_clear_dims_ft": "34.0' x 24.5'"
+    },
+    {
+      "number": "298",
+      "name": "Gourmet Chef's Kitchen w/ Expansive Waterfall Island & Professional Range",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 277.9,
+      "approx_clear_dims_ft": "16.5' x 16.8'"
+    },
+    {
+      "number": "292",
+      "name": "Walk-In Butler's Pantry & Scullery Prep Suite",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 137.7,
+      "approx_clear_dims_ft": "14.2' x 9.7'"
+    },
+    {
+      "number": "310",
+      "name": "Built-In Coffee Bar & Beverage Service Station",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 80.4,
+      "approx_clear_dims_ft": "9.5' x 8.5'"
+    },
+    {
+      "number": "288",
+      "name": "Primary King Bedroom Suite Sanctuary w/ Private Patio Access",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 202.5,
+      "approx_clear_dims_ft": "14.5' x 14.0'"
+    },
+    {
+      "number": "289",
+      "name": "Primary En-Suite Spa Bathroom w/ Floating Double Vanity & Wet Room",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 189.9,
+      "approx_clear_dims_ft": "14.5' x 13.1'"
+    },
+    {
+      "number": "300",
+      "name": "Primary Walk-In Dressing Wardrobe w/ Custom Built-Ins",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 102.0,
+      "approx_clear_dims_ft": "10.5' x 9.7'"
+    },
+    {
+      "number": "301",
+      "name": "Reinforced Vault & Security Safe Room",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 19.8,
+      "approx_clear_dims_ft": "4.2' x 4.7'"
+    },
+    {
+      "number": "291",
+      "name": "Main-Floor Guest Suite (Bedroom 4) w/ Private En-Suite",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 204.8,
+      "approx_clear_dims_ft": "15.0' x 13.6'"
+    },
+    {
+      "number": "294",
+      "name": "Guest Suite Full Bathroom (En-Suite Bath 4)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 57.6,
+      "approx_clear_dims_ft": "8.5' x 6.8'"
+    },
+    {
+      "number": "293",
+      "name": "Guest Suite Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 26.1,
+      "approx_clear_dims_ft": "5.5' x 4.7'"
+    },
+    {
+      "number": "299",
+      "name": "Mudroom, Laundry Center & Service Drop Zone",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 190.7,
+      "approx_clear_dims_ft": "14.5' x 13.1'"
+    },
+    {
+      "number": "314",
+      "name": "Powder Bathroom (Half Bath)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 34.3,
+      "approx_clear_dims_ft": "6.0' x 5.7'"
+    },
+    {
+      "number": "295",
+      "name": "Oversized 4-Car Shop & Collector Garage w/ High Vaulted Ceilings",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1.0",
+      "area_sqft": 953.1,
+      "approx_clear_dims_ft": "41.5' x 23.0'"
+    },
+    {
+      "number": "296",
+      "name": "Massive Ground-Level Covered Rear Outdoor Living Veranda",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 1013.5,
+      "approx_clear_dims_ft": "62.0' x 16.5'"
+    },
+    {
+      "number": "306",
+      "name": "Second-Floor Entertainment Mezzanine & Media Loft",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 634.8,
+      "approx_clear_dims_ft": "26.0' x 24.4'"
+    },
+    {
+      "number": "305",
+      "name": "Upper Suite Bedroom 2 w/ Vaulted Ceiling",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 197.7,
+      "approx_clear_dims_ft": "14.5' x 13.6'"
+    },
+    {
+      "number": "307",
+      "name": "Full Bathroom 2 (Upper Suite Bath)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 68.2,
+      "approx_clear_dims_ft": "8.5' x 8.0'"
+    },
+    {
+      "number": "316",
+      "name": "Bedroom 2 Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 39.1,
+      "approx_clear_dims_ft": "6.5' x 6.0'"
+    },
+    {
+      "number": "302",
+      "name": "Upper Suite Bedroom 3 w/ Vaulted Ceiling",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 200.2,
+      "approx_clear_dims_ft": "14.5' x 13.8'"
+    },
+    {
+      "number": "303",
+      "name": "Full Bathroom 3 (Upper Suite Bath)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 52.2,
+      "approx_clear_dims_ft": "8.0' x 6.5'"
+    },
+    {
+      "number": "304",
+      "name": "Bedroom 3 Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 42.4,
+      "approx_clear_dims_ft": "6.8' x 6.2'"
+    },
+    {
+      "number": "309",
+      "name": "Expansive Second-Floor Covered Outdoor Balcony Overlook",
+      "zone_type": "covered_balcony",
+      "level": "Level 2.0",
+      "area_sqft": 830.3,
+      "approx_clear_dims_ft": "58.0' x 14.3'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Central Grand Great Room Pavilion: 225 SF Timber-Framed Covered Entry Porch, 34'x25' Soaring Clerestory Vaulted Living & Dining Hall beneath Heavy-Timber Scissors Trusses, Full-Height Dark Stacked-Stone Fireplace Breast & Seamless Double Glass Patio Doors",
+    "Culinary Scullery & 4-Car Shop Wing: Gourmet Chef's Waterfall Kitchen, 14'x10' Butler's Pantry Scullery, Built-In Coffee Bar, Main-Floor Guest En-Suite (Bedroom 4), 14'x13' Laundry & Mudroom Center, and 953 SF 4-Car Shop & Collector Garage Bay",
+    "West Primary Sanctuary Wing: Private 15'x14' Main-Floor King Bedroom Suite w/ Patio Portal, 15'x13' Spa Bathroom w/ Floating Double Vanity, 11'x10' Custom Dressing Wardrobe, and Reinforced Safe Room",
+    "Upper Level Entertainment Loft & Suites: 635 SF Second-Floor Media Mezzanine w/ Cable Railing Overlook, Two Private Vaulted Bedroom Suites (Beds 2 & 3) w/ Dedicated Walk-In Closets & Baths, and Direct Access to the Massive 830 SF Covered Balcony Overlook",
+    "North Rear Outdoor Living Verandas: Massive 1,013 SF Ground-Floor Covered Veranda & 830 SF Upper Covered Balcony connecting Living Areas to Dramatic Mountain Panoramas"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_01_Exterior_SouthEast_Shop_Front_Three_Quarter_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_02_Exterior_South_Front_Entry_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_03_Exterior_SouthWest_Three_Quarter_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_04_Exterior_West_Master_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_05_Exterior_NorthWest_Balcony_Courtyard_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_06_Exterior_North_Rear_Patio_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_07_Covered_Front_Porch_Entry_Portal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_08_Entry_Foyer_Gallery_Reveal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_09_Vaulted_Great_Room_Fireplace_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_10_Great_Room_Rear_Glass_Patio_View.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_11_Chefs_Kitchen_Waterfall_Island_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_12_Primary_King_Bedroom_Suite_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_13_Primary_Spa_Bath_Double_Vanity.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_14_Primary_Walk_In_Closet_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_15_Oversized_4Car_Shop_Garage.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/bases/Stonebridge_Base_16_Rear_Veranda_Golden_Hour_Finale.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_01_Exterior_SouthEast_Shop_Front_Three_Quarter_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_02_Exterior_South_Front_Entry_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_03_Exterior_SouthWest_Three_Quarter_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_04_Exterior_West_Master_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_05_Exterior_NorthWest_Balcony_Courtyard_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_06_Exterior_North_Rear_Patio_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_07_Covered_Front_Porch_Entry_Portal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_08_Entry_Foyer_Gallery_Reveal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_09_Vaulted_Great_Room_Fireplace_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_10_Great_Room_Rear_Glass_Patio_View.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_11_Chefs_Kitchen_Waterfall_Island_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_12_Primary_King_Bedroom_Suite_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_13_Primary_Spa_Bath_Double_Vanity.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_14_Primary_Walk_In_Closet_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_15_Oversized_4Car_Shop_Garage.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Enhanced_16_Rear_Veranda_Golden_Hour_Finale.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 2650,
+        "garage_sqft": 953,
+        "porch_sqft": 1238,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Floor_Plan_Level_1.png"
+      },
+      {
+        "level": "Level 2",
+        "living_sqft": 1350,
+        "garage_sqft": 0,
+        "porch_sqft": 830,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/stonebridge/Stonebridge_Floor_Plan_Level_2.png"
+      }
+    ]
+  },
+  "filter_style": "rustic"
+}

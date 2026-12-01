@@ -1,0 +1,391 @@
+{
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "The Perch",
+  "slug": "the_perch",
+  "plan_code": "BH-PCH-2471",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\The Perch\\The Perch.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\The Perch\\The Perch - Marketing Test.rvt",
+  "stories": 2,
+  "archetype": "Two-Story Modern Hillside Architectural Estate w/ Curved Barrel-Vault Entry Portico, Soaring Great Room & Dry-Stack Stone Fireplace, Gourmet Waterfall Kitchen, Butler's Pantry, Main-Level Primary Spa Sanctuary, Upper-Level Gym/Guest Suite w/ Panoramic Covered Terrace, Deep Rear Outdoor Living Veranda w/ Kitchen & 2-Bay Garage",
+  "sqft_breakdown": {
+    "living_sqft_total": 2471,
+    "level1_living_sqft": 2026,
+    "level2_living_sqft": 445,
+    "net_interior_room_sum_sqft": 2362,
+    "garage_enclosed_sqft": 793,
+    "total_enclosed_sqft": 3264,
+    "porch_and_deck_sqft": 1327,
+    "front_covered_porch_sqft": 106,
+    "rear_covered_patio_sqft": 795,
+    "upper_covered_balcony_sqft": 426,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 3720,
+    "total_under_roof_sqft": 4591
+  },
+  "program_counts": {
+    "bedrooms": 3,
+    "bedrooms_note": "3 Private Bedroom Suites (Main-Floor Master Sanctuary w/ Spa Bath & Walk-In Wardrobe + Main-Floor Office/Study/Bed 2 + Upper Gym/Bedroom Suite w/ Murphy Bed & Terrace)",
+    "full_bathrooms": 2,
+    "half_bathrooms": 1,
+    "bathrooms_display": "2 Full + 1 Half Bathrooms (Primary En-Suite Spa Sanctuary w/ Dual Vanities & Walk-In Wet Room + Upper Suite Bath + Main-Floor Powder Bath)",
+    "garage_bays": 2,
+    "garage_bays_note": "793 SF Oversized 2-Bay Garage Bay w/ High Ceilings & Dual Sectional Doors w/ Modern Tinted Glass Lites",
+    "window_count": 31,
+    "door_count": 22,
+    "lighting_fixture_count": 196,
+    "casework_element_count": 90,
+    "plumbing_fixture_count": 19
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "131'-10\" x 52'-9\"",
+    "overall_footprint_with_eaves_note": "131'-10\" x 52'-9\" structural wall envelope (131'-10\" x 77'-10\" overall roof eave and outdoor veranda envelope)",
+    "overall_width_ft": 131.87,
+    "overall_depth_ft": 52.77,
+    "ridge_height_display": "25'-8\"",
+    "ridge_height_ft": 25.7,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 11.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 18.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Heavy Timber & Structural Steel Hybrid Framing + Matte Dark Charcoal Corrugated Steel Siding, Light Grey Dry-Stack Natural Stone Plinth & Fireplace Chimney, Curved Barrel-Vault Cedar Soffit Entry Canopy & Matte Black Mullions",
+    "curved_barrel_vault_front_entry_canopy_with_warm_cedar_soffit": true,
+    "soaring_great_room_with_full_height_dry_stack_stone_fireplace": true,
+    "gourmet_chefs_kitchen_with_waterfall_island_and_butlers_pantry": true,
+    "main_floor_primary_sanctuary_with_dual_walk_in_closets_and_spa_bath": true,
+    "second_story_gym_bedroom_with_panoramic_426_sf_covered_terrace": true,
+    "deep_covered_rear_outdoor_living_veranda_with_summer_kitchen": true,
+    "attached_oversized_793_sf_2_bay_garage_with_modern_glass_doors": true
+  },
+  "shopify_tags": [
+    "Modern Hillside",
+    "Contemporary Barndominium",
+    "Two Story",
+    "Curved Barrel Vault Entry",
+    "Dry Stack Stone Fireplace",
+    "Chef Kitchen Waterfall Island",
+    "Butler Pantry",
+    "Main Level Primary Suite",
+    "Upper Viewing Terrace",
+    "Outdoor Kitchen Veranda",
+    "2-Car Garage",
+    "3 Bedrooms",
+    "2.5 Bathrooms",
+    "2400-2500 Sq Ft",
+    "4500+ Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "2471",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "2026",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "445",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "1327",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "793",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "4591",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "3",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "2 Full + 1 Half",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "131'-10\" x 52'-9\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "25'-8\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 7413.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-THEPERCH-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "7413.00",
+        "sku": "BH-THEPERCH-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "number": "287",
+      "name": "Covered Front Entrance Portico & Barrel-Vault Cedar Canopy",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 59.1,
+      "approx_clear_dims_ft": "13.0' x 4.5'"
+    },
+    {
+      "number": "290",
+      "name": "Grand Entry Foyer & Coat Vestibule",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 4.7,
+      "approx_clear_dims_ft": "5.0' x 4.0'"
+    },
+    {
+      "number": "279",
+      "name": "Soaring Clerestory Great Room, Dining Hall & Fireplace Gallery",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 854.5,
+      "approx_clear_dims_ft": "34.0' x 25.1'"
+    },
+    {
+      "number": "289",
+      "name": "Full-Height Natural Dry-Stack Stone Fireplace Hearth",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 19.1,
+      "approx_clear_dims_ft": "4.8' x 4.0'"
+    },
+    {
+      "number": "280",
+      "name": "Custom Walk-In Butler's Pantry & Scullery Prep Suite",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 62.9,
+      "approx_clear_dims_ft": "11.0' x 5.7'"
+    },
+    {
+      "number": "276",
+      "name": "Primary King Bedroom Sanctuary w/ Vaulted Ceiling & Private Patio Portal",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 484.6,
+      "approx_clear_dims_ft": "24.8' x 19.5'"
+    },
+    {
+      "number": "284",
+      "name": "Primary En-Suite Spa Bathroom w/ Floating Dual Vanities & Wet Room",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 154.6,
+      "approx_clear_dims_ft": "15.0' x 10.3'"
+    },
+    {
+      "number": "285",
+      "name": "Primary Private Water Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 21.0,
+      "approx_clear_dims_ft": "7.0' x 3.0'"
+    },
+    {
+      "number": "277",
+      "name": "Primary 'Hers' Walk-In Wardrobe Suite w/ Custom Built-Ins",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 102.0,
+      "approx_clear_dims_ft": "10.0' x 10.2'"
+    },
+    {
+      "number": "278",
+      "name": "Primary 'His' Walk-In Dressing Wardrobe w/ Custom Built-Ins",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 71.0,
+      "approx_clear_dims_ft": "10.0' x 7.1'"
+    },
+    {
+      "number": "282",
+      "name": "Mudroom, Laundry Center, Lockers & Service Drop Zone",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 141.5,
+      "approx_clear_dims_ft": "14.5' x 9.8'"
+    },
+    {
+      "number": "283",
+      "name": "Main-Floor Powder Bathroom (Half Bath)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 30.3,
+      "approx_clear_dims_ft": "7.6' x 4.0'"
+    },
+    {
+      "number": "281",
+      "name": "Mechanical Equipment, HVAC & Utility Room",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 84.0,
+      "approx_clear_dims_ft": "11.3' x 7.4'"
+    },
+    {
+      "number": "291",
+      "name": "Dedicated Storage Room & Workshop Nook",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 65.5,
+      "approx_clear_dims_ft": "9.5' x 6.9'"
+    },
+    {
+      "number": "286",
+      "name": "Attached Oversized 2-Bay Garage & Collector Bay w/ Glass Overhead Doors",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1.0",
+      "area_sqft": 793.4,
+      "approx_clear_dims_ft": "37.7' x 21.0'"
+    },
+    {
+      "number": "292",
+      "name": "Second-Floor Gym / Bedroom Suite w/ Murphy Bed & Terrace Portal",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 352.9,
+      "approx_clear_dims_ft": "26.7' x 13.2'"
+    },
+    {
+      "number": "295",
+      "name": "Upper Suite Full Bathroom w/ Tile Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 43.5,
+      "approx_clear_dims_ft": "8.2' x 5.3'"
+    },
+    {
+      "number": "293",
+      "name": "Upper Suite Walk-In Dressing Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 29.7,
+      "approx_clear_dims_ft": "7.5' x 4.0'"
+    },
+    {
+      "number": "294",
+      "name": "Upper Suite Linen & Mechanical Storage",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 19.0,
+      "approx_clear_dims_ft": "6.8' x 2.8'"
+    },
+    {
+      "number": "296",
+      "name": "Second-Floor Panoramic Covered Viewing Terrace & Balcony",
+      "zone_type": "covered_balcony",
+      "level": "Level 2.0",
+      "area_sqft": 425.6,
+      "approx_clear_dims_ft": "33.5' x 12.7'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Curved Barrel-Vault Portico & Great Room Pavilion: 106 SF Cedar-Soffit Entry Portico, 34'x25' Soaring Clerestory Living & Dining Gallery beneath Exposed Structural Rafters, Full-Height Dry-Stack Stone Fireplace & Expansive Sliding Glass Patio Wall",
+    "Culinary Scullery & 2-Bay Garage Wing: Gourmet Chef's Waterfall Kitchen Island, 11'x6' Butler's Pantry Scullery, 14'x10' Laundry & Mudroom Drop Zone, Powder Bath, Storage & 793 SF Oversized 2-Bay Garage w/ Glass Overhead Doors",
+    "East Primary Sanctuary Wing: Private 25'x20' Main-Floor King Bedroom Suite w/ Vaulted Ceiling & Patio Portal, 15'x10' Spa Bathroom w/ Floating Dual Vanities, Dedicated 'His' and 'Hers' Walk-In Wardrobes",
+    "Upper Level Gym & Viewing Terrace: 353 SF Second-Floor Gym/Guest Suite w/ Murphy Bed, Dedicated Full Bath & Walk-In Closet, and Direct Access to the Massive 426 SF Covered Panoramic Viewing Terrace",
+    "Rear Outdoor Living Veranda: Deep Covered Veranda w/ Integrated Outdoor Summer Kitchen & Bar, Dry-Stack Stone Accents, and Spiral Staircase connecting to the Upper Balcony"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_01_Exterior_Front_Entry_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_02_Exterior_Front_Corner_Persp_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_03_Exterior_Rear_Veranda_and_Pool_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_04_Exterior_Front_Dusk_Twilight_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_05_Great_Room_Stone_Fireplace_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_06_Chefs_Kitchen_Island_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_07_Primary_Spa_Bathroom_Vanity.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_08_Open_Dining_and_Veranda_View.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_09_Walk_In_Butler_Pantry.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_10_Veranda_Outdoor_Kitchen_Bar.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_01_Exterior_Front_Entry_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_02_Exterior_Front_Corner_Persp_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_03_Exterior_Rear_Veranda_and_Pool_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_04_Exterior_Front_Dusk_Twilight_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_05_Great_Room_Stone_Fireplace_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_06_Chefs_Kitchen_Island_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_07_Primary_Spa_Bathroom_Vanity.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_08_Open_Dining_and_Veranda_View.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_09_Walk_In_Butler_Pantry.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_10_Veranda_Outdoor_Kitchen_Bar.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 2026,
+        "garage_sqft": 793,
+        "porch_sqft": 901,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Floor_Plan_Level_1.png"
+      },
+      {
+        "level": "Level 2",
+        "living_sqft": 445,
+        "garage_sqft": 0,
+        "porch_sqft": 426,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Floor_Plan_Level_2.png"
+      }
+    ]
+  },
+  "filter_style": "contemporary"
+}
