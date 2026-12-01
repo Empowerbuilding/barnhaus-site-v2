@@ -1,0 +1,32 @@
+{
+ "name": "The Titan",
+ "slug": "titan",
+ "style": "Luxury Modern Barndominium",
+ "beds": 5,
+ "baths": 3.5,
+ "sf": 6060,
+ "shop_sf": 2838,
+ "feats": [
+  "Luxury Barndominium",
+  "Attached Shop",
+  "Modern Industrial",
+  "Dual Kitchen",
+  "Steel Frame"
+ ],
+ "video": null,
+ "handle": "the-titan-luxury-modern-steel-barndominium-plan-with-shop",
+ "variants": [
+  {
+   "title": "PDF Study Set (Not for Construction)",
+   "price": "99.00",
+   "vid": 45795391799353
+  },
+  {
+   "title": "PDF Construction Set",
+   "price": "2200.00",
+   "vid": 45795391832121
+  }
+ ],
+ "gallery_count": 14,
+ "filter_style": "modern"
+}
