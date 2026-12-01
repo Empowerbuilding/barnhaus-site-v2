@@ -331,3 +331,14 @@ body.pdp .detail-head h3{font-size:clamp(26px,4vw,40px)}
 .calc-cta .arr{margin-left:auto;color:var(--gold-bright);font-weight:700}
 
 @media(max-width:640px){.badge-video .play svg{transform:translateX(3.5px)}}
+
+/* v18: sticky mobile buy bar */
+.buybar{display:none}
+@media(max-width:900px){
+  .buybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;align-items:center;gap:14px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(18,18,18,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid rgba(184,134,11,.45);box-shadow:0 -8px 30px rgba(0,0,0,.5)}
+  .buybar.hidden{display:none}
+  .bb-price{flex:1;min-width:0;line-height:1.15}
+  .bb-price b{display:block;font-size:18px;font-weight:800;letter-spacing:-.01em;color:var(--gold-bright)}
+  .bb-price span{font-size:10.5px;color:var(--txt3);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+  .buybar .bb-btn{white-space:nowrap;flex-shrink:0;margin:0}
+}

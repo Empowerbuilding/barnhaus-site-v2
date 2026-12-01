@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=17">
+<link rel="stylesheet" href="/assets/style.css?v=18">
 </head>
 <body class="pdp">
 
@@ -241,6 +241,28 @@ document.querySelectorAll('.player').forEach(function(p){
   ov.addEventListener('click', function(){ v.controls = true; v.play(); ov.style.display = 'none'; });
   v.addEventListener('play', function(){ ov.style.display = 'none'; });
 });
+
+(function(){
+  var ladder = document.querySelector('.ladder');
+  var btn = document.querySelector('.ladder a.btn-gold');
+  if(!ladder || !btn) return;
+  var rung = ladder.querySelector('.rung');
+  var price = rung ? rung.querySelector('.p') : null;
+  var t = rung ? rung.querySelector('.t') : null;
+  var label = (t ? t.textContent : 'Plan Set').replace(/^PDF\s*/,'').trim();
+  var p = price ? price.textContent.trim() : '';
+  var bar = document.createElement('div');
+  bar.className = 'buybar';
+  bar.innerHTML = '<div class="bb-price"><b>' + p + '</b><span>' + label + ' · instant download</span></div><a class="btn-gold card-btn bb-btn" href="' + btn.href + '">Buy ' + p + '</a>';
+  document.body.appendChild(bar);
+  function upd(){
+    var r = ladder.getBoundingClientRect();
+    var ladderVisible = r.top < innerHeight * 0.8 && r.bottom > 0;
+    bar.classList.toggle('hidden', ladderVisible);
+  }
+  addEventListener('scroll', upd, {passive:true});
+  upd();
+})();
 </script>
 </body>
 </html>
