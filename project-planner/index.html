@@ -22,6 +22,8 @@
 .pp-sel .pp-sbtn:hover{border-color:rgba(184,134,11,.5);color:var(--txt)}
 .pp-sel .pp-sbtn.del{border-color:rgba(180,67,47,.5);color:#E07A5F}
 .pp-sel .pp-sbtn.del:hover{background:rgba(180,67,47,.14)}
+.pp-label-in{position:absolute;z-index:7;background:rgba(20,20,20,.97);border:1px solid rgba(184,134,11,.6);border-radius:8px;padding:7px 10px;color:var(--txt);font-size:13px;font-family:inherit;outline:none;width:200px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.pp-label-in:focus{border-color:#DAA520}
 </style>
 </head>
 <body>
@@ -573,8 +575,7 @@ svg.addEventListener('pointerup', function(e){
     } else if (MODE === 'water'){
       snapshot(); S.water.push({ x: p.x, y: p.y, rx: 20, ry: 12 }); render(); save();
     } else if (MODE === 'label'){
-      var txt = prompt('Note text (e.g. "septic here", "north slope")');
-      if (txt && txt.trim()){ snapshot(); S.labels.push({ x: p.x, y: p.y, text: txt.trim().slice(0, 60) }); render(); save(); }
+      openLabelInput(p.x*PXF, p.y*PXF);
     } else if (MODE === 'select'){
       if (!SEL){ selPanel(); }
     }
@@ -591,6 +592,36 @@ document.addEventListener('keydown', function(e){
   }
   if ((e.key === 'Delete' || e.key === 'Backspace') && SEL && document.activeElement.tagName !== 'INPUT'){ e.preventDefault(); removeSel(); }
 });
+
+/* ---------- label input (inline, no native prompt) ---------- */
+var labelInput = null;
+function openLabelInput(px, py){
+  if (labelInput) labelInput.remove();
+  labelInput = document.createElement('input');
+  labelInput.type = 'text';
+  labelInput.maxLength = 60;
+  labelInput.placeholder = 'Note — e.g. septic, north slope';
+  labelInput.className = 'pp-label-in';
+  var wrap = document.querySelector('.pp-canvas-wrap');
+  var r = svg.getBoundingClientRect(), wr = wrap.getBoundingClientRect();
+  labelInput.style.left = Math.min(Math.max(4, r.left - wr.left + px), wrap.clientWidth - 210) + 'px';
+  labelInput.style.top = Math.min(Math.max(4, r.top - wr.top + py - 14), wrap.clientHeight - 34) + 'px';
+  wrap.appendChild(labelInput);
+  labelInput.focus();
+  function commit(){
+    if (!labelInput) return;
+    var v = labelInput.value.trim();
+    var ft = { x: px / PXF, y: py / PXF };
+    labelInput.remove(); labelInput = null;
+    if (v){ snapshot(); S.labels.push({ x: ft.x, y: ft.y, text: v }); render(); save(); }
+  }
+  labelInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); commit(); }
+    if (e.key === 'Escape'){ labelInput.remove(); labelInput = null; }
+    e.stopPropagation();
+  });
+  labelInput.addEventListener('blur', commit);
+}
 
 /* ---------- debounce save ---------- */
 var saveT = null;
