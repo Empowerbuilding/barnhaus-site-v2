@@ -1,389 +1,389 @@
 {
-  "schema_version": "barnhaus.catalog_shopify_data.v1",
-  "plan_name": "Highland",
-  "slug": "highland",
-  "plan_code": "BH-HLD-3100",
-  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Highland\\Highland.rvt",
-  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Highland\\Highland - Marketing Test.rvt",
-  "stories": 2,
-  "archetype": "Two-Story Modern Luxury Barndominium & Collector Shop-House Estate w/ 45-Degree Angled Shed-Roof Residential Wing, Dual Upper Lofts (Spiral-Stair Office Loft + Private Guest/Flex Loft), Home Gym & Workshop Connector, Wraparound Outdoor Kitchen Patio, 60'x13' Covered Lean-To & 44'x40' Three-Bay Shop",
-  "sqft_breakdown": {
-    "living_sqft_total": 3100,
-    "level1_living_sqft": 2190,
-    "level2_living_sqft": 910,
-    "net_interior_room_sum_sqft": 2679,
-    "garage_enclosed_sqft": 1819,
-    "total_enclosed_sqft": 4919,
-    "porch_and_deck_sqft": 1453,
-    "front_covered_porch_sqft": 50,
-    "rear_covered_outdoor_kitchen_porch_sqft": 623,
-    "covered_carport_sqft": 780,
-    "ground_footprint_under_roof_sqft": 5462,
-    "total_under_roof_sqft": 6372
+ "schema_version": "barnhaus.catalog_shopify_data.v1",
+ "plan_name": "Highland",
+ "slug": "highland",
+ "plan_code": "BH-HLD-3100",
+ "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Highland\\Highland.rvt",
+ "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Highland\\Highland - Marketing Test.rvt",
+ "stories": 2,
+ "archetype": "Two-Story Modern Luxury Barndominium & Collector Shop-House Estate w/ 45-Degree Angled Shed-Roof Residential Wing, Dual Upper Lofts (Spiral-Stair Office Loft + Private Guest/Flex Loft), Home Gym & Workshop Connector, Wraparound Outdoor Kitchen Patio, 60'x13' Covered Lean-To & 44'x40' Three-Bay Shop",
+ "sqft_breakdown": {
+  "living_sqft_total": 3100,
+  "level1_living_sqft": 2190,
+  "level2_living_sqft": 910,
+  "net_interior_room_sum_sqft": 2679,
+  "garage_enclosed_sqft": 1819,
+  "total_enclosed_sqft": 4919,
+  "porch_and_deck_sqft": 1453,
+  "front_covered_porch_sqft": 50,
+  "rear_covered_outdoor_kitchen_porch_sqft": 623,
+  "covered_carport_sqft": 780,
+  "ground_footprint_under_roof_sqft": 5462,
+  "total_under_roof_sqft": 6372
+ },
+ "program_counts": {
+  "bedrooms": 2,
+  "bedrooms_note": "1st-Floor Master Bedroom Suite (15'x14') + 2nd-Floor Enclosed Guest/Flex Loft Suite (15'x25', 359 SF) + 2nd-Floor Spiral-Stair Office Loft (31'x20', 409 SF) + Conditioned Home Gym & Workshop",
+  "full_bathrooms": 2,
+  "half_bathrooms": 0,
+  "bathrooms_display": "2 Full Bathrooms (Master Spa Bath w/ Dual Vanities & Walk-In Tile Shower + Full Gym/Workshop/Shop Bath w/ Walk-In Shower & Secondary W/D)",
+  "garage_bays": 4,
+  "garage_bays_note": "1,819 SF Gross / 1,746 SF Clear (44'x40') Three-Bay Collector Shop w/ 3 Front Overhead Glass-Lite Doors + 1 Rear Pull-Through Overhead Door to 60'x13' Covered Lean-To & 50A EV/Solar Readiness",
+  "window_count": 29,
+  "door_count": 26,
+  "lighting_fixture_count": 163,
+  "casework_element_count": 52,
+  "plumbing_fixture_count": 15
+ },
+ "envelope_dimensions": {
+  "overall_footprint_display": "122'-11\" x 67'-8\"",
+  "overall_footprint_with_eaves_note": "122'-11\" x 67'-8\" structural concrete foundation slab (124'-10\" x 71'-6\" overall standing-seam roof overhang envelope)",
+  "overall_width_ft": 122.91,
+  "overall_depth_ft": 67.68,
+  "ridge_height_display": "23'-6\"",
+  "ridge_height_ft": 23.49,
+  "levels": [
+   {
+    "id": 722610,
+    "name": "Level 1.0",
+    "elevation": 0.0
+   },
+   {
+    "id": 723660,
+    "name": "Level 2.0",
+    "elevation": 11.0
+   },
+   {
+    "id": 724245,
+    "name": "Level 3.00",
+    "elevation": 22.0
+   }
+  ]
+ },
+ "architectural_features": {
+  "structural_system": "Barnhaus Hybrid Structural Steel & Engineered Wood Framing + Matte Charcoal Corrugated Metal Siding, Cool-Grey Architectural Limestone Veneer, Standing-Seam Metal Roof & Stained Wood Soffits",
+  "angled_45_degree_shed_roof_residential_wing_with_2_story_clerestory_glass": true,
+  "sculptural_spiral_staircase_to_31x20_mezzanine_office_loft": true,
+  "chefs_kitchen_with_waterfall_quartz_island_pro_range_and_walk_in_pantry": true,
+  "dedicated_conditioned_home_gym_workshop_and_dual_laundry_hookups": true,
+  "massive_44x40_three_bay_collector_shop_with_pull_through_rear_bay": true,
+  "wraparound_covered_patio_with_builtin_limestone_outdoor_kitchen_plus_60x13_lean_to": true
+ },
+ "shopify_tags": [
+  "Modern Barndominium",
+  "Shop House",
+  "Two Story",
+  "Collector Shop",
+  "3-Bay Shop",
+  "Pull-Through Bay",
+  "60x13 Lean-To",
+  "Home Gym",
+  "Workshop",
+  "Dual Lofts",
+  "Spiral Staircase",
+  "Outdoor Kitchen",
+  "Charcoal Metal and Stone",
+  "3000-3500 Sq Ft Living",
+  "Over 6000 Sq Ft Under Roof"
+ ],
+ "shopify_metafields": [
+  {
+   "namespace": "barnhaus",
+   "key": "living_sqft",
+   "value": "3100",
+   "type": "number_integer"
   },
-  "program_counts": {
-    "bedrooms": 2,
-    "bedrooms_note": "1st-Floor Master Bedroom Suite (15'x14') + 2nd-Floor Enclosed Guest/Flex Loft Suite (15'x25', 359 SF) + 2nd-Floor Spiral-Stair Office Loft (31'x20', 409 SF) + Conditioned Home Gym & Workshop",
-    "full_bathrooms": 2,
-    "half_bathrooms": 0,
-    "bathrooms_display": "2 Full Bathrooms (Master Spa Bath w/ Dual Vanities & Walk-In Tile Shower + Full Gym/Workshop/Shop Bath w/ Walk-In Shower & Secondary W/D)",
-    "garage_bays": 4,
-    "garage_bays_note": "1,819 SF Gross / 1,746 SF Clear (44'x40') Three-Bay Collector Shop w/ 3 Front Overhead Glass-Lite Doors + 1 Rear Pull-Through Overhead Door to 60'x13' Covered Lean-To & 50A EV/Solar Readiness",
-    "window_count": 29,
-    "door_count": 26,
-    "lighting_fixture_count": 163,
-    "casework_element_count": 52,
-    "plumbing_fixture_count": 15
+  {
+   "namespace": "barnhaus",
+   "key": "level1_living_sqft",
+   "value": "2190",
+   "type": "number_integer"
   },
-  "envelope_dimensions": {
-    "overall_footprint_display": "122'-11\" x 67'-8\"",
-    "overall_footprint_with_eaves_note": "122'-11\" x 67'-8\" structural concrete foundation slab (124'-10\" x 71'-6\" overall standing-seam roof overhang envelope)",
-    "overall_width_ft": 122.91,
-    "overall_depth_ft": 67.68,
-    "ridge_height_display": "23'-6\"",
-    "ridge_height_ft": 23.49,
-    "levels": [
-      {
-        "id": 722610,
-        "name": "Level 1.0",
-        "elevation": 0.0
-      },
-      {
-        "id": 723660,
-        "name": "Level 2.0",
-        "elevation": 11.0
-      },
-      {
-        "id": 724245,
-        "name": "Level 3.00",
-        "elevation": 22.0
-      }
-    ]
+  {
+   "namespace": "barnhaus",
+   "key": "level2_living_sqft",
+   "value": "910",
+   "type": "number_integer"
   },
-  "architectural_features": {
-    "structural_system": "Barnhaus Hybrid Structural Steel & Engineered Wood Framing + Matte Charcoal Corrugated Metal Siding, Cool-Grey Architectural Limestone Veneer, Standing-Seam Metal Roof & Stained Wood Soffits",
-    "angled_45_degree_shed_roof_residential_wing_with_2_story_clerestory_glass": true,
-    "sculptural_spiral_staircase_to_31x20_mezzanine_office_loft": true,
-    "chefs_kitchen_with_waterfall_quartz_island_pro_range_and_walk_in_pantry": true,
-    "dedicated_conditioned_home_gym_workshop_and_dual_laundry_hookups": true,
-    "massive_44x40_three_bay_collector_shop_with_pull_through_rear_bay": true,
-    "wraparound_covered_patio_with_builtin_limestone_outdoor_kitchen_plus_60x13_lean_to": true
+  {
+   "namespace": "barnhaus",
+   "key": "porch_carport_sqft",
+   "value": "1453",
+   "type": "number_integer"
   },
-  "shopify_tags": [
-    "Modern Barndominium",
-    "Shop House",
-    "Two Story",
-    "Collector Shop",
-    "3-Bay Shop",
-    "Pull-Through Bay",
-    "60x13 Lean-To",
-    "Home Gym",
-    "Workshop",
-    "Dual Lofts",
-    "Spiral Staircase",
-    "Outdoor Kitchen",
-    "Charcoal Metal and Stone",
-    "3000-3500 Sq Ft Living",
-    "Over 6000 Sq Ft Under Roof"
-  ],
-  "shopify_metafields": [
-    {
-      "namespace": "barnhaus",
-      "key": "living_sqft",
-      "value": "3100",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "level1_living_sqft",
-      "value": "2190",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "level2_living_sqft",
-      "value": "910",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "porch_carport_sqft",
-      "value": "1453",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "garage_sqft",
-      "value": "1819",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "total_under_roof_sqft",
-      "value": "6372",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "bedrooms",
-      "value": "2",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "bathrooms",
-      "value": "2",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "footprint",
-      "value": "122'-11\" x 67'-8\"",
-      "type": "single_line_text_field"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "ridge_height",
-      "value": "23'-6\"",
-      "type": "single_line_text_field"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "hero_video_reel_url",
-      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_FullHouse_Marketing_Enscape_v1.mp4",
-      "type": "url"
-    }
-  ],
-  "pricing_inputs": {
-    "study_set_pdf_usd": 2500.0,
-    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-    "full_engineered_steel_cd_total_usd": 9300.0,
-    "variants": [
-      {
-        "option1": "Architectural Study Set (PDF)",
-        "price": "2500.00",
-        "sku": "BH-HIGHLAND-STUDY-V1",
-        "requires_shipping": false
-      },
-      {
-        "option1": "Full Engineered Steel CD Package",
-        "price": "9300.00",
-        "sku": "BH-HIGHLAND-FULLCD-V1",
-        "requires_shipping": false
-      }
-    ]
+  {
+   "namespace": "barnhaus",
+   "key": "garage_sqft",
+   "value": "1819",
+   "type": "number_integer"
   },
-  "room_schedule": [
-    {
-      "number": "286",
-      "name": "Vaulted Clerestory Living Room w/ Floating Oak Media Wall & Spiral Stair",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 527.9,
-      "approx_clear_dims_ft": "21.0' x 25.0'"
-    },
-    {
-      "number": "287",
-      "name": "Open-Concept Chef's Kitchen w/ Oversized Waterfall Quartz Island & Pro Range",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 182.2,
-      "approx_clear_dims_ft": "10.0' x 19.0'"
-    },
-    {
-      "number": "291",
-      "name": "Walk-In Pantry w/ Custom Built-In Oak Shelving",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 54.4,
-      "approx_clear_dims_ft": "9.0' x 6.0'"
-    },
-    {
-      "number": "299",
-      "name": "Pantry-to-Mudroom Transition Vestibule",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 10.3,
-      "approx_clear_dims_ft": "3.2' x 3.2'"
-    },
-    {
-      "number": "280",
-      "name": "Master Bedroom Retreat (Vaulted Ceiling & Dual Flank Windows)",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 214.4,
-      "approx_clear_dims_ft": "15.0' x 14.0'"
-    },
-    {
-      "number": "281",
-      "name": "Master En-Suite Spa Bathroom (Dual Vanities, Walk-In Tile Shower & Private WC)",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 164.2,
-      "approx_clear_dims_ft": "19.0' x 14.0'"
-    },
-    {
-      "number": "282",
-      "name": "Master Walk-In Wardrobe Closet",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 49.4,
-      "approx_clear_dims_ft": "7.0' x 7.0'"
-    },
-    {
-      "number": "284",
-      "name": "Mudroom & Laundry Entry Hall (Washer/Dryer & Built-In Bench/Storage)",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 117.7,
-      "approx_clear_dims_ft": "14.0' x 10.0'"
-    },
-    {
-      "number": "285",
-      "name": "Residential Mechanical Closet",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 26.5,
-      "approx_clear_dims_ft": "4.2' x 6.4'"
-    },
-    {
-      "number": "294",
-      "name": "Conditioned Home Gym (Connector Flex Wing)",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 151.3,
-      "approx_clear_dims_ft": "15.0' x 10.0'"
-    },
-    {
-      "number": "277",
-      "name": "Conditioned Workshop / Hobby Studio",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 185.9,
-      "approx_clear_dims_ft": "15.0' x 13.0'"
-    },
-    {
-      "number": "278",
-      "name": "Full Gym / Shop Bathroom w/ Secondary Washer/Dryer Alcove & Walk-In Shower",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 82.8,
-      "approx_clear_dims_ft": "14.5' x 6.0'"
-    },
-    {
-      "number": "279",
-      "name": "Pump / Solar-Ready Utility & Mechanical Room",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 143.5,
-      "approx_clear_dims_ft": "15.0' x 10.0'"
-    },
-    {
-      "number": "293",
-      "name": "Upper Office Loft Overlooking Vaulted Great Room (Spiral Stair Access)",
-      "zone_type": "conditioned_interior",
-      "level": "Level 2.0",
-      "area_sqft": 409.0,
-      "approx_clear_dims_ft": "31.0' x 20.0'"
-    },
-    {
-      "number": "296",
-      "name": "Second-Floor Guest / Flex Loft Suite (Shop Cable-Rail Stair Access)",
-      "zone_type": "conditioned_interior",
-      "level": "Level 2.0",
-      "area_sqft": 359.0,
-      "approx_clear_dims_ft": "15.0' x 25.0'"
-    },
-    {
-      "number": "276",
-      "name": "Three-Bay Collector Shop & RV/Boat Barn (18.5-ft Ceiling, 3 Front + 1 Rear Overhead Doors)",
-      "zone_type": "enclosed_garage",
-      "level": "Level 1.0",
-      "area_sqft": 1746.3,
-      "approx_clear_dims_ft": "44.0' x 40.0'"
-    },
-    {
-      "number": "290",
-      "name": "Rear Covered Lean-To Equipment / RV Porch",
-      "zone_type": "covered_porch",
-      "level": "Level 1.0",
-      "area_sqft": 780.1,
-      "approx_clear_dims_ft": "60.0' x 13.0'"
-    },
-    {
-      "number": "288",
-      "name": "Wraparound Covered Patio w/ Built-In Limestone Outdoor Kitchen & Dining Lounge",
-      "zone_type": "covered_porch",
-      "level": "Level 1.0",
-      "area_sqft": 623.4,
-      "approx_clear_dims_ft": "43.0' x 38.0'"
-    },
-    {
-      "number": "289",
-      "name": "Recessed Limestone Covered Front Entry Porch",
-      "zone_type": "covered_porch",
-      "level": "Level 1.0",
-      "area_sqft": 49.5,
-      "approx_clear_dims_ft": "6.0' x 8.0'"
-    }
-  ],
-  "plan_zone_labels": [
-    "West 45-Degree Diamond Living Wing: 21'x25' Vaulted Clerestory Living Room, 10'x19' Chef's Kitchen w/ Waterfall Island, 9'x6' Walk-In Pantry & Spiral Stair",
-    "Southwest Private Owner's Wing: 15'x14' Master Bedroom Retreat, 19'x14' Dual-Vanity Walk-In Shower Bath & 7'x7' Walk-In Closet",
-    "Center Flex & Utility Connector: 14'x10' Mudroom/Laundry, 15'x10' Home Gym, 15'x13' Workshop, Full Bath w/ 2nd W/D & 15'x10' Pump/Solar Mech Room",
-    "East Collector Shop Wing: 44'x40' (1,746 SF clear / 1,819 SF gross) 3-Bay Shop w/ 18.5-ft Ceiling, 3 Front Glass-Lite Doors, 1 Rear Pull-Through Door & Straight Cable-Rail Stair",
-    "Second-Floor Dual Lofts: 31'x20' (409 SF) Mezzanine Office Loft above Master/Bath + 15'x25' (359 SF) Enclosed Guest/Flex Loft Suite above Gym/Workshop",
-    "Outdoor Living & Equipment Cover: 43'x38' (623 SF) Wraparound Covered Patio w/ Limestone Outdoor Kitchen + 60'x13' (780 SF) Covered Rear Lean-To + Stone Entry Porch"
-  ],
-  "media_assets": {
-    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_FullHouse_Marketing_Enscape_v1.mp4",
-    "raw_walkthrough_money_shots_v1_wide": [
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_01_Exterior_Front_SouthWest_Hero_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_02_Exterior_South_Full_Elevation_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_03_Exterior_SouthEast_Shop_Wing_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_04_Exterior_NorthWest_Patio_Kitchen_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_05_Exterior_North_Rear_LeanTo_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_06_Front_Porch_Stone_Entry_Sightline.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_07_Vaulted_Great_Room_and_Spiral_Stair.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_08_Vaulted_Living_Room_Media_Wall.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_09_Chefs_Kitchen_Waterfall_Island.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_10_Chefs_Kitchen_Pro_Range_Aisle.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_11_Master_Bedroom_Suite.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_12_Home_Gym_and_Workshop_Wing.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_13_Three_Bay_Shop_Showroom.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_14_Upper_Level_Loft_Suite.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_15_Covered_Patio_Outdoor_Kitchen.png"
-    ],
-    "enhanced_standalone_money_shots": [
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_01_Exterior_Front_SouthWest_Hero_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_02_Exterior_South_Full_Elevation_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_04_Exterior_NorthWest_Patio_Kitchen_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_05_Exterior_North_Rear_LeanTo_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_06_Front_Porch_Stone_Entry_Sightline.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_07_Vaulted_Great_Room_and_Spiral_Stair.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_08_Vaulted_Living_Room_Media_Wall.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_09_Chefs_Kitchen_Waterfall_Island.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_10_Chefs_Kitchen_Pro_Range_Aisle.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_11_Master_Bedroom_Suite.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_12_Home_Gym_and_Workshop_Wing.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_13_Three_Bay_Shop_Showroom.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_14_Upper_Level_Loft_Suite.png"
-    ],
-    "floorplans": [
-      {
-        "level": "Level 1",
-        "living_sqft": 2190,
-        "garage_sqft": 1819,
-        "porch_sqft": 1453,
-        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Floor_Plan_Level_1.png"
-      },
-      {
-        "level": "Level 2",
-        "living_sqft": 910,
-        "garage_sqft": 0,
-        "porch_sqft": 0,
-        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Floor_Plan_Level_2.png"
-      }
-    ]
+  {
+   "namespace": "barnhaus",
+   "key": "total_under_roof_sqft",
+   "value": "6372",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bedrooms",
+   "value": "2",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bathrooms",
+   "value": "2",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "footprint",
+   "value": "122'-11\" x 67'-8\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "ridge_height",
+   "value": "23'-6\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "hero_video_reel_url",
+   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_FullHouse_Marketing_Enscape_v1.mp4",
+   "type": "url"
   }
+ ],
+ "pricing_inputs": {
+  "study_set_pdf_usd": 2500.0,
+  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+  "full_engineered_steel_cd_total_usd": 9300.0,
+  "variants": [
+   {
+    "option1": "Architectural Study Set (PDF)",
+    "price": "2500.00",
+    "sku": "BH-HIGHLAND-STUDY-V1",
+    "requires_shipping": false
+   },
+   {
+    "option1": "Full Engineered Steel CD Package",
+    "price": "9300.00",
+    "sku": "BH-HIGHLAND-FULLCD-V1",
+    "requires_shipping": false
+   }
+  ]
+ },
+ "room_schedule": [
+  {
+   "number": "286",
+   "name": "Vaulted Clerestory Living Room w/ Floating Oak Media Wall & Spiral Stair",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 527.9,
+   "approx_clear_dims_ft": "21.0' x 25.0'"
+  },
+  {
+   "number": "287",
+   "name": "Open-Concept Chef's Kitchen w/ Oversized Waterfall Quartz Island & Pro Range",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 182.2,
+   "approx_clear_dims_ft": "10.0' x 19.0'"
+  },
+  {
+   "number": "291",
+   "name": "Walk-In Pantry w/ Custom Built-In Oak Shelving",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 54.4,
+   "approx_clear_dims_ft": "9.0' x 6.0'"
+  },
+  {
+   "number": "299",
+   "name": "Pantry-to-Mudroom Transition Vestibule",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 10.3,
+   "approx_clear_dims_ft": "3.2' x 3.2'"
+  },
+  {
+   "number": "280",
+   "name": "Master Bedroom Retreat (Vaulted Ceiling & Dual Flank Windows)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 214.4,
+   "approx_clear_dims_ft": "15.0' x 14.0'"
+  },
+  {
+   "number": "281",
+   "name": "Master En-Suite Spa Bathroom (Dual Vanities, Walk-In Tile Shower & Private WC)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 164.2,
+   "approx_clear_dims_ft": "19.0' x 14.0'"
+  },
+  {
+   "number": "282",
+   "name": "Master Walk-In Wardrobe Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 49.4,
+   "approx_clear_dims_ft": "7.0' x 7.0'"
+  },
+  {
+   "number": "284",
+   "name": "Mudroom & Laundry Entry Hall (Washer/Dryer & Built-In Bench/Storage)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 117.7,
+   "approx_clear_dims_ft": "14.0' x 10.0'"
+  },
+  {
+   "number": "285",
+   "name": "Residential Mechanical Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 26.5,
+   "approx_clear_dims_ft": "4.2' x 6.4'"
+  },
+  {
+   "number": "294",
+   "name": "Conditioned Home Gym (Connector Flex Wing)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 151.3,
+   "approx_clear_dims_ft": "15.0' x 10.0'"
+  },
+  {
+   "number": "277",
+   "name": "Conditioned Workshop / Hobby Studio",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 185.9,
+   "approx_clear_dims_ft": "15.0' x 13.0'"
+  },
+  {
+   "number": "278",
+   "name": "Full Gym / Shop Bathroom w/ Secondary Washer/Dryer Alcove & Walk-In Shower",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 82.8,
+   "approx_clear_dims_ft": "14.5' x 6.0'"
+  },
+  {
+   "number": "279",
+   "name": "Pump / Solar-Ready Utility & Mechanical Room",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 143.5,
+   "approx_clear_dims_ft": "15.0' x 10.0'"
+  },
+  {
+   "number": "293",
+   "name": "Upper Office Loft Overlooking Vaulted Great Room (Spiral Stair Access)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 2.0",
+   "area_sqft": 409.0,
+   "approx_clear_dims_ft": "31.0' x 20.0'"
+  },
+  {
+   "number": "296",
+   "name": "Second-Floor Guest / Flex Loft Suite (Shop Cable-Rail Stair Access)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 2.0",
+   "area_sqft": 359.0,
+   "approx_clear_dims_ft": "15.0' x 25.0'"
+  },
+  {
+   "number": "276",
+   "name": "Three-Bay Collector Shop & RV/Boat Barn (18.5-ft Ceiling, 3 Front + 1 Rear Overhead Doors)",
+   "zone_type": "enclosed_garage",
+   "level": "Level 1.0",
+   "area_sqft": 1746.3,
+   "approx_clear_dims_ft": "44.0' x 40.0'"
+  },
+  {
+   "number": "290",
+   "name": "Rear Covered Lean-To Equipment / RV Porch",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 780.1,
+   "approx_clear_dims_ft": "60.0' x 13.0'"
+  },
+  {
+   "number": "288",
+   "name": "Wraparound Covered Patio w/ Built-In Limestone Outdoor Kitchen & Dining Lounge",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 623.4,
+   "approx_clear_dims_ft": "43.0' x 38.0'"
+  },
+  {
+   "number": "289",
+   "name": "Recessed Limestone Covered Front Entry Porch",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 49.5,
+   "approx_clear_dims_ft": "6.0' x 8.0'"
+  }
+ ],
+ "plan_zone_labels": [
+  "West 45-Degree Diamond Living Wing: 21'x25' Vaulted Clerestory Living Room, 10'x19' Chef's Kitchen w/ Waterfall Island, 9'x6' Walk-In Pantry & Spiral Stair",
+  "Southwest Private Owner's Wing: 15'x14' Master Bedroom Retreat, 19'x14' Dual-Vanity Walk-In Shower Bath & 7'x7' Walk-In Closet",
+  "Center Flex & Utility Connector: 14'x10' Mudroom/Laundry, 15'x10' Home Gym, 15'x13' Workshop, Full Bath w/ 2nd W/D & 15'x10' Pump/Solar Mech Room",
+  "East Collector Shop Wing: 44'x40' (1,746 SF clear / 1,819 SF gross) 3-Bay Shop w/ 18.5-ft Ceiling, 3 Front Glass-Lite Doors, 1 Rear Pull-Through Door & Straight Cable-Rail Stair",
+  "Second-Floor Dual Lofts: 31'x20' (409 SF) Mezzanine Office Loft above Master/Bath + 15'x25' (359 SF) Enclosed Guest/Flex Loft Suite above Gym/Workshop",
+  "Outdoor Living & Equipment Cover: 43'x38' (623 SF) Wraparound Covered Patio w/ Limestone Outdoor Kitchen + 60'x13' (780 SF) Covered Rear Lean-To + Stone Entry Porch"
+ ],
+ "media_assets": {
+  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_FullHouse_Marketing_Enscape_v1.mp4",
+  "raw_walkthrough_money_shots_v1_wide": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_01_Exterior_Front_SouthWest_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_02_Exterior_South_Full_Elevation_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_03_Exterior_SouthEast_Shop_Wing_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_04_Exterior_NorthWest_Patio_Kitchen_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_05_Exterior_North_Rear_LeanTo_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_06_Front_Porch_Stone_Entry_Sightline.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_07_Vaulted_Great_Room_and_Spiral_Stair.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_08_Vaulted_Living_Room_Media_Wall.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_09_Chefs_Kitchen_Waterfall_Island.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_10_Chefs_Kitchen_Pro_Range_Aisle.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_11_Master_Bedroom_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_12_Home_Gym_and_Workshop_Wing.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_13_Three_Bay_Shop_Showroom.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_14_Upper_Level_Loft_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/bases/Highland_Base_15_Covered_Patio_Outdoor_Kitchen.png"
+  ],
+  "enhanced_standalone_money_shots": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_05_Exterior_North_Rear_LeanTo_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_01_Exterior_Front_SouthWest_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_02_Exterior_South_Full_Elevation_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_04_Exterior_NorthWest_Patio_Kitchen_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_06_Front_Porch_Stone_Entry_Sightline.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_07_Vaulted_Great_Room_and_Spiral_Stair.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_08_Vaulted_Living_Room_Media_Wall.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_09_Chefs_Kitchen_Waterfall_Island.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_10_Chefs_Kitchen_Pro_Range_Aisle.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_11_Master_Bedroom_Suite.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_12_Home_Gym_and_Workshop_Wing.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_13_Three_Bay_Shop_Showroom.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Enhanced_14_Upper_Level_Loft_Suite.png"
+  ],
+  "floorplans": [
+   {
+    "level": "Level 1",
+    "living_sqft": 2190,
+    "garage_sqft": 1819,
+    "porch_sqft": 1453,
+    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Floor_Plan_Level_1.png"
+   },
+   {
+    "level": "Level 2",
+    "living_sqft": 910,
+    "garage_sqft": 0,
+    "porch_sqft": 0,
+    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_Floor_Plan_Level_2.png"
+   }
+  ]
+ }
 }
