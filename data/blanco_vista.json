@@ -1,307 +1,308 @@
 {
-  "schema_version": "barnhaus.catalog_shopify_data.v1",
-  "plan_name": "Blanco Vista",
-  "slug": "blanco_vista",
-  "plan_code": "BH-BLV-2821",
-  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Blanco Vista\\Blanco Vista.rvt",
-  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Blanco Vista\\Blanco Vista - Marketing Test.rvt",
-  "stories": 1,
-  "archetype": "Texas Hill Country Entertainment Lodge & Ranch Event Pavilion",
-  "sqft_breakdown": {
-    "living_sqft_total": 2821,
-    "level1_living_sqft": 2821,
-    "level2_living_sqft": 0,
-    "enclosed_storage_sqft": 154,
-    "total_enclosed_sqft": 2975,
-    "porch_and_portecochere_sqft": 3575,
-    "garage_enclosed_sqft": 0,
-    "total_under_roof_sqft": 6550,
-    "outdoor_firepit_courtyard_sqft": 272,
-    "total_indoor_outdoor_footprint_sqft": 6822
+ "schema_version": "barnhaus.catalog_shopify_data.v1",
+ "plan_name": "Blanco Vista",
+ "slug": "blanco_vista",
+ "plan_code": "BH-BLV-2821",
+ "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Blanco Vista\\Blanco Vista.rvt",
+ "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Blanco Vista\\Blanco Vista - Marketing Test.rvt",
+ "stories": 1,
+ "archetype": "Texas Hill Country Entertainment Lodge & Ranch Event Pavilion",
+ "sqft_breakdown": {
+  "living_sqft_total": 2821,
+  "level1_living_sqft": 2821,
+  "level2_living_sqft": 0,
+  "enclosed_storage_sqft": 154,
+  "total_enclosed_sqft": 2975,
+  "porch_and_portecochere_sqft": 3575,
+  "garage_enclosed_sqft": 0,
+  "total_under_roof_sqft": 6550,
+  "outdoor_firepit_courtyard_sqft": 272,
+  "total_indoor_outdoor_footprint_sqft": 6822
+ },
+ "program_counts": {
+  "bedrooms": 0,
+  "bedrooms_note": "Dedicated Ranch Entertainment Lodge & Event Pavilion (Vaulted Great Hall, Chef's Kitchen, Wet Bar, Butler's Pantry & Dual Multi-Stall Restroom Suites)",
+  "full_bathrooms": 0,
+  "half_bathrooms": 2,
+  "bathrooms_display": "2 Multi-Stall ADA Restroom Suites (6 Stalls + 6 Trough Sinks)",
+  "window_count": 12,
+  "door_count": 11,
+  "lighting_fixture_count": 89,
+  "casework_element_count": 59,
+  "plumbing_fixture_count": 14
+ },
+ "envelope_dimensions": {
+  "overall_footprint_display": "99'-4\" x 76'-4\"",
+  "overall_width_ft": 99.33,
+  "overall_depth_ft": 76.33,
+  "depth_with_firepit_courtyard_ft": 101.32,
+  "ridge_height_display": "25'-4\"",
+  "ridge_height_ft": 25.36,
+  "chimney_peak_height_ft": 30.0,
+  "levels": [
+   {
+    "id": 722610,
+    "name": "Level 1.0",
+    "elevation": 0.0
+   },
+   {
+    "id": 723660,
+    "name": "Level 2.0",
+    "elevation": 12.0
+   },
+   {
+    "id": 724245,
+    "name": "Level 3.00",
+    "elevation": 20.0
+   }
+  ]
+ },
+ "architectural_features": {
+  "structural_system": "Barnhaus Hybrid Structural Steel + Heavy Timber Scissor Trusses + Standing-Seam Metal Roof",
+  "wrap_around_porches": true,
+  "vaulted_front_and_rear_timber_gables": true,
+  "vaulted_great_room_with_limestone_fireplace_and_media_wall": true,
+  "waterfall_kitchen_island": true,
+  "stone_wet_bar_with_commercial_coffee_and_ice_maker": true,
+  "hidden_door_butlers_prep_pantry": true,
+  "dual_commercial_ada_multi_stall_restroom_suites": true,
+  "stone_trough_vanities": true,
+  "polished_concrete_floors": true,
+  "outdoor_paver_firepit_courtyard": true
+ },
+ "shopify_tags": [
+  "Entertainment Pavilion",
+  "Ranch Lodge",
+  "Event Venue",
+  "Single Story",
+  "Wrap-Around Porch",
+  "Timber Trusses",
+  "Texas Hill Country",
+  "Chef's Kitchen",
+  "Wet Bar",
+  "Hidden Butler's Pantry",
+  "ADA Restroom Suites",
+  "Barnhaus Hybrid Steel",
+  "2500-3000 Sq Ft"
+ ],
+ "shopify_metafields": [
+  {
+   "namespace": "barnhaus",
+   "key": "living_sqft",
+   "value": "2821",
+   "type": "number_integer"
   },
-  "program_counts": {
-    "bedrooms": 0,
-    "bedrooms_note": "Dedicated Ranch Entertainment Lodge & Event Pavilion (Vaulted Great Hall, Chef's Kitchen, Wet Bar, Butler's Pantry & Dual Multi-Stall Restroom Suites)",
-    "full_bathrooms": 0,
-    "half_bathrooms": 2,
-    "bathrooms_display": "2 Multi-Stall ADA Restroom Suites (6 Stalls + 6 Trough Sinks)",
-    "window_count": 12,
-    "door_count": 11,
-    "lighting_fixture_count": 89,
-    "casework_element_count": 59,
-    "plumbing_fixture_count": 14
+  {
+   "namespace": "barnhaus",
+   "key": "level1_living_sqft",
+   "value": "2821",
+   "type": "number_integer"
   },
-  "envelope_dimensions": {
-    "overall_footprint_display": "99'-4\" x 76'-4\"",
-    "overall_width_ft": 99.33,
-    "overall_depth_ft": 76.33,
-    "depth_with_firepit_courtyard_ft": 101.32,
-    "ridge_height_display": "25'-4\"",
-    "ridge_height_ft": 25.36,
-    "chimney_peak_height_ft": 30.0,
-    "levels": [
-      {
-        "id": 722610,
-        "name": "Level 1.0",
-        "elevation": 0.0
-      },
-      {
-        "id": 723660,
-        "name": "Level 2.0",
-        "elevation": 12.0
-      },
-      {
-        "id": 724245,
-        "name": "Level 3.00",
-        "elevation": 20.0
-      }
-    ]
+  {
+   "namespace": "barnhaus",
+   "key": "level2_living_sqft",
+   "value": "0",
+   "type": "number_integer"
   },
-  "architectural_features": {
-    "structural_system": "Barnhaus Hybrid Structural Steel + Heavy Timber Scissor Trusses + Standing-Seam Metal Roof",
-    "wrap_around_porches": true,
-    "vaulted_front_and_rear_timber_gables": true,
-    "vaulted_great_room_with_limestone_fireplace_and_media_wall": true,
-    "waterfall_kitchen_island": true,
-    "stone_wet_bar_with_commercial_coffee_and_ice_maker": true,
-    "hidden_door_butlers_prep_pantry": true,
-    "dual_commercial_ada_multi_stall_restroom_suites": true,
-    "stone_trough_vanities": true,
-    "polished_concrete_floors": true,
-    "outdoor_paver_firepit_courtyard": true
+  {
+   "namespace": "barnhaus",
+   "key": "porch_carport_sqft",
+   "value": "3575",
+   "type": "number_integer"
   },
-  "shopify_tags": [
-    "Entertainment Pavilion",
-    "Ranch Lodge",
-    "Event Venue",
-    "Single Story",
-    "Wrap-Around Porch",
-    "Timber Trusses",
-    "Texas Hill Country",
-    "Chef's Kitchen",
-    "Wet Bar",
-    "Hidden Butler's Pantry",
-    "ADA Restroom Suites",
-    "Barnhaus Hybrid Steel",
-    "2500-3000 Sq Ft"
-  ],
-  "shopify_metafields": [
-    {
-      "namespace": "barnhaus",
-      "key": "living_sqft",
-      "value": "2821",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "level1_living_sqft",
-      "value": "2821",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "level2_living_sqft",
-      "value": "0",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "porch_carport_sqft",
-      "value": "3575",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "garage_sqft",
-      "value": "0",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "total_under_roof_sqft",
-      "value": "6550",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "bedrooms",
-      "value": "0",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "bathrooms",
-      "value": "2.0",
-      "type": "number_decimal"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "footprint",
-      "value": "99'-4\" x 76'-4\"",
-      "type": "single_line_text_field"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "ridge_height",
-      "value": "25'-4\"",
-      "type": "single_line_text_field"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "hero_video_reel_url",
-      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_FullHouse_Marketing_Enscape_v1.mp4",
-      "type": "url"
-    }
-  ],
-  "pricing_inputs": {
-    "study_set_pdf_usd": 2500.0,
-    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-    "full_engineered_steel_cd_total_usd": 8463.0,
-    "variants": [
-      {
-        "option1": "Architectural Study Set (PDF)",
-        "price": "2500.00",
-        "sku": "BH-BLANCOVISTA-STUDY-V1",
-        "requires_shipping": false
-      },
-      {
-        "option1": "Full Engineered Steel CD Package",
-        "price": "8463.00",
-        "sku": "BH-BLANCOVISTA-FULLCD-V1",
-        "requires_shipping": false
-      }
-    ]
+  {
+   "namespace": "barnhaus",
+   "key": "garage_sqft",
+   "value": "0",
+   "type": "number_integer"
   },
-  "room_schedule": [
-    {
-      "id": 4818251,
-      "number": "312",
-      "name": "Vaulted Covered Back & Wrap-Around Porch",
-      "zone_type": "covered_porch",
-      "level": "Level 1.0",
-      "area_sqft": 2702.7,
-      "approx_clear_dims_ft": "98.3' x 65.7'"
-    },
-    {
-      "id": 4818243,
-      "number": "308",
-      "name": "Vaulted Great Room, Chef's Kitchen, Dining & Wet Bar",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 2134.4,
-      "approx_clear_dims_ft": "58.4' x 39.0'"
-    },
-    {
-      "id": 4818254,
-      "number": "313",
-      "name": "Vaulted Covered Front Porch",
-      "zone_type": "covered_porch",
-      "level": "Level 1.0",
-      "area_sqft": 872.5,
-      "approx_clear_dims_ft": "98.3' x 9.0'"
-    },
-    {
-      "id": 5342440,
-      "number": "314",
-      "name": "Outdoor Paver Firepit Courtyard",
-      "zone_type": "outdoor_courtyard",
-      "level": "Level 1.0",
-      "area_sqft": 271.6,
-      "approx_clear_dims_ft": "15.0' x 25.0'"
-    },
-    {
-      "id": 4818239,
-      "number": "306",
-      "name": "Butler's Prep Pantry",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 247.2,
-      "approx_clear_dims_ft": "8.4' x 31.6'"
-    },
-    {
-      "id": 4818245,
-      "number": "309",
-      "name": "Women's Luxury Restroom Suite (3 Stalls + ADA)",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 184.4,
-      "approx_clear_dims_ft": "12.9' x 14.3'"
-    },
-    {
-      "id": 4818247,
-      "number": "310",
-      "name": "Exterior Storage Room",
-      "zone_type": "enclosed_storage",
-      "level": "Level 1.0",
-      "area_sqft": 153.5,
-      "approx_clear_dims_ft": "12.9' x 11.9'"
-    },
-    {
-      "id": 4818249,
-      "number": "311",
-      "name": "Men's Luxury Restroom Suite (3 Stalls + ADA)",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 153.1,
-      "approx_clear_dims_ft": "12.9' x 11.9'"
-    },
-    {
-      "id": 4818241,
-      "number": "307",
-      "name": "Mechanical & Laundry Utility",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1.0",
-      "area_sqft": 102.1,
-      "approx_clear_dims_ft": "14.6' x 7.0'"
-    }
-  ],
-  "plan_zone_labels": [
-    "Great Room",
-    "Chef's Kitchen",
-    "Wet Bar",
-    "Banquet Dining",
-    "Hidden Butler's Pantry",
-    "Mech / Laundry Storage",
-    "Women's Luxury Restroom Suite",
-    "Men's Luxury Restroom Suite",
-    "Exterior Storage",
-    "Vaulted Front Porch",
-    "Vaulted Wrap-Around Back Porch",
-    "Outdoor Firepit Courtyard"
-  ],
-  "media_assets": {
-    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_FullHouse_Marketing_Enscape_v1.mp4",
-    "raw_walkthrough_money_shots_v1_wide": [
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_01_Exterior_Front_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_02_Exterior_Rear_Pavilion_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_03_Vaulted_Front_Porch_Entry.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_04_Great_Room_and_Stone_Fireplace.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_05_Chefs_Kitchen_and_Waterfall_Island.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_06_Stone_Wet_Bar_and_Wine_Lounge.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_07_Banquet_Dining_and_Truss_Hall.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_08_Butlers_Prep_Pantry.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_09_Womens_Luxury_Restroom.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_10_Mens_Luxury_Restroom.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_11_Covered_Back_Porch_Lounge.png"
-    ],
-    "enhanced_standalone_money_shots": [
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_01_Exterior_Front_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_02_Exterior_Rear_Pavilion_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_03_Vaulted_Front_Porch_Entry.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_04_Great_Room_and_Stone_Fireplace.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_05_Chefs_Kitchen_and_Waterfall_Island.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_06_Stone_Wet_Bar_and_Wine_Lounge.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_07_Banquet_Dining_and_Truss_Hall.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_08_Butlers_Prep_Pantry.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_10_Mens_Luxury_Restroom.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_11_Covered_Back_Porch_Lounge.png"
-    ],
-    "floorplans": [
-      {
-        "level": "Level 1",
-        "living_sqft": 2821,
-        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Floor_Plan_Level_1.png"
-      }
-    ]
+  {
+   "namespace": "barnhaus",
+   "key": "total_under_roof_sqft",
+   "value": "6550",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bedrooms",
+   "value": "0",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bathrooms",
+   "value": "2.0",
+   "type": "number_decimal"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "footprint",
+   "value": "99'-4\" x 76'-4\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "ridge_height",
+   "value": "25'-4\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "hero_video_reel_url",
+   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_FullHouse_Marketing_Enscape_v1.mp4",
+   "type": "url"
   }
+ ],
+ "pricing_inputs": {
+  "study_set_pdf_usd": 2500.0,
+  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+  "full_engineered_steel_cd_total_usd": 8463.0,
+  "variants": [
+   {
+    "option1": "Architectural Study Set (PDF)",
+    "price": "2500.00",
+    "sku": "BH-BLANCOVISTA-STUDY-V1",
+    "requires_shipping": false
+   },
+   {
+    "option1": "Full Engineered Steel CD Package",
+    "price": "8463.00",
+    "sku": "BH-BLANCOVISTA-FULLCD-V1",
+    "requires_shipping": false
+   }
+  ]
+ },
+ "room_schedule": [
+  {
+   "id": 4818251,
+   "number": "312",
+   "name": "Vaulted Covered Back & Wrap-Around Porch",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 2702.7,
+   "approx_clear_dims_ft": "98.3' x 65.7'"
+  },
+  {
+   "id": 4818243,
+   "number": "308",
+   "name": "Vaulted Great Room, Chef's Kitchen, Dining & Wet Bar",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 2134.4,
+   "approx_clear_dims_ft": "58.4' x 39.0'"
+  },
+  {
+   "id": 4818254,
+   "number": "313",
+   "name": "Vaulted Covered Front Porch",
+   "zone_type": "covered_porch",
+   "level": "Level 1.0",
+   "area_sqft": 872.5,
+   "approx_clear_dims_ft": "98.3' x 9.0'"
+  },
+  {
+   "id": 5342440,
+   "number": "314",
+   "name": "Outdoor Paver Firepit Courtyard",
+   "zone_type": "outdoor_courtyard",
+   "level": "Level 1.0",
+   "area_sqft": 271.6,
+   "approx_clear_dims_ft": "15.0' x 25.0'"
+  },
+  {
+   "id": 4818239,
+   "number": "306",
+   "name": "Butler's Prep Pantry",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 247.2,
+   "approx_clear_dims_ft": "8.4' x 31.6'"
+  },
+  {
+   "id": 4818245,
+   "number": "309",
+   "name": "Women's Luxury Restroom Suite (3 Stalls + ADA)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 184.4,
+   "approx_clear_dims_ft": "12.9' x 14.3'"
+  },
+  {
+   "id": 4818247,
+   "number": "310",
+   "name": "Exterior Storage Room",
+   "zone_type": "enclosed_storage",
+   "level": "Level 1.0",
+   "area_sqft": 153.5,
+   "approx_clear_dims_ft": "12.9' x 11.9'"
+  },
+  {
+   "id": 4818249,
+   "number": "311",
+   "name": "Men's Luxury Restroom Suite (3 Stalls + ADA)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 153.1,
+   "approx_clear_dims_ft": "12.9' x 11.9'"
+  },
+  {
+   "id": 4818241,
+   "number": "307",
+   "name": "Mechanical & Laundry Utility",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1.0",
+   "area_sqft": 102.1,
+   "approx_clear_dims_ft": "14.6' x 7.0'"
+  }
+ ],
+ "plan_zone_labels": [
+  "Great Room",
+  "Chef's Kitchen",
+  "Wet Bar",
+  "Banquet Dining",
+  "Hidden Butler's Pantry",
+  "Mech / Laundry Storage",
+  "Women's Luxury Restroom Suite",
+  "Men's Luxury Restroom Suite",
+  "Exterior Storage",
+  "Vaulted Front Porch",
+  "Vaulted Wrap-Around Back Porch",
+  "Outdoor Firepit Courtyard"
+ ],
+ "media_assets": {
+  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_FullHouse_Marketing_Enscape_v1.mp4",
+  "raw_walkthrough_money_shots_v1_wide": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_01_Exterior_Front_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_02_Exterior_Rear_Pavilion_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_03_Vaulted_Front_Porch_Entry.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_04_Great_Room_and_Stone_Fireplace.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_05_Chefs_Kitchen_and_Waterfall_Island.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_06_Stone_Wet_Bar_and_Wine_Lounge.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_07_Banquet_Dining_and_Truss_Hall.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_08_Butlers_Prep_Pantry.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_09_Womens_Luxury_Restroom.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_10_Mens_Luxury_Restroom.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/bases/Blanco_Vista_Base_11_Covered_Back_Porch_Lounge.png"
+  ],
+  "enhanced_standalone_money_shots": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_01_Exterior_Front_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_02_Exterior_Rear_Pavilion_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_03_Vaulted_Front_Porch_Entry.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_04_Great_Room_and_Stone_Fireplace.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_05_Chefs_Kitchen_and_Waterfall_Island.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_06_Stone_Wet_Bar_and_Wine_Lounge.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_07_Banquet_Dining_and_Truss_Hall.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_08_Butlers_Prep_Pantry.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_10_Mens_Luxury_Restroom.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Enhanced_11_Covered_Back_Porch_Lounge.png"
+  ],
+  "floorplans": [
+   {
+    "level": "Level 1",
+    "living_sqft": 2821,
+    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_Floor_Plan_Level_1.png"
+   }
+  ]
+ },
+ "filter_style": "hill_country"
 }

@@ -62,11 +62,12 @@
 <div class="filterbar">
   <div class="wrap">
     <div class="filter-card">
-      <button class="fchip active" data-f="all">All Styles</button>
-      <button class="fchip" data-f="ranch">Modern Ranch</button>
-      <button class="fchip" data-f="estate">Hill Country Estate</button>
-      <button class="fchip" data-f="pavilion">Glass Pavilion</button>
-      <button class="fchip" data-f="garage">Collector Garage</button>
+      <button class="fchip active" data-s="all">All Styles</button>
+      <button class="fchip" data-s="modern">Modern</button>
+      <button class="fchip" data-s="hill_country">Hill Country</button>
+      <button class="fchip" data-s="farmhouse">Farmhouse</button>
+      <button class="fchip" data-s="rustic">Rustic</button>
+      <button class="fchip" data-s="contemporary">Contemporary</button>
       <span class="fcount">Showing 40 of 40 plans · 20 flagship tours + 20 store classics</span>
     </div>
   </div>
@@ -84,7 +85,7 @@
 
     <div class="grid">
 
-      <article class="card">
+      <article class="card" data-style="modern">
         <a href="plans/copper_ridge/" class="card-img" aria-label="View The Copper Ridge">
           <img src="/assets/plans/copper_ridge/hero.webp" alt="The Copper Ridge — exterior" loading="lazy">
           <span class="badge-code">BH-CPR-3525</span>
@@ -113,7 +114,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="hill_country">
         <a href="plans/paradiso/" class="card-img" aria-label="View The Paradiso">
           <img src="/assets/plans/paradiso/hero.webp" alt="The Paradiso — exterior" loading="lazy">
           <span class="badge-code">BH-PAR-3371</span>
@@ -142,7 +143,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="contemporary">
         <a href="plans/laiken/" class="card-img" aria-label="View The Laiken">
           <img src="/assets/plans/laiken/hero.webp" alt="The Laiken — exterior" loading="lazy">
           <span class="badge-code">BH-LKN-3226</span>
@@ -171,7 +172,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="modern">
         <a href="plans/bedrock/" class="card-img" aria-label="View The Bedrock">
           <img src="/assets/plans/bedrock/hero.webp" alt="The Bedrock — exterior" loading="lazy">
           <span class="badge-code">BH-BED-2163</span>
@@ -180,7 +181,7 @@
         <div class="card-body">
           <div class="card-title">
             <h3><a href="plans/bedrock/">The Bedrock</a></h3>
-            <span class="style-tag">1 Bedroom + Study</span>
+            <span class="style-tag">Modern</span>
           </div>
           <p class="card-arch"></p>
           <div class="specs">
@@ -200,7 +201,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="hill_country">
         <a href="plans/blanco_vista/" class="card-img" aria-label="View The Blanco Vista">
           <img src="/assets/plans/blanco_vista/hero.webp" alt="The Blanco Vista — exterior" loading="lazy">
           <span class="badge-code">BH-BLV-2821</span>
@@ -209,7 +210,7 @@
         <div class="card-body">
           <div class="card-title">
             <h3><a href="plans/blanco_vista/">The Blanco Vista</a></h3>
-            <span class="style-tag">Entertainment Pavilion</span>
+            <span class="style-tag">Hill Country</span>
           </div>
           <p class="card-arch">Texas Hill Country Entertainment Lodge & Ranch Event</p>
           <div class="specs">
@@ -229,7 +230,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="rustic">
         <a href="plans/boulder_creek/" class="card-img" aria-label="View The Boulder Creek">
           <img src="/assets/plans/boulder_creek/hero.webp" alt="The Boulder Creek — exterior" loading="lazy">
           <span class="badge-code">BH-BLC-5127</span>
@@ -238,7 +239,7 @@
         <div class="card-body">
           <div class="card-title">
             <h3><a href="plans/boulder_creek/">The Boulder Creek</a></h3>
-            <span class="style-tag">Wedding Venue</span>
+            <span class="style-tag">Rustic</span>
           </div>
           <p class="card-arch">2-Story Modern Steel Wedding Venue, Event Barn & Hospitality</p>
           <div class="specs">
@@ -258,7 +259,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="farmhouse">
         <a href="plans/briarwood/" class="card-img" aria-label="View The Briarwood">
           <img src="/assets/plans/briarwood/hero.webp" alt="The Briarwood — exterior" loading="lazy">
           <span class="badge-code">BH-BRW-2404</span>
@@ -287,7 +288,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="hill_country">
         <a href="plans/canyon_ridge/" class="card-img" aria-label="View The Canyon Ridge">
           <img src="/assets/plans/canyon_ridge/hero.webp?v=22" alt="The Canyon Ridge — exterior" loading="lazy">
           <span class="badge-code">BH-CNR-4186</span>
@@ -316,7 +317,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="modern">
         <a href="plans/clearwater/" class="card-img" aria-label="View The Clearwater">
           <img src="/assets/plans/clearwater/hero.webp" alt="The Clearwater — exterior" loading="lazy">
           <span class="badge-code">BH-CLW-2526</span>
@@ -345,7 +346,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="rustic">
         <a href="plans/crestview/" class="card-img" aria-label="View The Crestview">
           <img src="/assets/plans/crestview/hero.webp" alt="The Crestview — exterior" loading="lazy">
           <span class="badge-code">BH-CRV-2616</span>
@@ -374,7 +375,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="hill_country">
         <a href="plans/cypress_creek/" class="card-img" aria-label="View The Cypress Creek">
           <img src="/assets/plans/cypress_creek/hero.webp" alt="The Cypress Creek — exterior" loading="lazy">
           <span class="badge-code">BH-CYC-2702</span>
@@ -403,7 +404,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="modern">
         <a href="plans/highland/" class="card-img" aria-label="View The Highland">
           <img src="/assets/plans/highland/hero.webp?v=2" alt="The Highland — exterior" loading="lazy">
           <span class="badge-code">BH-HLD-3100</span>
@@ -432,7 +433,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="contemporary">
         <a href="plans/ironwood/" class="card-img" aria-label="View The Ironwood">
           <img src="/assets/plans/ironwood/hero.webp" alt="The Ironwood — exterior" loading="lazy">
           <span class="badge-code">BH-IRW-2564</span>
@@ -461,7 +462,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="hill_country">
         <a href="plans/live_oak/" class="card-img" aria-label="View The Live Oak">
           <img src="/assets/plans/live_oak/hero.webp" alt="The Live Oak — exterior" loading="lazy">
           <span class="badge-code">BH-LVO-5513</span>
@@ -490,7 +491,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="rustic">
         <a href="plans/mystique/" class="card-img" aria-label="View The Mystique">
           <img src="/assets/plans/mystique/hero.webp" alt="The Mystique — exterior" loading="lazy">
           <span class="badge-code">BH-MYS-3085</span>
@@ -519,7 +520,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="rustic">
         <a href="plans/oakridge/" class="card-img" aria-label="View The Oakridge">
           <img src="/assets/plans/oakridge/hero.webp" alt="The Oakridge — exterior" loading="lazy">
           <span class="badge-code">BH-OAK-2511</span>
@@ -548,7 +549,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="modern">
         <a href="plans/pure_pastures/" class="card-img" aria-label="View The Pure Pastures">
           <img src="/assets/plans/pure_pastures/hero.webp" alt="The Pure Pastures — exterior" loading="lazy">
           <span class="badge-code">BH-PPA-2626</span>
@@ -577,7 +578,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-style="rustic">
         <a href="plans/saddleback/" class="card-img" aria-label="View The Saddleback">
           <img src="/assets/plans/saddleback/hero.webp" alt="The Saddleback — exterior" loading="lazy">
           <span class="badge-code">BH-SDB-3141</span>
@@ -605,7 +606,7 @@
           </div>
         </div>
       </article>
-            <article class="card">
+            <article class="card" data-style="contemporary">
         <a href="plans/shadow_creek/" class="card-img" aria-label="View The Shadow Creek">
           <img src="/assets/plans/shadow_creek/hero.webp" alt="The Shadow Creek — exterior" loading="lazy">
           <span class="badge-code">BH-SHC-3208</span>
@@ -633,7 +634,7 @@
           </div>
         </div>
       </article>
-      <article class="card">
+      <article class="card" data-style="contemporary">
         <a href="plans/silverton/" class="card-img" aria-label="View The Silverton">
           <img src="/assets/plans/silverton/hero.webp" alt="The Silverton — exterior" loading="lazy">
           <span class="badge-code">BH-SLV-4735</span>
@@ -661,7 +662,7 @@
           </div>
         </div>
       </article>
-<article class="card" data-source="store">
+<article class="card" data-source="store" data-style="modern">
         <a href="plans/apex/" class="card-img" aria-label="View The Apex">
           <img src="/assets/plans/apex/hero.webp?v=2" alt="The Apex — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -686,7 +687,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="modern">
         <a href="plans/bungalow/" class="card-img" aria-label="View The Bungalow">
           <img src="/assets/plans/bungalow/hero.webp?v=2" alt="The Bungalow — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -711,7 +712,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="farmhouse">
         <a href="plans/cloud_gate/" class="card-img" aria-label="View The Cloud Gate">
           <img src="/assets/plans/cloud_gate/hero.webp?v=2" alt="The Cloud Gate — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -734,7 +735,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="hill_country">
         <a href="plans/cove_branch/" class="card-img" aria-label="View The Cove Branch">
           <img src="/assets/plans/cove_branch/hero.webp?v=2" alt="The Cove Branch — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -760,7 +761,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="modern">
         <a href="plans/evergreen/" class="card-img" aria-label="View The Evergreen">
           <img src="/assets/plans/evergreen/hero.webp?v=2" alt="The Evergreen — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -784,7 +785,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="modern">
         <a href="plans/manhattan/" class="card-img" aria-label="View The Manhattan">
           <img src="/assets/plans/manhattan/hero.webp?v=2" alt="The Manhattan — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -809,7 +810,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="contemporary">
         <a href="plans/medina_shores/" class="card-img" aria-label="View The Medina Shores">
           <img src="/assets/plans/medina_shores/hero.webp?v=2" alt="The Medina Shores — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -834,7 +835,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="farmhouse">
         <a href="plans/modern_farmhouse/" class="card-img" aria-label="View The Modern Farmhouse">
           <img src="/assets/plans/modern_farmhouse/hero.webp?v=2" alt="The Modern Farmhouse — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -857,7 +858,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="rustic">
         <a href="plans/mountain_breeze/" class="card-img" aria-label="View The Mountain Breeze">
           <img src="/assets/plans/mountain_breeze/hero.webp?v=2" alt="The Mountain Breeze — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -881,7 +882,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="rustic">
         <a href="plans/nueces/" class="card-img" aria-label="View The Nueces">
           <img src="/assets/plans/nueces/hero.webp?v=2" alt="The Nueces — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -905,7 +906,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="farmhouse">
         <a href="plans/pedernales/" class="card-img" aria-label="View The Pedernales">
           <img src="/assets/plans/pedernales/hero.webp?v=2" alt="The Pedernales — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -930,7 +931,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="contemporary">
         <a href="plans/rhone_river/" class="card-img" aria-label="View The Rhone River">
           <img src="/assets/plans/rhone_river/hero.webp?v=2" alt="The Rhone River — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -954,7 +955,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="modern">
         <a href="plans/serenity/" class="card-img" aria-label="View The Serenity">
           <img src="/assets/plans/serenity/hero.webp?v=2" alt="The Serenity — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -979,7 +980,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="rustic">
         <a href="plans/spring_mountain/" class="card-img" aria-label="View The Spring Mountain">
           <img src="/assets/plans/spring_mountain/hero.webp?v=2" alt="The Spring Mountain — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -1003,7 +1004,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="modern">
         <a href="plans/texas_peach/" class="card-img" aria-label="View The Texas Peach">
           <img src="/assets/plans/texas_peach/hero.webp?v=2" alt="The Texas Peach — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -1027,7 +1028,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="rustic">
         <a href="plans/timber_trails/" class="card-img" aria-label="View The Timber Trails">
           <img src="/assets/plans/timber_trails/hero.webp?v=2" alt="The Timber Trails — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -1051,7 +1052,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="farmhouse">
         <a href="plans/vatican/" class="card-img" aria-label="View The Vatican">
           <img src="/assets/plans/vatican/hero.webp?v=2" alt="The Vatican — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -1075,7 +1076,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="modern">
         <a href="plans/villa/" class="card-img" aria-label="View The Villa">
           <img src="/assets/plans/villa/hero.webp?v=2" alt="The Villa — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -1100,7 +1101,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="farmhouse">
         <a href="plans/whiskey/" class="card-img" aria-label="View The Whiskey">
           <img src="/assets/plans/whiskey/hero.webp?v=2" alt="The Whiskey — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -1124,7 +1125,7 @@
           </div>
         </div>
       </article>
-      <article class="card" data-source="store">
+      <article class="card" data-source="store" data-style="modern">
         <a href="plans/york_creek/" class="card-img" aria-label="View The York Creek">
           <img src="/assets/plans/york_creek/hero.webp?v=2" alt="The York Creek — exterior" loading="lazy">
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
@@ -1266,6 +1267,29 @@ document.querySelectorAll('.zoomable').forEach(function(img){
 });
 lb.addEventListener('click', function(){ lb.classList.remove('open'); });
 
+</script>
+
+<script>
+/* v22: working style filters (archive taxonomy) */
+(function(){
+  var chips = document.querySelectorAll('.fchip');
+  var cards = document.querySelectorAll('.grid .card');
+  var count = document.querySelector('.fcount');
+  if (!chips.length || !cards.length) return;
+  Array.prototype.forEach.call(chips, function(ch){
+    ch.addEventListener('click', function(){
+      Array.prototype.forEach.call(chips, function(x){ x.classList.toggle('active', x === ch); });
+      var f = ch.getAttribute('data-s'), shown = 0;
+      Array.prototype.forEach.call(cards, function(c){
+        var ok = f === 'all' || c.getAttribute('data-style') === f;
+        c.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      });
+      count.textContent = 'Showing ' + shown + ' of ' + cards.length + ' plans' +
+        (f === 'all' ? ' · 20 flagship tours + 20 store classics' : ' · ' + ch.textContent.trim());
+    });
+  });
+})();
 </script>
 </body>
 </html>

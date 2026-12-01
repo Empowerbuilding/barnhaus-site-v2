@@ -1,370 +1,371 @@
 {
-  "schema_version": "barnhaus.catalog_shopify_data.v1",
-  "plan_name": "Saddleback",
-  "slug": "saddleback",
-  "plan_code": "BH-SDB-3141",
-  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Saddleback\\Saddleback.rvt",
-  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Saddleback\\Saddleback - Marketing Test.rvt",
-  "stories": 1,
-  "archetype": "Single-Story Modern Timber-and-Stone Ranch Barndominium w/ Honey-Cedar King-Post Timber Porch Trusses, 643 SF Vaulted Fieldstone-Fireplace Great Room, 21'x26' Chef's Kitchen w/ Integrated U-Banquette Dining Island & Accordion Outdoor Bar Window, Walk-In Wine/Coffee Pantry, 4 Bedrooms, 3 Full Baths, Gun-Safe Primary Closet, 44'x13' Vaulted Rear Porch + Two-Way Fireplace Primary Patio & 45-Degree Angled 2-Car Garage",
-  "sqft_breakdown": {
-    "living_sqft_total": 3141,
-    "level1_living_sqft": 3141,
-    "level2_living_sqft": 0,
-    "net_interior_room_sum_sqft": 2750,
-    "garage_enclosed_sqft": 600,
-    "total_enclosed_sqft": 3741,
-    "porch_and_deck_sqft": 1010,
-    "front_covered_porch_sqft": 271,
-    "rear_vaulted_porch_and_pergola_sqft": 523,
-    "primary_covered_fireplace_patio_sqft": 216,
-    "ground_footprint_under_roof_sqft": 4751,
-    "total_under_roof_sqft": 4751
+ "schema_version": "barnhaus.catalog_shopify_data.v1",
+ "plan_name": "Saddleback",
+ "slug": "saddleback",
+ "plan_code": "BH-SDB-3141",
+ "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Saddleback\\Saddleback.rvt",
+ "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Saddleback\\Saddleback - Marketing Test.rvt",
+ "stories": 1,
+ "archetype": "Single-Story Modern Timber-and-Stone Ranch Barndominium w/ Honey-Cedar King-Post Timber Porch Trusses, 643 SF Vaulted Fieldstone-Fireplace Great Room, 21'x26' Chef's Kitchen w/ Integrated U-Banquette Dining Island & Accordion Outdoor Bar Window, Walk-In Wine/Coffee Pantry, 4 Bedrooms, 3 Full Baths, Gun-Safe Primary Closet, 44'x13' Vaulted Rear Porch + Two-Way Fireplace Primary Patio & 45-Degree Angled 2-Car Garage",
+ "sqft_breakdown": {
+  "living_sqft_total": 3141,
+  "level1_living_sqft": 3141,
+  "level2_living_sqft": 0,
+  "net_interior_room_sum_sqft": 2750,
+  "garage_enclosed_sqft": 600,
+  "total_enclosed_sqft": 3741,
+  "porch_and_deck_sqft": 1010,
+  "front_covered_porch_sqft": 271,
+  "rear_vaulted_porch_and_pergola_sqft": 523,
+  "primary_covered_fireplace_patio_sqft": 216,
+  "ground_footprint_under_roof_sqft": 4751,
+  "total_under_roof_sqft": 4751
+ },
+ "program_counts": {
+  "bedrooms": 4,
+  "bedrooms_note": "4 Bedrooms (20.2'x19.5' Vaulted Primary King Suite w/ 15'x9.5' Gun-Safe Walk-In Closet & Wet-Room Spa Bath + 18.7'x16.3' 45-Deg Angled SE Bed 2 + 13.2'x10.6' East Bed 3 + 13.3'x12.8' NE Bed 4)",
+  "full_bathrooms": 3,
+  "half_bathrooms": 0,
+  "bathrooms_display": "3 Full Bathrooms (Primary Spa En-Suite w/ Dual Vanities, Glass Wet Room w/ Freestanding Soaking Tub & Dual Rain Showers & Private WC + East Full Bath 2 w/ Walk-In Shower + Split Dual-Vanity Full Bath 3 w/ Tub/Shower)",
+  "garage_bays": 2,
+  "garage_bays_note": "600 SF (26'-0\" x 23'-1\") 45-Degree Angled Two-Car Enclosed Garage w/ 11'-0\" Ceiling, 18'x10' Flush Espresso Overhead Door & Bonus Attic Access Stair",
+  "window_count": 21,
+  "door_count": 29,
+  "lighting_fixture_count": 0,
+  "casework_element_count": 27,
+  "plumbing_fixture_count": 17
+ },
+ "envelope_dimensions": {
+  "overall_footprint_display": "89'-3\" x 77'-10\"",
+  "overall_footprint_with_eaves_note": "89'-3\" x 77'-10\" structural wall & porch envelope including 45-degree angled SE garage wing (92'-6\" x 81'-6\" overall standing-seam roof eave span)",
+  "overall_width_ft": 89.29,
+  "overall_depth_ft": 77.84,
+  "ridge_height_display": "21'-3\"",
+  "ridge_height_ft": 21.21,
+  "levels": [
+   {
+    "id": 722610,
+    "name": "Level 1.0",
+    "elevation": 0.0
+   }
+  ]
+ },
+ "architectural_features": {
+  "structural_system": "Barnhaus Engineered Hybrid Steel & Timber Barndominium Framing + Crisp Warm Alabaster Vertical Board-and-Batten Siding, Natural Grey-Buff Fieldstone Wainscot & Pedestals, Honey-Cedar Heavy King-Post Timber Gable Trusses, Stained Cedar Outdoor Bar Pergola & Matte Charcoal-Slate Standing-Seam Metal Roofs",
+  "honey_cedar_king_post_timber_gable_trusses_front_and_rear": true,
+  "vaulted_great_room_with_fieldstone_fireplace_navy_builtins_and_arched_transom": true,
+  "chefs_kitchen_with_integrated_u_banquette_dining_island_and_accordion_bar_window": true,
+  "walk_in_pantry_with_coffee_bar_and_wine_fridge_plus_locker_mudroom_laundry": true,
+  "primary_suite_with_glass_wet_room_freestanding_tub_dual_rain_showers_and_gun_safe_closet": true,
+  "covered_primary_patio_with_two_way_fieldstone_outdoor_fireplace_and_45deg_angled_garage": true
+ },
+ "shopify_tags": [
+  "Single Story",
+  "Modern Ranch Barndominium",
+  "Timber Truss Gable",
+  "4 Bedrooms",
+  "3 Bathrooms",
+  "Angled 2-Car Garage",
+  "Banquette Kitchen Island",
+  "Accordion Outdoor Bar",
+  "Wet Room Bath",
+  "Two-Way Outdoor Fireplace",
+  "Gun Safe Closet",
+  "3000-3500 Sq Ft Living"
+ ],
+ "shopify_metafields": [
+  {
+   "namespace": "barnhaus",
+   "key": "living_sqft",
+   "value": "3141",
+   "type": "number_integer"
   },
-  "program_counts": {
-    "bedrooms": 4,
-    "bedrooms_note": "4 Bedrooms (20.2'x19.5' Vaulted Primary King Suite w/ 15'x9.5' Gun-Safe Walk-In Closet & Wet-Room Spa Bath + 18.7'x16.3' 45-Deg Angled SE Bed 2 + 13.2'x10.6' East Bed 3 + 13.3'x12.8' NE Bed 4)",
-    "full_bathrooms": 3,
-    "half_bathrooms": 0,
-    "bathrooms_display": "3 Full Bathrooms (Primary Spa En-Suite w/ Dual Vanities, Glass Wet Room w/ Freestanding Soaking Tub & Dual Rain Showers & Private WC + East Full Bath 2 w/ Walk-In Shower + Split Dual-Vanity Full Bath 3 w/ Tub/Shower)",
-    "garage_bays": 2,
-    "garage_bays_note": "600 SF (26'-0\" x 23'-1\") 45-Degree Angled Two-Car Enclosed Garage w/ 11'-0\" Ceiling, 18'x10' Flush Espresso Overhead Door & Bonus Attic Access Stair",
-    "window_count": 21,
-    "door_count": 29,
-    "lighting_fixture_count": 0,
-    "casework_element_count": 27,
-    "plumbing_fixture_count": 17
+  {
+   "namespace": "barnhaus",
+   "key": "level1_living_sqft",
+   "value": "3141",
+   "type": "number_integer"
   },
-  "envelope_dimensions": {
-    "overall_footprint_display": "89'-3\" x 77'-10\"",
-    "overall_footprint_with_eaves_note": "89'-3\" x 77'-10\" structural wall & porch envelope including 45-degree angled SE garage wing (92'-6\" x 81'-6\" overall standing-seam roof eave span)",
-    "overall_width_ft": 89.29,
-    "overall_depth_ft": 77.84,
-    "ridge_height_display": "21'-3\"",
-    "ridge_height_ft": 21.21,
-    "levels": [
-      {
-        "id": 722610,
-        "name": "Level 1.0",
-        "elevation": 0.0
-      }
-    ]
+  {
+   "namespace": "barnhaus",
+   "key": "level2_living_sqft",
+   "value": "0",
+   "type": "number_integer"
   },
-  "architectural_features": {
-    "structural_system": "Barnhaus Engineered Hybrid Steel & Timber Barndominium Framing + Crisp Warm Alabaster Vertical Board-and-Batten Siding, Natural Grey-Buff Fieldstone Wainscot & Pedestals, Honey-Cedar Heavy King-Post Timber Gable Trusses, Stained Cedar Outdoor Bar Pergola & Matte Charcoal-Slate Standing-Seam Metal Roofs",
-    "honey_cedar_king_post_timber_gable_trusses_front_and_rear": true,
-    "vaulted_great_room_with_fieldstone_fireplace_navy_builtins_and_arched_transom": true,
-    "chefs_kitchen_with_integrated_u_banquette_dining_island_and_accordion_bar_window": true,
-    "walk_in_pantry_with_coffee_bar_and_wine_fridge_plus_locker_mudroom_laundry": true,
-    "primary_suite_with_glass_wet_room_freestanding_tub_dual_rain_showers_and_gun_safe_closet": true,
-    "covered_primary_patio_with_two_way_fieldstone_outdoor_fireplace_and_45deg_angled_garage": true
+  {
+   "namespace": "barnhaus",
+   "key": "porch_carport_sqft",
+   "value": "1010",
+   "type": "number_integer"
   },
-  "shopify_tags": [
-    "Single Story",
-    "Modern Ranch Barndominium",
-    "Timber Truss Gable",
-    "4 Bedrooms",
-    "3 Bathrooms",
-    "Angled 2-Car Garage",
-    "Banquette Kitchen Island",
-    "Accordion Outdoor Bar",
-    "Wet Room Bath",
-    "Two-Way Outdoor Fireplace",
-    "Gun Safe Closet",
-    "3000-3500 Sq Ft Living"
-  ],
-  "shopify_metafields": [
-    {
-      "namespace": "barnhaus",
-      "key": "living_sqft",
-      "value": "3141",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "level1_living_sqft",
-      "value": "3141",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "level2_living_sqft",
-      "value": "0",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "porch_carport_sqft",
-      "value": "1010",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "garage_sqft",
-      "value": "600",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "total_under_roof_sqft",
-      "value": "4751",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "bedrooms",
-      "value": "4",
-      "type": "number_integer"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "bathrooms",
-      "value": "3",
-      "type": "single_line_text_field"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "footprint",
-      "value": "89'-3\" x 77'-10\"",
-      "type": "single_line_text_field"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "ridge_height",
-      "value": "21'-3\"",
-      "type": "single_line_text_field"
-    },
-    {
-      "namespace": "barnhaus",
-      "key": "hero_video_reel_url",
-      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_FullHouse_Marketing_Enscape_v1.mp4",
-      "type": "url"
-    }
-  ],
-  "pricing_inputs": {
-    "study_set_pdf_usd": 2500.0,
-    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-    "full_engineered_steel_cd_total_usd": 9423.0,
-    "variants": [
-      {
-        "option1": "Architectural Study Set (PDF)",
-        "price": "2500.00",
-        "sku": "BH-SADDLEBACK-STUDY-V1",
-        "requires_shipping": false
-      },
-      {
-        "option1": "Full Engineered Steel CD Package",
-        "price": "9423.00",
-        "sku": "BH-SADDLEBACK-FULLCD-V1",
-        "requires_shipping": false
-      }
-    ]
+  {
+   "namespace": "barnhaus",
+   "key": "garage_sqft",
+   "value": "600",
+   "type": "number_integer"
   },
-  "room_schedule": [
-    {
-      "number": "101",
-      "name": "Arched Entry Foyer & Vaulted Great Room w/ Floor-to-Ceiling Fieldstone Fireplace & Symmetrical Navy Shaker Built-Ins",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 660.3,
-      "approx_clear_dims_ft": "22.5' x 33.3'"
-    },
-    {
-      "number": "102",
-      "name": "Chef's Kitchen w/ Wraparound Quartz Island, Integrated U-Banquette Dining Nook, Double Refrigerator, Gas Range & 5-Panel Accordion Outdoor Bar Window",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 507.5,
-      "approx_clear_dims_ft": "21.4' x 25.9'"
-    },
-    {
-      "number": "103",
-      "name": "Walk-In Pantry, Coffee Bar & Wine Fridge Vault w/ Custom Shelving",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 117.1,
-      "approx_clear_dims_ft": "15.1' x 12.0'"
-    },
-    {
-      "number": "104",
-      "name": "Angled Mudroom & Laundry Utility Suite w/ Built-In Lockers, Washer/Dryer, Utility Sink & Attic Access Stair",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 149.4,
-      "approx_clear_dims_ft": "22.0' x 7.0'"
-    },
-    {
-      "number": "105",
-      "name": "Vaulted Primary King Bedroom Suite w/ Clerestory Gable Window & 14-Foot Patio Portal",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 394.2,
-      "approx_clear_dims_ft": "20.2' x 19.5'"
-    },
-    {
-      "number": "106",
-      "name": "Primary Suite Entry Vestibule",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 12.5,
-      "approx_clear_dims_ft": "3.4' x 3.6'"
-    },
-    {
-      "number": "107",
-      "name": "Primary Spa En-Suite Dual-Vanity Dressing Room",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 71.0,
-      "approx_clear_dims_ft": "9.2' x 7.8'"
-    },
-    {
-      "number": "108",
-      "name": "Primary Spa Wet Room w/ Sculptural Freestanding Soaking Tub, Dual Rain Showers & Vertical Niche",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 60.4,
-      "approx_clear_dims_ft": "10.9' x 5.5'"
-    },
-    {
-      "number": "109",
-      "name": "Primary En-Suite Private WC & Linen Shelving",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 13.0,
-      "approx_clear_dims_ft": "3.0' x 4.3'"
-    },
-    {
-      "number": "110",
-      "name": "Primary His-and-Hers Walk-In Closet w/ Dedicated Gun Safe Alcove",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 129.2,
-      "approx_clear_dims_ft": "15.0' x 9.5'"
-    },
-    {
-      "number": "111",
-      "name": "45-Degree Angled Southeast Bedroom 2 Suite (10'-0\" Ceiling)",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 158.6,
-      "approx_clear_dims_ft": "18.7' x 16.3'"
-    },
-    {
-      "number": "112",
-      "name": "East Full Bathroom 2 w/ Vanity, Walk-In Shower & Hall Closet",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 76.2,
-      "approx_clear_dims_ft": "10.2' x 6.4' + Closet"
-    },
-    {
-      "number": "113",
-      "name": "East Bedroom 3 w/ Walk-In Closet (10'-0\" Ceiling)",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 136.6,
-      "approx_clear_dims_ft": "13.2' x 10.6' + Closet"
-    },
-    {
-      "number": "114",
-      "name": "Northeast Bedroom 4 w/ Wide Reach-In Closet (10'-0\" Ceiling)",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 166.0,
-      "approx_clear_dims_ft": "13.3' x 12.8' + Closet"
-    },
-    {
-      "number": "115",
-      "name": "Northeast Full Bathroom 3 (Split Dual-Vanity Vestibule + Private Tub/Shower & WC) & East Wing Hall",
-      "zone_type": "conditioned_interior",
-      "level": "Level 1",
-      "area_sqft": 98.5,
-      "approx_clear_dims_ft": "12.6' x 6.0' + Hall"
-    },
-    {
-      "number": "116",
-      "name": "45-Degree Angled Two-Car Enclosed Garage (11'-0\" Ceiling & Overhead Attic Storage)",
-      "zone_type": "enclosed_garage",
-      "level": "Level 1",
-      "area_sqft": 600.1,
-      "approx_clear_dims_ft": "26.0' x 23.1'"
-    },
-    {
-      "number": "117",
-      "name": "Covered Front King-Post Timber Entry Porch",
-      "zone_type": "covered_porch",
-      "level": "Level 1",
-      "area_sqft": 270.6,
-      "approx_clear_dims_ft": "35.9' x 9.3'"
-    },
-    {
-      "number": "118",
-      "name": "Covered Rear Vaulted King-Post Timber Screened Porch & Stained Cedar Outdoor Bar Pergola",
-      "zone_type": "covered_porch",
-      "level": "Level 1",
-      "area_sqft": 522.5,
-      "approx_clear_dims_ft": "43.9' x 13.5'"
-    },
-    {
-      "number": "119",
-      "name": "Covered Private Primary Suite Patio w/ Freestanding Two-Way Fieldstone Fireplace",
-      "zone_type": "covered_porch",
-      "level": "Level 1",
-      "area_sqft": 216.3,
-      "approx_clear_dims_ft": "19.5' x 10.5'"
-    }
-  ],
-  "plan_zone_labels": [
-    "Vaulted Timber-and-Stone Social Core: 35.9'x9.3' King-Post Front Porch, Arched Foyer, 22.5'x33.3' Vaulted Great Room (Fieldstone Fireplace & Symmetrical Navy Built-Ins) & 21.4'x25.9' Chef's Kitchen w/ Integrated U-Banquette Dining Island & Accordion Outdoor Bar Window",
-    "Angled Southeast Service & Garage Wing: 15.1'x12.0' Walk-In Wine/Coffee Pantry, 22.0'x7.0' Locker Mudroom & Laundry w/ Attic Stair & 26.0'x23.1' (600 SF) 45-Degree Angled Two-Car Garage",
-    "West Private Primary Suite Wing: 20.2'x19.5' Vaulted Primary Bedroom, Spa En-Suite (Dual Vanities, Glass Wet Room w/ Freestanding Tub & Dual Rain Showers, Private WC), 15.0'x9.5' His/Hers Closet w/ Gun Safe & 19.5'x10.5' Covered Patio w/ Two-Way Stone Fireplace",
-    "East Secondary Bedroom Wing & Rear Entertaining Porch: 45-Deg Angled Bed 2 (18.7'x16.3'), Bed 3 (13.2'x10.6'), Bed 4 (13.3'x12.8'), Full Baths 2 & 3 + 43.9'x13.5' (523 SF) Vaulted Rear Timber Screened Porch & Cedar Bar Pergola"
-  ],
-  "media_assets": {
-    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_FullHouse_Marketing_Enscape_v1.mp4",
-    "raw_walkthrough_money_shots_v1_wide": [
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_01_Exterior_SouthWest_Timber_Truss_Gable_Hero_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_02_Exterior_South_Front_Entry_Porch_and_Angled_Wing_Elevation_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_03_Exterior_SouthEast_45Deg_Angled_2Car_Garage_MotorCourt_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_04_Exterior_North_Rear_Vaulted_Timber_Porch_and_Pergola_Elevation_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_05_Exterior_NorthWest_Primary_Patio_and_TwoWay_Stone_Fireplace_Hero_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_06_Exterior_NorthEast_Cedar_Pergola_Bar_and_Bedroom_Wing_Hero_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_07_Front_King_Post_Timber_Porch_and_Arched_Entry_Arrival.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_08_Arched_Entry_Foyer_Reveal_to_Vaulted_Great_Room_and_Transom.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_09_Chefs_Kitchen_U_Banquette_Island_and_Double_Refrigerator_Panorama.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_10_Chefs_Kitchen_Integrated_Dining_Banquette_and_Range_Hood_Wall.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_11_Kitchen_Accordion_PassThrough_Bar_Window_Sink_and_East_Wing_Hall.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_12_Vaulted_Great_Room_Floor_to_Ceiling_Fieldstone_Fireplace_and_Navy_BuiltIns.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_13_Great_Room_Sectional_Lounge_and_Custom_BuiltIn_Hearth_Panorama.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_14_Primary_King_Bedroom_Vaulted_Suite_and_14ft_Patio_Portal.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_15_Primary_Spa_Ensuite_Floating_Vanity_and_Wet_Room_Soaking_Tub_Shower.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_16_Rear_Vaulted_King_Post_Timber_Porch_TwoWay_Stone_Fireplace_and_Pergola_Bar.png"
-    ],
-    "enhanced_standalone_money_shots": [
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_01_Exterior_SouthWest_Timber_Truss_Gable_Hero_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_02_Exterior_South_Front_Entry_Porch_and_Angled_Wing_Elevation_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_03_Exterior_SouthEast_45Deg_Angled_2Car_Garage_MotorCourt_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_04_Exterior_North_Rear_Vaulted_Timber_Porch_and_Pergola_Elevation_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_05_Exterior_NorthWest_Primary_Patio_and_TwoWay_Stone_Fireplace_Hero_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_06_Exterior_NorthEast_Cedar_Pergola_Bar_and_Bedroom_Wing_Hero_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_07_Front_King_Post_Timber_Porch_and_Arched_Entry_Arrival.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_08_Arched_Entry_Foyer_Reveal_to_Vaulted_Great_Room_and_Transom.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_09_Chefs_Kitchen_U_Banquette_Island_and_Double_Refrigerator_Panorama.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_10_Chefs_Kitchen_Integrated_Dining_Banquette_and_Range_Hood_Wall.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_11_Kitchen_Accordion_PassThrough_Bar_Window_Sink_and_East_Wing_Hall.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_12_Vaulted_Great_Room_Floor_to_Ceiling_Fieldstone_Fireplace_and_Navy_BuiltIns.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_14_Primary_King_Bedroom_Vaulted_Suite_and_14ft_Patio_Portal.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_15_Primary_Spa_Ensuite_Floating_Vanity_and_Wet_Room_Soaking_Tub_Shower.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_16_Rear_Vaulted_King_Post_Timber_Porch_TwoWay_Stone_Fireplace_and_Pergola_Bar.png"
-    ],
-    "floorplans": [
-      {
-        "level": "Level 1",
-        "living_sqft": 3141,
-        "garage_sqft": 600,
-        "porch_sqft": 1010,
-        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Floor_Plan_Level_1.png"
-      }
-    ]
+  {
+   "namespace": "barnhaus",
+   "key": "total_under_roof_sqft",
+   "value": "4751",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bedrooms",
+   "value": "4",
+   "type": "number_integer"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "bathrooms",
+   "value": "3",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "footprint",
+   "value": "89'-3\" x 77'-10\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "ridge_height",
+   "value": "21'-3\"",
+   "type": "single_line_text_field"
+  },
+  {
+   "namespace": "barnhaus",
+   "key": "hero_video_reel_url",
+   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_FullHouse_Marketing_Enscape_v1.mp4",
+   "type": "url"
   }
+ ],
+ "pricing_inputs": {
+  "study_set_pdf_usd": 2500.0,
+  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+  "full_engineered_steel_cd_total_usd": 9423.0,
+  "variants": [
+   {
+    "option1": "Architectural Study Set (PDF)",
+    "price": "2500.00",
+    "sku": "BH-SADDLEBACK-STUDY-V1",
+    "requires_shipping": false
+   },
+   {
+    "option1": "Full Engineered Steel CD Package",
+    "price": "9423.00",
+    "sku": "BH-SADDLEBACK-FULLCD-V1",
+    "requires_shipping": false
+   }
+  ]
+ },
+ "room_schedule": [
+  {
+   "number": "101",
+   "name": "Arched Entry Foyer & Vaulted Great Room w/ Floor-to-Ceiling Fieldstone Fireplace & Symmetrical Navy Shaker Built-Ins",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 660.3,
+   "approx_clear_dims_ft": "22.5' x 33.3'"
+  },
+  {
+   "number": "102",
+   "name": "Chef's Kitchen w/ Wraparound Quartz Island, Integrated U-Banquette Dining Nook, Double Refrigerator, Gas Range & 5-Panel Accordion Outdoor Bar Window",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 507.5,
+   "approx_clear_dims_ft": "21.4' x 25.9'"
+  },
+  {
+   "number": "103",
+   "name": "Walk-In Pantry, Coffee Bar & Wine Fridge Vault w/ Custom Shelving",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 117.1,
+   "approx_clear_dims_ft": "15.1' x 12.0'"
+  },
+  {
+   "number": "104",
+   "name": "Angled Mudroom & Laundry Utility Suite w/ Built-In Lockers, Washer/Dryer, Utility Sink & Attic Access Stair",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 149.4,
+   "approx_clear_dims_ft": "22.0' x 7.0'"
+  },
+  {
+   "number": "105",
+   "name": "Vaulted Primary King Bedroom Suite w/ Clerestory Gable Window & 14-Foot Patio Portal",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 394.2,
+   "approx_clear_dims_ft": "20.2' x 19.5'"
+  },
+  {
+   "number": "106",
+   "name": "Primary Suite Entry Vestibule",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 12.5,
+   "approx_clear_dims_ft": "3.4' x 3.6'"
+  },
+  {
+   "number": "107",
+   "name": "Primary Spa En-Suite Dual-Vanity Dressing Room",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 71.0,
+   "approx_clear_dims_ft": "9.2' x 7.8'"
+  },
+  {
+   "number": "108",
+   "name": "Primary Spa Wet Room w/ Sculptural Freestanding Soaking Tub, Dual Rain Showers & Vertical Niche",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 60.4,
+   "approx_clear_dims_ft": "10.9' x 5.5'"
+  },
+  {
+   "number": "109",
+   "name": "Primary En-Suite Private WC & Linen Shelving",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 13.0,
+   "approx_clear_dims_ft": "3.0' x 4.3'"
+  },
+  {
+   "number": "110",
+   "name": "Primary His-and-Hers Walk-In Closet w/ Dedicated Gun Safe Alcove",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 129.2,
+   "approx_clear_dims_ft": "15.0' x 9.5'"
+  },
+  {
+   "number": "111",
+   "name": "45-Degree Angled Southeast Bedroom 2 Suite (10'-0\" Ceiling)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 158.6,
+   "approx_clear_dims_ft": "18.7' x 16.3'"
+  },
+  {
+   "number": "112",
+   "name": "East Full Bathroom 2 w/ Vanity, Walk-In Shower & Hall Closet",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 76.2,
+   "approx_clear_dims_ft": "10.2' x 6.4' + Closet"
+  },
+  {
+   "number": "113",
+   "name": "East Bedroom 3 w/ Walk-In Closet (10'-0\" Ceiling)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 136.6,
+   "approx_clear_dims_ft": "13.2' x 10.6' + Closet"
+  },
+  {
+   "number": "114",
+   "name": "Northeast Bedroom 4 w/ Wide Reach-In Closet (10'-0\" Ceiling)",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 166.0,
+   "approx_clear_dims_ft": "13.3' x 12.8' + Closet"
+  },
+  {
+   "number": "115",
+   "name": "Northeast Full Bathroom 3 (Split Dual-Vanity Vestibule + Private Tub/Shower & WC) & East Wing Hall",
+   "zone_type": "conditioned_interior",
+   "level": "Level 1",
+   "area_sqft": 98.5,
+   "approx_clear_dims_ft": "12.6' x 6.0' + Hall"
+  },
+  {
+   "number": "116",
+   "name": "45-Degree Angled Two-Car Enclosed Garage (11'-0\" Ceiling & Overhead Attic Storage)",
+   "zone_type": "enclosed_garage",
+   "level": "Level 1",
+   "area_sqft": 600.1,
+   "approx_clear_dims_ft": "26.0' x 23.1'"
+  },
+  {
+   "number": "117",
+   "name": "Covered Front King-Post Timber Entry Porch",
+   "zone_type": "covered_porch",
+   "level": "Level 1",
+   "area_sqft": 270.6,
+   "approx_clear_dims_ft": "35.9' x 9.3'"
+  },
+  {
+   "number": "118",
+   "name": "Covered Rear Vaulted King-Post Timber Screened Porch & Stained Cedar Outdoor Bar Pergola",
+   "zone_type": "covered_porch",
+   "level": "Level 1",
+   "area_sqft": 522.5,
+   "approx_clear_dims_ft": "43.9' x 13.5'"
+  },
+  {
+   "number": "119",
+   "name": "Covered Private Primary Suite Patio w/ Freestanding Two-Way Fieldstone Fireplace",
+   "zone_type": "covered_porch",
+   "level": "Level 1",
+   "area_sqft": 216.3,
+   "approx_clear_dims_ft": "19.5' x 10.5'"
+  }
+ ],
+ "plan_zone_labels": [
+  "Vaulted Timber-and-Stone Social Core: 35.9'x9.3' King-Post Front Porch, Arched Foyer, 22.5'x33.3' Vaulted Great Room (Fieldstone Fireplace & Symmetrical Navy Built-Ins) & 21.4'x25.9' Chef's Kitchen w/ Integrated U-Banquette Dining Island & Accordion Outdoor Bar Window",
+  "Angled Southeast Service & Garage Wing: 15.1'x12.0' Walk-In Wine/Coffee Pantry, 22.0'x7.0' Locker Mudroom & Laundry w/ Attic Stair & 26.0'x23.1' (600 SF) 45-Degree Angled Two-Car Garage",
+  "West Private Primary Suite Wing: 20.2'x19.5' Vaulted Primary Bedroom, Spa En-Suite (Dual Vanities, Glass Wet Room w/ Freestanding Tub & Dual Rain Showers, Private WC), 15.0'x9.5' His/Hers Closet w/ Gun Safe & 19.5'x10.5' Covered Patio w/ Two-Way Stone Fireplace",
+  "East Secondary Bedroom Wing & Rear Entertaining Porch: 45-Deg Angled Bed 2 (18.7'x16.3'), Bed 3 (13.2'x10.6'), Bed 4 (13.3'x12.8'), Full Baths 2 & 3 + 43.9'x13.5' (523 SF) Vaulted Rear Timber Screened Porch & Cedar Bar Pergola"
+ ],
+ "media_assets": {
+  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_FullHouse_Marketing_Enscape_v1.mp4",
+  "raw_walkthrough_money_shots_v1_wide": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_01_Exterior_SouthWest_Timber_Truss_Gable_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_02_Exterior_South_Front_Entry_Porch_and_Angled_Wing_Elevation_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_03_Exterior_SouthEast_45Deg_Angled_2Car_Garage_MotorCourt_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_04_Exterior_North_Rear_Vaulted_Timber_Porch_and_Pergola_Elevation_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_05_Exterior_NorthWest_Primary_Patio_and_TwoWay_Stone_Fireplace_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_06_Exterior_NorthEast_Cedar_Pergola_Bar_and_Bedroom_Wing_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_07_Front_King_Post_Timber_Porch_and_Arched_Entry_Arrival.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_08_Arched_Entry_Foyer_Reveal_to_Vaulted_Great_Room_and_Transom.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_09_Chefs_Kitchen_U_Banquette_Island_and_Double_Refrigerator_Panorama.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_10_Chefs_Kitchen_Integrated_Dining_Banquette_and_Range_Hood_Wall.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_11_Kitchen_Accordion_PassThrough_Bar_Window_Sink_and_East_Wing_Hall.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_12_Vaulted_Great_Room_Floor_to_Ceiling_Fieldstone_Fireplace_and_Navy_BuiltIns.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_13_Great_Room_Sectional_Lounge_and_Custom_BuiltIn_Hearth_Panorama.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_14_Primary_King_Bedroom_Vaulted_Suite_and_14ft_Patio_Portal.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_15_Primary_Spa_Ensuite_Floating_Vanity_and_Wet_Room_Soaking_Tub_Shower.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/bases/Saddleback_Base_16_Rear_Vaulted_King_Post_Timber_Porch_TwoWay_Stone_Fireplace_and_Pergola_Bar.png"
+  ],
+  "enhanced_standalone_money_shots": [
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_01_Exterior_SouthWest_Timber_Truss_Gable_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_02_Exterior_South_Front_Entry_Porch_and_Angled_Wing_Elevation_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_03_Exterior_SouthEast_45Deg_Angled_2Car_Garage_MotorCourt_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_04_Exterior_North_Rear_Vaulted_Timber_Porch_and_Pergola_Elevation_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_05_Exterior_NorthWest_Primary_Patio_and_TwoWay_Stone_Fireplace_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_06_Exterior_NorthEast_Cedar_Pergola_Bar_and_Bedroom_Wing_Hero_60FOV.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_07_Front_King_Post_Timber_Porch_and_Arched_Entry_Arrival.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_08_Arched_Entry_Foyer_Reveal_to_Vaulted_Great_Room_and_Transom.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_09_Chefs_Kitchen_U_Banquette_Island_and_Double_Refrigerator_Panorama.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_10_Chefs_Kitchen_Integrated_Dining_Banquette_and_Range_Hood_Wall.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_11_Kitchen_Accordion_PassThrough_Bar_Window_Sink_and_East_Wing_Hall.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_12_Vaulted_Great_Room_Floor_to_Ceiling_Fieldstone_Fireplace_and_Navy_BuiltIns.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_14_Primary_King_Bedroom_Vaulted_Suite_and_14ft_Patio_Portal.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_15_Primary_Spa_Ensuite_Floating_Vanity_and_Wet_Room_Soaking_Tub_Shower.png",
+   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Enhanced_16_Rear_Vaulted_King_Post_Timber_Porch_TwoWay_Stone_Fireplace_and_Pergola_Bar.png"
+  ],
+  "floorplans": [
+   {
+    "level": "Level 1",
+    "living_sqft": 3141,
+    "garage_sqft": 600,
+    "porch_sqft": 1010,
+    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_Floor_Plan_Level_1.png"
+   }
+  ]
+ },
+ "filter_style": "rustic"
 }
