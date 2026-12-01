@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=21">
+<link rel="stylesheet" href="/assets/style.css?v=22">
 </head>
 <body class="pdp">
 
@@ -100,15 +100,15 @@
           <li><span class="k">Total under roof</span><span class="v">8,886 SF</span></li>
           <li><span class="k">Footprint</span><span class="v">82'-8" x 71'-9"</span></li>
           <li><span class="k">Ridge height</span><span class="v">35'-5"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Engineered Structural Steel & Hybrid Framing + Off-White Smoo</span></li>
+          <li><span class="v">Barnhaus Engineered Structural Steel & Hybrid Framing + Off-White Smooth Architectural Stucco, Natural Gray Texas Ashlar Limestone Piers & Wainscot, Matte-Black Butterfly Standing-Seam Metal Roofs, Angled Matte-Black Steel V-Columns & Warm Cedar T&G Soffits</span></li>
         </ul>
         <div class="feats">
-          <span class="feat">Double Height 35' Butterfly Curt…</span>
-          <span class="feat">Floating Steel & Oak Switchback …</span>
-          <span class="feat">Chefs Kitchen Waterfall Quartzit…</span>
-          <span class="feat">Main Level Primary Retreat With …</span>
-          <span class="feat">Level2 Indoor Balcony Catwalk Me…</span>
-          <span class="feat">Over 2300 Sf Of Wraparound Terra…</span>
+          <span class="feat">Double Height 35ft Butterfly Curtain Wall Pavilion And Limestone Fireplace</span>
+          <span class="feat">Floating Steel And Oak Switchback Stair With Custom Library Bookcase Gallery</span>
+          <span class="feat">Chefs Kitchen Waterfall Quartzite Island Walk In Pantry And Mudroom Dog Wash</span>
+          <span class="feat">Main Level Primary Retreat With 21x19 Spa Bath And His And Her Walk In Closets</span>
+          <span class="feat">Level2 Indoor Balcony Catwalk Media Game Gym Suite And Three Upper Bedrooms</span>
+          <span class="feat">Over 2300 Sf Of Wraparound Terraces Cantilevered V Column Balcony And Rooftop Deck</span>
         </div>
         <div class="ladder buybox">
           <div class="rung">
@@ -740,5 +740,32 @@ document.querySelectorAll('.player').forEach(function(p){
 })();
 </script>
 
+
+<script>
+/* v22: feat tooltips + condensed gallery */
+(function(){
+  Array.prototype.forEach.call(document.querySelectorAll('.feat'), function(f){
+    if (f.scrollWidth > f.clientWidth + 1 || f.textContent.length > 26){
+      var t = document.createElement('span');
+      t.className = 'feat-tip';
+      t.textContent = f.textContent;
+      f.appendChild(t);
+    }
+  });
+  var g = document.querySelector('.gallery');
+  if (g){
+    var imgs = g.querySelectorAll('img');
+    var hidden = imgs.length - 6;
+    if (hidden > 0){
+      var b = document.createElement('button');
+      b.className = 'gmore';
+      b.type = 'button';
+      b.innerHTML = '<b>+' + hidden + '</b><span>photos</span>';
+      b.addEventListener('click', function(){ if (imgs[6]) imgs[6].click(); });
+      g.appendChild(b);
+    }
+  }
+})();
+</script>
 </body>
 </html>

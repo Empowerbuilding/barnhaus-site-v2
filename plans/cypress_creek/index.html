@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=21">
+<link rel="stylesheet" href="/assets/style.css?v=22">
 </head>
 <body class="pdp">
 
@@ -95,15 +95,15 @@
           <li><span class="k">Total under roof</span><span class="v">3,943 SF</span></li>
           <li><span class="k">Footprint</span><span class="v">73'-2" x 62'-2"</span></li>
           <li><span class="k">Ridge height</span><span class="v">23'-11"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Steel & Engineered Wood Framing + Matte Charcoal Stand</span></li>
+          <li><span class="v">Barnhaus Hybrid Steel & Engineered Wood Framing + Matte Charcoal Standing-Seam Metal Roof, Smooth Warm Off-White Stucco, Texas Hill Country Stone Veneer & Stained Cedar Timber Trusses</span></li>
         </ul>
         <div class="feats">
-          <span class="feat">Vaulted Great Room With Gable Cl…</span>
-          <span class="feat">Chefs Kitchen With 14' Marble Wa…</span>
-          <span class="feat">Dedicated Formal Dining Room & F…</span>
-          <span class="feat">Vaulted 27X19 Rear Porch With Bu…</span>
-          <span class="feat">Split 4 Bedroom Wings With Priva…</span>
-          <span class="feat">Primary Spa Bath With Dual Vanit…</span>
+          <span class="feat">Vaulted Great Room With Gable Clerestory Truss Window</span>
+          <span class="feat">Chefs Kitchen With 14ft Marble Waterfall Island And Butlers Pantry</span>
+          <span class="feat">Dedicated Formal Dining Room And Front Home Office</span>
+          <span class="feat">Vaulted 27x19 Rear Porch With Builtin Stone Outdoor Kitchen And Pool Half Bath</span>
+          <span class="feat">Split 4 Bedroom Wings With Private Guest Ensuite</span>
+          <span class="feat">Primary Spa Bath With Dual Vanities Soaking Tub And Safe Room</span>
         </div>
         <div class="ladder buybox">
           <div class="rung">
@@ -735,5 +735,32 @@ document.querySelectorAll('.player').forEach(function(p){
 })();
 </script>
 
+
+<script>
+/* v22: feat tooltips + condensed gallery */
+(function(){
+  Array.prototype.forEach.call(document.querySelectorAll('.feat'), function(f){
+    if (f.scrollWidth > f.clientWidth + 1 || f.textContent.length > 26){
+      var t = document.createElement('span');
+      t.className = 'feat-tip';
+      t.textContent = f.textContent;
+      f.appendChild(t);
+    }
+  });
+  var g = document.querySelector('.gallery');
+  if (g){
+    var imgs = g.querySelectorAll('img');
+    var hidden = imgs.length - 6;
+    if (hidden > 0){
+      var b = document.createElement('button');
+      b.className = 'gmore';
+      b.type = 'button';
+      b.innerHTML = '<b>+' + hidden + '</b><span>photos</span>';
+      b.addEventListener('click', function(){ if (imgs[6]) imgs[6].click(); });
+      g.appendChild(b);
+    }
+  }
+})();
+</script>
 </body>
 </html>

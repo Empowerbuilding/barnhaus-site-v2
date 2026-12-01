@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=21">
+<link rel="stylesheet" href="/assets/style.css?v=22">
 </head>
 <body class="pdp">
 
@@ -97,15 +97,15 @@
           <li><span class="k">Total under roof</span><span class="v">4,751 SF</span></li>
           <li><span class="k">Footprint</span><span class="v">89'-3" x 77'-10"</span></li>
           <li><span class="k">Ridge height</span><span class="v">21'-3"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Engineered Hybrid Steel & Timber Barndominium Framing + Crisp</span></li>
+          <li><span class="v">Barnhaus Engineered Hybrid Steel & Timber Barndominium Framing + Crisp Warm Alabaster Vertical Board-and-Batten Siding, Natural Grey-Buff Fieldstone Wainscot & Pedestals, Honey-Cedar Heavy King-Post Timber Gable Trusses, Stained Cedar Outdoor Bar Pergola & Matte Charcoal-Slate Standing-Seam Metal Roofs</span></li>
         </ul>
         <div class="feats">
-          <span class="feat">Honey Cedar King Post Timber Gab…</span>
-          <span class="feat">Vaulted Great Room With Fieldsto…</span>
-          <span class="feat">Chefs Kitchen With Integrated U …</span>
-          <span class="feat">Walk In Pantry With Coffee Bar &…</span>
-          <span class="feat">Primary Suite With Glass Wet Roo…</span>
-          <span class="feat">Covered Primary Patio With Two W…</span>
+          <span class="feat">Honey Cedar King Post Timber Gable Trusses Front And Rear</span>
+          <span class="feat">Vaulted Great Room With Fieldstone Fireplace Navy Builtins And Arched Transom</span>
+          <span class="feat">Chefs Kitchen With Integrated U Banquette Dining Island And Accordion Bar Window</span>
+          <span class="feat">Walk In Pantry With Coffee Bar And Wine Fridge Plus Locker Mudroom Laundry</span>
+          <span class="feat">Primary Suite With Glass Wet Room Freestanding Tub Dual Rain Showers And Gun Safe Closet</span>
+          <span class="feat">Covered Primary Patio With Two Way Fieldstone Outdoor Fireplace And 45deg Angled Garage</span>
         </div>
         <div class="ladder buybox">
           <div class="rung">
@@ -737,5 +737,32 @@ document.querySelectorAll('.player').forEach(function(p){
 })();
 </script>
 
+
+<script>
+/* v22: feat tooltips + condensed gallery */
+(function(){
+  Array.prototype.forEach.call(document.querySelectorAll('.feat'), function(f){
+    if (f.scrollWidth > f.clientWidth + 1 || f.textContent.length > 26){
+      var t = document.createElement('span');
+      t.className = 'feat-tip';
+      t.textContent = f.textContent;
+      f.appendChild(t);
+    }
+  });
+  var g = document.querySelector('.gallery');
+  if (g){
+    var imgs = g.querySelectorAll('img');
+    var hidden = imgs.length - 6;
+    if (hidden > 0){
+      var b = document.createElement('button');
+      b.className = 'gmore';
+      b.type = 'button';
+      b.innerHTML = '<b>+' + hidden + '</b><span>photos</span>';
+      b.addEventListener('click', function(){ if (imgs[6]) imgs[6].click(); });
+      g.appendChild(b);
+    }
+  }
+})();
+</script>
 </body>
 </html>

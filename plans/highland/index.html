@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=21">
+<link rel="stylesheet" href="/assets/style.css?v=22">
 </head>
 <body class="pdp">
 
@@ -99,15 +99,15 @@
           <li><span class="k">Total under roof</span><span class="v">6,372 SF</span></li>
           <li><span class="k">Footprint</span><span class="v">122'-11" x 67'-8"</span></li>
           <li><span class="k">Ridge height</span><span class="v">23'-6"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Structural Steel & Engineered Wood Framing + Matte Cha</span></li>
+          <li><span class="v">Barnhaus Hybrid Structural Steel & Engineered Wood Framing + Matte Charcoal Corrugated Metal Siding, Cool-Grey Architectural Limestone Veneer, Standing-Seam Metal Roof & Stained Wood Soffits</span></li>
         </ul>
         <div class="feats">
-          <span class="feat">Angled 45 Degree Shed Roof Resid…</span>
-          <span class="feat">Sculptural Spiral Staircase To 3…</span>
-          <span class="feat">Chefs Kitchen With Waterfall Qua…</span>
-          <span class="feat">Dedicated Conditioned Home Gym W…</span>
-          <span class="feat">Massive 44X40 Three Bay Collecto…</span>
-          <span class="feat">Wraparound Covered Patio With Bu…</span>
+          <span class="feat">Angled 45 Degree Shed Roof Residential Wing With 2 Story Clerestory Glass</span>
+          <span class="feat">Sculptural Spiral Staircase To 31x20 Mezzanine Office Loft</span>
+          <span class="feat">Chefs Kitchen With Waterfall Quartz Island Pro Range And Walk In Pantry</span>
+          <span class="feat">Dedicated Conditioned Home Gym Workshop And Dual Laundry Hookups</span>
+          <span class="feat">Massive 44x40 Three Bay Collector Shop With Pull Through Rear Bay</span>
+          <span class="feat">Wraparound Covered Patio With Builtin Limestone Outdoor Kitchen Plus 60x13 Lean To</span>
         </div>
         <div class="ladder buybox">
           <div class="rung">
@@ -739,5 +739,32 @@ document.querySelectorAll('.player').forEach(function(p){
 })();
 </script>
 
+
+<script>
+/* v22: feat tooltips + condensed gallery */
+(function(){
+  Array.prototype.forEach.call(document.querySelectorAll('.feat'), function(f){
+    if (f.scrollWidth > f.clientWidth + 1 || f.textContent.length > 26){
+      var t = document.createElement('span');
+      t.className = 'feat-tip';
+      t.textContent = f.textContent;
+      f.appendChild(t);
+    }
+  });
+  var g = document.querySelector('.gallery');
+  if (g){
+    var imgs = g.querySelectorAll('img');
+    var hidden = imgs.length - 6;
+    if (hidden > 0){
+      var b = document.createElement('button');
+      b.className = 'gmore';
+      b.type = 'button';
+      b.innerHTML = '<b>+' + hidden + '</b><span>photos</span>';
+      b.addEventListener('click', function(){ if (imgs[6]) imgs[6].click(); });
+      g.appendChild(b);
+    }
+  }
+})();
+</script>
 </body>
 </html>
