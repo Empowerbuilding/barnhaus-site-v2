@@ -319,3 +319,13 @@ body.pdp .detail-head h3{font-size:clamp(26px,4vw,40px)}
   .lb-next{right:calc(50% - 96px)}
   .lb-count{bottom:30px}
 }
+
+/* v15: card price-ladder mini + calc cta */
+.price-alt{display:flex;flex-direction:column;gap:2px;align-items:flex-end}
+.price-alt span{font-size:10.5px;color:var(--txt3);font-weight:500;white-space:nowrap;line-height:1.35}
+.price-alt span b{display:inline;font-size:11px;font-weight:700;color:var(--txt2)}
+@media(max-width:640px){.grid .price-alt{display:flex}.grid .price-alt span{font-size:9.5px}.grid .price-alt span b{font-size:10px}}
+.calc-cta{display:flex;align-items:center;gap:9px;margin-top:12px;padding:10px 12px;border:1px dashed rgba(184,134,11,.5);border-radius:10px;color:var(--txt2);font-size:12.5px;font-weight:600;text-decoration:none;transition:background .2s}
+.calc-cta:hover{background:rgba(184,134,11,.12)}
+.calc-cta svg{width:16px;height:16px;flex-shrink:0;color:var(--gold-bright)}
+.calc-cta .arr{margin-left:auto;color:var(--gold-bright);font-weight:700}
