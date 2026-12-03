@@ -1,0 +1,130 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:dev.barnhaussteelbuilders.com:tool:plan-catalog",
+      "displayName": "Barnhaus Plan Catalog Browser",
+      "type": "application/x-web-tool",
+      "url": "https://dev.barnhaussteelbuilders.com/",
+      "description": "Browse 54 builder-ready steel-frame home plans — barndominiums, modern farmhouses, Hill Country, rustic and contemporary designs — with living square footage, beds, baths, shops and real pricing on every card, filterable by style and size.",
+      "capabilities": [
+        "browse-plans",
+        "filter-plans",
+        "view-plan-details"
+      ],
+      "representativeQueries": [
+        "browse barndominium floor plans with a shop",
+        "modern farmhouse steel frame plan under 2000 sq ft",
+        "show 4 bedroom barndominium plans",
+        "view steel frame home plan details and pricing",
+        "find Hill Country style home plans for sale"
+      ],
+      "tags": [
+        "floor-plans",
+        "barndominium",
+        "steel-frame",
+        "home-design",
+        "plan-catalog"
+      ],
+      "updatedAt": "2026-12-02T05:00:00Z",
+      "@context": "https://agenticresourcediscovery.org/context/v1"
+    },
+    {
+      "identifier": "urn:air:dev.barnhaussteelbuilders.com:tool:style-swap",
+      "displayName": "Style Swap — AI Plan Restyling",
+      "type": "application/x-web-tool",
+      "url": "https://dev.barnhaussteelbuilders.com/plans/apex/",
+      "description": "AI plan restyling: visualize any catalog plan exterior in 10+ architectural styles (Modern, Rustic, Hill Country, Traditional, Farmhouse, Contemporary, Modern Farmhouse, Coastal, Industrial, Mediterranean) or describe a custom style. Available on every plan page in the catalog.",
+      "capabilities": [
+        "restyle-plan-exterior",
+        "ai-customization",
+        "visualize-architectural-styles"
+      ],
+      "representativeQueries": [
+        "restyle a home plan exterior",
+        "see this barndominium in a farmhouse style",
+        "visualize a floor plan in different architectural styles",
+        "AI restyle my home plan exterior"
+      ],
+      "tags": [
+        "ai-customization",
+        "style-transfer",
+        "home-design",
+        "visualization"
+      ],
+      "updatedAt": "2026-12-02T05:00:00Z",
+      "@context": "https://agenticresourcediscovery.org/context/v1"
+    },
+    {
+      "identifier": "urn:air:dev.barnhaussteelbuilders.com:tool:build-cost-estimator",
+      "displayName": "Barnhaus Build Cost Estimator",
+      "type": "application/x-web-tool",
+      "url": "https://dev.barnhaussteelbuilders.com/plans/apex/",
+      "description": "Free instant build-cost estimator for any catalog plan: living, patio and shop square footage, bedrooms, bathrooms, finish level (economy/standard/luxury), foundation type, sustainability options, and 35+ US cities; produces owner-builder and turnkey contractor totals. Available on every plan page in the catalog.",
+      "capabilities": [
+        "estimate-build-cost",
+        "cost-calculator"
+      ],
+      "representativeQueries": [
+        "estimate barndominium build cost",
+        "how much does it cost to build this floor plan",
+        "owner-builder vs contractor cost for a steel frame home",
+        "estimate build cost by city and finish level"
+      ],
+      "tags": [
+        "cost-estimation",
+        "construction",
+        "barndominium",
+        "steel-frame"
+      ],
+      "updatedAt": "2026-12-02T05:00:00Z",
+      "@context": "https://agenticresourcediscovery.org/context/v1"
+    },
+    {
+      "identifier": "urn:air:dev.barnhaussteelbuilders.com:tool:project-planner",
+      "displayName": "Barnhaus Project Planner",
+      "type": "application/x-web-tool",
+      "url": "https://dev.barnhaussteelbuilders.com/project-planner/",
+      "description": "Interactive site-planning tool: map your property, place and label your home, shops and outbuildings, and explore catalog plans that fit your land.",
+      "capabilities": [
+        "site-planning",
+        "place-home-on-site",
+        "explore-plans"
+      ],
+      "representativeQueries": [
+        "map my property and place my home",
+        "site planning tool for a custom home build",
+        "find a home plan that fits my land"
+      ],
+      "tags": [
+        "site-planning",
+        "project-planning",
+        "home-design"
+      ],
+      "updatedAt": "2026-12-02T05:00:00Z",
+      "@context": "https://agenticresourcediscovery.org/context/v1"
+    },
+    {
+      "identifier": "urn:air:dev.barnhaussteelbuilders.com:service:design-session-booking",
+      "displayName": "Free Design Session Booking",
+      "type": "application/x-web-tool",
+      "url": "https://crm.empowerbuilding.ai/book/30-minute-consultation",
+      "description": "Book a free 30-minute design session with the Barnhaus Steel Builders design team — plan fit, your land, budget and modifications. Reachable from every plan page.",
+      "capabilities": [
+        "book-consultation",
+        "contact"
+      ],
+      "representativeQueries": [
+        "book a free design session",
+        "talk to a designer about a barndominium plan",
+        "schedule a 30 minute consultation about a home plan"
+      ],
+      "tags": [
+        "consultation",
+        "scheduling",
+        "booking"
+      ],
+      "updatedAt": "2026-12-02T05:00:00Z",
+      "@context": "https://agenticresourcediscovery.org/context/v1"
+    }
+  ]
+}
