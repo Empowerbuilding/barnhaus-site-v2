@@ -194,8 +194,12 @@ for plan in PLANS:
         rel_cards.append('        </a>')
     cur_rel = re.search(r'<div class="rel-grid">.*?</a>\n    </div>\n  </div>\n</section>', html, re.S).group(0)
     html = html.replace(cur_rel, '<div class="rel-grid">\n' + '\n'.join(rel_cards) + '\n    </div>\n  </div>\n</section>', 1)
-    # product identity for swap/concierge
-    html = html.replace('var PRODUCT_TITLE = "Copper Ridge";', f'var PRODUCT_TITLE = "{name}";')
+    # product identity for swap/concierge (regex — donor title varies by generation; PLAN_NAME shares the PLAN_SLUG var line)
+    assert re.search(r'var PRODUCT_TITLE = "[^"]*";', html), f'{slug}: PRODUCT_TITLE var missing'
+    html = re.sub(r'var PRODUCT_TITLE = "[^"]*";', f'var PRODUCT_TITLE = "{name}";', html, count=1)
+    pm = re.search(r"var PLAN_SLUG = '[^']*', PLAN_NAME = '[^']*';", html)
+    assert pm, f'{slug}: PLAN_NAME var line missing'
+    html = html.replace(pm.group(0), f"var PLAN_SLUG = '{slug}', PLAN_NAME = '{name}';")
     if plan.get('handle'):
         html = html.replace(f"var PRODUCT_HANDLE = '{slug}';", f"var PRODUCT_HANDLE = '{plan['handle']}';")
     html = re.sub(r'<meta name="description" content="[^"]*">',

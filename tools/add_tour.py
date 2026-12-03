@@ -135,8 +135,12 @@ for plan in PLANS:
         rel_cards.append('        </a>')
     rel_new = '<div class="rel-grid">\n' + '\n'.join(rel_cards) + '\n    </div>\n  </div>\n</section>'
     html = html.replace(REL_REGION, rel_new, 1)
-    # PRODUCT_TITLE (template carries the copper-shell bug)
-    html = html.replace('var PRODUCT_TITLE = "Copper Ridge";', f'var PRODUCT_TITLE = "{name}";')
+    # product identity (regex — donor title varies by generation; PLAN_NAME shares the PLAN_SLUG var line)
+    assert re.search(r'var PRODUCT_TITLE = "[^"]*";', html), f'{slug}: PRODUCT_TITLE var missing'
+    html = re.sub(r'var PRODUCT_TITLE = "[^"]*";', f'var PRODUCT_TITLE = "{name}";', html, count=1)
+    pm = re.search(r"var PLAN_SLUG = '[^']*', PLAN_NAME = '[^']*';", html)
+    assert pm, f'{slug}: PLAN_NAME var line missing'
+    html = html.replace(pm.group(0), f"var PLAN_SLUG = '{slug}', PLAN_NAME = '{name}';")
     html = re.sub(r'<meta name="description" content="[^"]*">',
                   f'<meta name="description" content="{disp} — {dp["archetype"][:150]}">', html, count=1)
 
