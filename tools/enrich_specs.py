@@ -53,6 +53,9 @@ def build_a(slug, d, seg):
     if pc.get("bedrooms"):
         tiles.append((str(pc["bedrooms"]), "Beds"))
     baths = pc.get("bathrooms_display") or ""
+    if len(baths) > 22:
+        f, h = pc.get("full_bathrooms"), pc.get("half_bathrooms")
+        baths = (f"{f} Full + {h} Half" if f and h else str(f or "")) or baths.split()[0]
     if baths:
         tiles.append((baths, "Baths"))
     roof = sq.get("total_under_roof_sqft")
