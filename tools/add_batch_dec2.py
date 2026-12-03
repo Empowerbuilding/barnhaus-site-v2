@@ -11,7 +11,7 @@ STORE = 'https://store.barnhaussteelbuilders.com'
 
 # slug, bucket folder, style key, hero NN, related trio, shopify handle, variants
 PLANS = [
-    dict(slug='shoal',      folder='the_shoal',      style='modern',       hero='02',
+    dict(slug='shoal',      folder='the_shoal',      style='modern',       hero='01',
          related=['industry', 'evergreen', 'medina_shores'],
          handle='the-shoal-modern-industrial-barndominium-plan-with-shop',
          study=45854012964921, full=45854012932153, full_price=1600),
