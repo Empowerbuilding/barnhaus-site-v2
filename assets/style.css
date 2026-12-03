@@ -465,16 +465,6 @@ body.bh-overlay-open #lb-make-it-yours{display:none!important}
 .rung.bookrung:hover .t span,.rung.bookrung:focus-visible .t span{color:var(--txt2)}
 
 /* ============ COMING SOON (v23) ============ */
-.sgrid{display:grid;grid-template-columns:1fr;gap:20px}
-@media(min-width:900px){.sgrid{grid-template-columns:repeat(3,1fr);gap:24px}}
-@media(max-width:899px){
-  .sgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-  .sgrid .card{border-radius:12px}
-  .sgrid .card-body{padding:10px 10px 12px;gap:8px}
-  .sgrid .card-title h3{font-size:14.5px}
-  .sgrid .card-arch{display:none}
-  .sgrid .specs{padding:7px 4px;gap:2px;border-radius:9px}
-}
 .sgrid .card{opacity:.62;filter:saturate(.72)}
 .sgrid .card:hover{opacity:.88;filter:saturate(.9)}
 .badge-soon{position:absolute;right:14px;bottom:12px;display:inline-flex;align-items:center;background:rgba(17,17,17,.82);backdrop-filter:blur(8px);color:var(--gold-bright);font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;padding:5px 11px;border-radius:999px;border:1px solid rgba(216,196,104,.4)}

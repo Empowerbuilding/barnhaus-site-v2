@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=23">
+<link rel="stylesheet" href="/assets/style.css?v=24">
 </head>
 <body>
 
@@ -1333,9 +1333,9 @@
         <p class="sec-sub">Full construction sets in final engineering — study sets and pricing land soon.</p>
       </div>
     </div>
-    <div class="sgrid">
+    <div class="grid sgrid">
 
-      <article class="card" data-style="rustic">
+      <article class="card soon" data-style="rustic">
         <a href="plans/boulder_creek/" class="card-img" aria-label="View The Boulder Creek">
           <img src="/assets/plans/boulder_creek/hero.webp" alt="The Boulder Creek — exterior" loading="lazy">
           <span class="badge-soon">Coming Soon</span>
@@ -1363,7 +1363,7 @@
         </div>
       </article>
 
-      <article class="card" data-style="farmhouse">
+      <article class="card soon" data-style="farmhouse">
         <a href="plans/briarwood/" class="card-img" aria-label="View The Briarwood">
           <img src="/assets/plans/briarwood/hero.webp" alt="The Briarwood — exterior" loading="lazy">
           <span class="badge-soon">Coming Soon</span>
@@ -1391,7 +1391,7 @@
         </div>
       </article>
 
-      <article class="card" data-style="hill_country">
+      <article class="card soon" data-style="hill_country">
         <a href="plans/live_oak/" class="card-img" aria-label="View The Live Oak">
           <img src="/assets/plans/live_oak/hero.webp" alt="The Live Oak — exterior" loading="lazy">
           <span class="badge-soon">Coming Soon</span>
@@ -1420,7 +1420,7 @@
         </div>
       </article>
 
-      <article class="card" data-style="rustic">
+      <article class="card soon" data-style="rustic">
         <a href="plans/saddleback/" class="card-img" aria-label="View The Saddleback">
           <img src="/assets/plans/saddleback/hero.webp" alt="The Saddleback — exterior" loading="lazy">
           <span class="badge-soon">Coming Soon</span>
@@ -1569,7 +1569,7 @@ lb.addEventListener('click', function(){ lb.classList.remove('open'); });
 /* v22: working style filters (archive taxonomy) */
 (function(){
   var chips = document.querySelectorAll('.fchip');
-  var cards = document.querySelectorAll('.grid .card');
+  var cards = document.querySelectorAll('.grid .card:not(.soon)');
   var count = document.querySelector('.fcount');
   if (!chips.length || !cards.length) return;
   Array.prototype.forEach.call(chips, function(ch){
