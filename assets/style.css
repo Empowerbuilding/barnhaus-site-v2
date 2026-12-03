@@ -536,3 +536,10 @@ body.bh-overlay-open #lb-make-it-yours{display:none!important}
   .fselect{display:block;width:100%;appearance:none;-webkit-appearance:none;background:#1F1F1F url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23DAA520' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center;border:1px solid var(--bdark);border-radius:999px;color:var(--txt2);font-size:13.5px;font-weight:600;padding:10px 38px 10px 16px;font-family:inherit}
   .filter-card{padding:8px;gap:8px}
 }
+
+/* ============ v32: mobile feats — single-row swipe strip (was 6 stacked rows) ============ */
+@media(max-width:720px){
+  .feats{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px -20px 2px;padding:0 20px 6px;scroll-padding-left:20px;scrollbar-width:none}
+  .feats::-webkit-scrollbar{display:none}
+  .feats .feat{max-width:none;overflow:visible;text-overflow:clip;flex:0 0 auto}
+}
