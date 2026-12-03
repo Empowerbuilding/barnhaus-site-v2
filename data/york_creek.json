@@ -1,35 +1,389 @@
 {
- "source": "shopify_store",
- "slug": "york_creek",
- "name": "The York Creek",
- "style": "Barndominium",
- "archetype": "Barndominium Plan",
- "beds": "4",
- "baths": null,
- "sqft": null,
- "feats": [
-  "Barndo",
-  "Barndominium"
- ],
- "video": {
-  "type": "mp4",
-  "url": "https://cdn.shopify.com/videos/c/vp/c8a17bcfd6b944098121ebe22cb2fdec/c8a17bcfd6b944098121ebe22cb2fdec.HD-720p-1.6Mbps-61378170.mp4"
- },
- "handle": "york-creek-barndominium-plan-modern-farmhouse-steel-framed-4-bed-3-5-baths-design-blueprints",
- "store_url": "https://store.barnhaussteelbuilders.com/products/york-creek-barndominium-plan-modern-farmhouse-steel-framed-4-bed-3-5-baths-design-blueprints",
- "variants": [
-  {
-   "title": "PDF Study Set (Not For Construction)",
-   "price": "99.00",
-   "vid": "45434049986617"
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "The York Creek",
+  "slug": "the_york_creek",
+  "mode": "exterior_stills_only",
+  "video_required": false,
+  "interior_stills_required": false,
+  "video_url": null,
+  "plan_code": "BH-YKC-3891",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\The York Creek\\The York Creek - Marketing Test.rvt",
+  "stories": 2,
+  "archetype": "Sloped-Lot Two-Story Texas Hill Country Modern Barndominium w/ 3,315 SF Conditioned Living (2,491 SF L1 + 824 SF L2), Open Vaulted 16'x24' Breezeway, 576 SF 2-Bay Garage, Recessed Cedar Level 2 Inset Balcony, 80-Ft Covered Back Patio & Elevated Multi-Tier Hillside Deck",
+  "sqft_breakdown": {
+    "living_sqft_total": 3315,
+    "level1_living_sqft": 2491,
+    "level2_living_sqft": 824,
+    "level1_living_clear_sqft": 2156,
+    "level2_living_clear_sqft": 823,
+    "net_interior_room_sum_sqft": 2979,
+    "garage_enclosed_sqft": 576,
+    "garage_clear_interior_sqft": 529,
+    "ground_enclosed_sqft": 3067,
+    "total_enclosed_sqft": 3891,
+    "porch_and_deck_sqft": 1924,
+    "covered_porches_breezeway_and_balcony_sqft": 1457,
+    "front_porch_and_breezeway_sqft": 629,
+    "rear_covered_patio_sqft": 704,
+    "level2_inset_balcony_sqft": 124,
+    "uncovered_multi_tier_rear_deck_sqft": 467,
+    "ground_footprint_under_roof_sqft": 4400,
+    "total_under_roof_sqft": 5349
   },
-  {
-   "title": "PDF Construction Set",
-   "price": "1600.00",
-   "vid": "45434049953849"
-  }
- ],
- "gallery_count": 7,
- "hero_source_img": 6,
- "filter_style": "modern"
+  "program_counts": {
+    "bedrooms": 4,
+    "bedrooms_note": "Main-Level Primary Suite (15'x14') + Main-Level Bedroom 2 (12'x11') + Upstairs Bedrooms 3 & 4 (13'x10' each) + Dedicated Main-Level Home Office (10'x7') + Upstairs Vaulted Loft (28'x14')",
+    "full_bathrooms": 3,
+    "half_bathrooms": 1,
+    "bathrooms_display": "3.5 Bathrooms (Main-Level Primary En-Suite Bath + Main-Level Full Bath 2 + Main-Level Breezeway Guest Powder Room + Upstairs Full Bath 3)",
+    "kitchens": 1,
+    "kitchens_note": "Gourmet Center-Island Kitchen (12'x20') w/ Walk-In Pantry & Dedicated Freezer Alcove Opening to Vaulted Great Room",
+    "garage_bays": 2,
+    "garage_bays_note": "576 SF Gross (24'-0\" x 24'-0\", 529 SF Clear) 2-Bay Garage Connected via 16'x24' Open Vaulted Breezeway w/ Rear Glass Overhead Door",
+    "window_count": 39,
+    "door_count": 32,
+    "casework_element_count": 65,
+    "plumbing_fixture_count": 16
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "108'-3\" x 78'-8\"",
+    "overall_footprint_with_eaves_note": "108'-3\" x 78'-8\" overall barndominium envelope including two-story main barn wing, 43-ft covered front porch, 16x24 breezeway, 24x24 two-bay garage, 80-ft covered rear patio, and multi-tier rear hillside deck (4,400 SF main ground slab under roof)",
+    "overall_width_ft": 108.25,
+    "overall_depth_ft": 78.7,
+    "ridge_height_display": "27'-1\"",
+    "ridge_height_ft": 27.08,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 10.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.0",
+        "elevation": 20.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Two-Story Modern Hill Country Barndominium (27'-1\" Peak, Light Ash-Grey Vertical Standing-Seam Metal Cladding & Gable Roofs, Burnished-Slate Trim & Windows, Dark Walnut Shutters & Garage Doors, Stacked Limestone Front Porch Wainscot, and Warm-Cedar Recessed Upper Balcony)",
+    "double_height_vaulted_great_room_with_corner_fireplace_and_loft_overlook": true,
+    "open_vaulted_16x24_pass_through_breezeway_with_rear_glass_overhead_door": true,
+    "recessed_warm_cedar_level_2_inset_balcony_under_vaulted_timber_gable": true,
+    "elevated_multi_tier_steel_and_cedar_hillside_rear_deck_and_80ft_covered_patio": true,
+    "two_main_level_bedrooms_plus_dedicated_home_office_and_two_upstairs_bedrooms": true
+  },
+  "shopify_tags": [
+    "Two Story Barndominium",
+    "Sloped Lot Hillside Deck",
+    "Breezeway Garage",
+    "4 Bedrooms",
+    "3.5 Bathrooms",
+    "Home Office",
+    "Upstairs Loft",
+    "Inset Upper Balcony",
+    "2 Car Garage",
+    "3315 Sq Ft Living",
+    "3891 Sq Ft Enclosed",
+    "5349 Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "3315",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "2491",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "824",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "1924",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "576",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "5349",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "4",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "3.5 (Primary Spa + L1 Full + Powder + L2 Full)",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "108'-3\" x 78'-8\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "27'-1\"",
+      "type": "single_line_text_field"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_enclosed_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 11673.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-YORKCREEK-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "11673.00",
+        "sku": "BH-YORKCREEK-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "number": "1",
+      "name": "Vaulted Double-Height Great Room w/ Corner Stone Fireplace, Gourmet Island Kitchen & Open Dining Core",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 1223.9,
+      "approx_clear_dims_ft": "25.0' x 32.0' Great Room + 12.0' x 20.0' Kitchen"
+    },
+    {
+      "number": "15-16",
+      "name": "Walk-In Kitchen Pantry & Dedicated Freezer Alcove (#15 = 39.6 SF + #16 = 5.4 SF)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 44.9,
+      "approx_clear_dims_ft": "6.1' x 6.5'"
+    },
+    {
+      "number": "2",
+      "name": "Main-Level Primary Suite Bedroom w/ Private Entry Hall",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 245.1,
+      "approx_clear_dims_ft": "15.0' x 14.0'"
+    },
+    {
+      "number": "4-8",
+      "name": "Primary En-Suite Bathroom w/ Dual Vanity, Oversized Walk-In Tile Shower, Private WC & Dual Linen Closets",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 121.2,
+      "approx_clear_dims_ft": "13.0' x 10.0'"
+    },
+    {
+      "number": "3",
+      "name": "Primary Suite Oversized Walk-In Wardrobe Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 106.0,
+      "approx_clear_dims_ft": "19.4' x 5.8'"
+    },
+    {
+      "number": "19-20",
+      "name": "Main-Level Bedroom 2 & Reach-In Closet (#19 = 130.1 SF + #18/#20 = 23.1 SF)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 153.2,
+      "approx_clear_dims_ft": "12.0' x 11.0'"
+    },
+    {
+      "number": "17",
+      "name": "Main-Level Full Bathroom 2 (Walk-In Shower Serving Bedroom 2 & Office)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 59.5,
+      "approx_clear_dims_ft": "11.9' x 5.0'"
+    },
+    {
+      "number": "14",
+      "name": "Dedicated Main-Level Home Office / Study off Entry",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 70.0,
+      "approx_clear_dims_ft": "10.0' x 7.0'"
+    },
+    {
+      "number": "10",
+      "name": "Mudroom & Utility Laundry Room w/ Sink & Washer/Dryer off Breezeway",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 98.6,
+      "approx_clear_dims_ft": "15.8' x 6.0'"
+    },
+    {
+      "number": "9",
+      "name": "Guest Powder Room (Half Bath off Breezeway & Mudroom)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 33.5,
+      "approx_clear_dims_ft": "5.8' x 5.8'"
+    },
+    {
+      "number": "22",
+      "name": "Level 2 Vaulted Loft, Game Lounge & Catwalk Gallery Overlooking Double-Height Great Room",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 460.4,
+      "approx_clear_dims_ft": "28.0' x 14.0' Loft + Balcony Hall"
+    },
+    {
+      "number": "23-26",
+      "name": "Level 2 Bedroom 3 & Dual Closets (#23 = 142.1 SF + #25/#26 = 15.6 SF)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 157.7,
+      "approx_clear_dims_ft": "13.0' x 10.0'"
+    },
+    {
+      "number": "24-27",
+      "name": "Level 2 Bedroom 4 & Walk-In Closet (#24 = 126.2 SF + #27 = 18.4 SF)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 144.6,
+      "approx_clear_dims_ft": "13.0' x 10.0'"
+    },
+    {
+      "number": "28-29",
+      "name": "Level 2 Full Bathroom 3 (Tub/Shower Combo & Linen Closet)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 60.7,
+      "approx_clear_dims_ft": "12.7' x 5.0'"
+    },
+    {
+      "number": "11",
+      "name": "Two-Bay Detached-Link Garage w/ Twin Glass-Lite Wood-Grain Overhead Doors",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1",
+      "area_sqft": 529.0,
+      "approx_clear_dims_ft": "24.0' x 24.0' Gross (576 SF)"
+    },
+    {
+      "number": "12",
+      "name": "Covered Limestone-Wainscot Front Entry Patio (43'x6') & Open Vaulted Pass-Through Breezeway (16'x24')",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 629.5,
+      "approx_clear_dims_ft": "43.0' x 6.0' Porch + 16.0' x 24.0' Breezeway"
+    },
+    {
+      "number": "13",
+      "name": "80-Foot Covered Rear Patio Overlooking Sloped Hillside",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 703.9,
+      "approx_clear_dims_ft": "80.0' x 8.0'"
+    },
+    {
+      "number": "21",
+      "name": "Level 2 Recessed Warm-Cedar Vaulted Inset Balcony",
+      "zone_type": "covered_balcony",
+      "level": "Level 2",
+      "area_sqft": 124.1,
+      "approx_clear_dims_ft": "18.0' x 7.0'"
+    },
+    {
+      "number": "D1-D2",
+      "name": "Elevated Multi-Tier Steel & Warm-Cedar Hillside Rear Deck & Stairs",
+      "zone_type": "uncovered_deck",
+      "level": "Level 1",
+      "area_sqft": 467.1,
+      "approx_clear_dims_ft": "18.0' x 19.5' Lower Deck + 16.0' x 8.0' Mid Landing"
+    }
+  ],
+  "plan_zone_labels": [
+    "Double-Height Gathering Core & Work Wing: 25'x32' Vaulted Great Room w/ Corner Fireplace, 12'x20' Gourmet Island Kitchen w/ Walk-In Pantry, 10'x7' Main-Level Office, and Main-Level Bedroom 2 (12'x11') + Full Bath 2",
+    "Private East Main-Level Primary Suite & Mudroom Core: 15'x14' Primary Bedroom, Spa Bath w/ Oversized Walk-In Shower & Private WC, Large Walk-In Wardrobe, Utility/Laundry Room & Breezeway Powder Bath",
+    "Level 2 Loft, Upper Bedrooms & Inset Balcony: 28'x14' Vaulted Loft Overlooking Great Room, Bedrooms 3 & 4 (13'x10' each), Full Bath 3, and 18'x7' Recessed Warm-Cedar Inset Balcony",
+    "Breezeway, 2-Bay Garage & Hillside Outdoor Living: 43'x6' Limestone-Wainscot Front Patio, 16'x24' Open Vaulted Breezeway, 24'x24' Two-Bay Garage, 80'x8' Covered Back Patio & 467 SF Elevated Multi-Tier Steel & Cedar Rear Deck"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://cdn.shopify.com/videos/c/vp/c8a17bcfd6b944098121ebe22cb2fdec/c8a17bcfd6b944098121ebe22cb2fdec.HD-720p-1.6Mbps-61378170.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/bases/The_York_Creek_Base_01_Exterior_Front_Corner_SE_Porch_Breezeway_Garage_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/bases/The_York_Creek_Base_02_Exterior_Front_Elevation_South_Full_Span_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/bases/The_York_Creek_Base_03_Exterior_Front_Corner_SW_Two_Story_Gable_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/bases/The_York_Creek_Base_04_Exterior_Rear_Corner_NW_Inset_Balcony_And_Deck_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/bases/The_York_Creek_Base_05_Exterior_Rear_Elevation_North_Multi_Tier_Deck_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/bases/The_York_Creek_Base_06_Exterior_Rear_Corner_NE_Deck_And_Vaulted_Breezeway_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/bases/The_York_Creek_Base_07_Exterior_East_Garage_Court_And_Front_Porch_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/bases/The_York_Creek_Base_08_Exterior_West_Two_Story_Barn_Profile_60FOV.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/The_York_Creek_Enhanced_01_Exterior_Front_Corner_SE_Porch_Breezeway_Garage_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/The_York_Creek_Enhanced_02_Exterior_Front_Elevation_South_Full_Span_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/The_York_Creek_Enhanced_03_Exterior_Front_Corner_SW_Two_Story_Gable_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/The_York_Creek_Enhanced_04_Exterior_Rear_Corner_NW_Inset_Balcony_And_Deck_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/The_York_Creek_Enhanced_05_Exterior_Rear_Elevation_North_Multi_Tier_Deck_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/The_York_Creek_Enhanced_06_Exterior_Rear_Corner_NE_Deck_And_Vaulted_Breezeway_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/The_York_Creek_Enhanced_07_Exterior_East_Garage_Court_And_Front_Porch_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/The_York_Creek_Enhanced_08_Exterior_West_Two_Story_Barn_Profile_60FOV.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 2491,
+        "garage_sqft": 576,
+        "porch_sqft": 1800,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/The_York_Creek_Floor_Plan_Level_1.png"
+      },
+      {
+        "level": "Level 2 (Vaulted Loft, Bedrooms 3 & 4, Full Bath 3 & Inset Balcony)",
+        "living_sqft": 824,
+        "garage_sqft": 0,
+        "porch_sqft": 124,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_york_creek/The_York_Creek_Floor_Plan_Level_2.png"
+      }
+    ]
+  },
+  "shopify_handle": "york-creek-barndominium-plan-modern-farmhouse-steel-framed-4-bed-3-5-baths-design-blueprints",
+  "variants": [
+    {
+      "title": "PDF Study Set (Not For Construction)",
+      "price": "99.00",
+      "vid": "45434049986617"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "1600.00",
+      "vid": "45434049953849"
+    }
+  ],
+  "filter_style": "hill_country"
 }
