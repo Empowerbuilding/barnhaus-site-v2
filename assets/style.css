@@ -539,6 +539,7 @@ body.bh-overlay-open #lb-make-it-yours{display:none!important}
 
 /* ============ v32: mobile feats — single-row swipe strip (was 6 stacked rows) ============ */
 @media(max-width:720px){
+  .dcols>*{min-width:0}
   .feats{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px -20px 2px;padding:0 20px 6px;scroll-padding-left:20px;scrollbar-width:none}
   .feats::-webkit-scrollbar{display:none}
   .feats .feat{max-width:none;overflow:visible;text-overflow:clip;flex:0 0 auto}
