@@ -352,6 +352,12 @@ body.pdp .detail-head h3{font-size:clamp(26px,4vw,40px)}
 /* v21: Style This Image — quiet high-end pill, bottom-center on ALL viewports (the >=900px right-side position stacked it on top of the next-arrow) */
 #lb-make-it-yours{display:none;position:fixed;bottom:150px;left:50%;transform:translateX(-50%);z-index:10000;background:rgba(20,20,20,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#E8C468;border:1px solid rgba(184,134,11,.55);border-radius:999px;padding:12px 28px;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 10px 30px rgba(0,0,0,.5);cursor:pointer;white-space:nowrap;font-family:inherit;transition:border-color .2s,background .2s,color .2s}
 #lb-make-it-yours:hover,#lb-make-it-yours:focus-visible{border-color:#DAA520;background:rgba(184,134,11,.18);color:#F4D78A;outline:none}
+/* v34: desktop — reserve a bottom strip so the Style pill never overlaps the photo (mobile already clears via 72vh cap) */
+@media(min-width:900px){
+  .lightbox img{max-height:82vh}
+  #lb-make-it-yours{bottom:22px}
+  #lb-compare-bar{bottom:80px!important}
+}
 @media(min-width:900px){
   #sd-inner input,#sd-inner textarea{max-width:460px;display:block;margin-left:auto;margin-right:auto}
   #sd-inner .sd-btn-row{max-width:460px;margin-left:auto;margin-right:auto}
