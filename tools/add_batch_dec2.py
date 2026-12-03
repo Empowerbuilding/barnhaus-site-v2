@@ -15,7 +15,7 @@ PLANS = [
          related=['industry', 'evergreen', 'medina_shores'],
          handle='the-shoal-modern-industrial-barndominium-plan-with-shop',
          study=45854012964921, full=45854012932153, full_price=1600),
-    dict(slug='ranch_view', folder='the_ranch_view', style='modern',       hero='05',
+    dict(slug='ranch_view', folder='the_ranch_view', style='modern',       hero='04',
          related=['bedrock', 'copper_ridge', 'vanaheim'],
          handle='the-ranch-view',
          study=45856479903801, full=45856479936569, full_price=1600),
