@@ -251,7 +251,7 @@ for plan in PLANS:
     # ---------- card ----------
     arch_short = dp['archetype'][:135].rstrip(' ,') + '…'
     baths_chip = f"{pc['full_bathrooms']}F+{pc['half_bathrooms']}H" if pc.get('half_bathrooms') else f"{pc['full_bathrooms']}F"
-    card = f'''      <article class="card" data-style="{style}">
+    card = f'''      <article class="card" data-style="{style}" data-living="{sq['living_sqft_total']}">
         <a href="plans/{slug}/" class="card-img" aria-label="View {disp}">
           <img src="/assets/plans/{slug}/hero.webp{vb}" alt="{disp} — exterior" loading="lazy">
           <span class="badge-code">{code}</span>

@@ -305,7 +305,8 @@ def card(slug, disp, style_tag, style_key, arch, specs, badges, hero_v=''):
       'car': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7l-2 5z"/><path d="M4 12h16"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg>'}
     for (val, lab, ic) in specs:
         spec_html += f'            <div class="spec">{icons[ic]}<b>{val}</b><span>{lab}</span></div>\n'
-    return (f'''      <article class="card" data-style="{style_key}">
+    living = next((re.search(r'([0-9][0-9,]*)', v).group(1).replace(',', '') for (lab, v) in specs if lab == 'Living area'), '')
+    return (f'''      <article class="card" data-style="{style_key}" data-living="{living}">
         <a href="plans/{slug}/" class="card-img" aria-label="View {disp}">
           <img src="/assets/plans/{slug}/hero.webp{hero_v}" alt="{disp} — exterior" loading="lazy">{bv}
         </a>
