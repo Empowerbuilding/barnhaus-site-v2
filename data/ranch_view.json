@@ -1,0 +1,407 @@
+{
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "The Ranch View",
+  "slug": "the_ranch_view",
+  "plan_code": "BH-RNV-2968",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\The Ranch View\\The Ranch View - Marketing Test.rvt",
+  "stories": 2,
+  "archetype": "Modern Texas Barndominium Ranch Compound w/ 2,279 SF Conditioned Living (3 Bedrooms, 2 Full Baths, Vaulted Stone-Fireplace Great Room, Gourmet Island Kitchen + Conditioned 180 SF Craft Studio & 120 SF Workout Gym), 689 SF Angled 2-Bay Garage, 1,171 SF Covered Porches/Twin-Tub Spa Patio & 723 SF Second-Story Vaulted Observation Loft",
+  "sqft_breakdown": {
+    "living_sqft_total": 2279,
+    "level1_living_sqft": 2279,
+    "level2_living_sqft": 0,
+    "net_interior_room_sum_sqft": 1887,
+    "garage_enclosed_sqft": 689,
+    "garage_clear_interior_sqft": 641,
+    "total_enclosed_sqft": 2968,
+    "porch_and_deck_sqft": 1894,
+    "front_covered_porch_sqft": 42,
+    "rear_covered_patio_sqft": 805,
+    "east_studio_porch_sqft": 204,
+    "primary_spa_patio_sqft": 120,
+    "upper_covered_deck_sqft": 723,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 4139,
+    "total_under_roof_sqft": 4862
+  },
+  "program_counts": {
+    "bedrooms": 3,
+    "bedrooms_note": "3 Private West-Wing Bedrooms (239 SF Primary Suite + 150 SF Bedroom 2 + 159 SF Bedroom 3) plus 2 Conditioned Detached Flex Studios (180 SF Craft Studio + 120 SF Workout Gym) & 723 SF Second-Story Vaulted Observation Loft",
+    "full_bathrooms": 2,
+    "half_bathrooms": 0,
+    "bathrooms_display": "2 Full Bathrooms + Private Vaulted Outdoor Twin-Tub Spa Patio (Primary En-Suite w/ Dual Vanities, Slate Walk-In Shower & Direct Spa Patio Door + Full Hall Bath 2)",
+    "garage_bays": 2,
+    "garage_bays_note": "Angled 2-Bay Garage (689 SF Gross / 641 SF Clear, 13'-6\" Ceiling) Connected via Covered Breezeway & Backing to Conditioned Craft and Workout Studios",
+    "window_count": 29,
+    "door_count": 26,
+    "lighting_fixture_count": 221,
+    "casework_element_count": 40,
+    "plumbing_fixture_count": 13
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "128'-9\" x 90'-0\"",
+    "overall_footprint_with_eaves_note": "128'-9\" x 90'-0\" overall roof, spa patio & angled garage/studio compound envelope (113'-8\" x 86'-6\" enclosed wall span)",
+    "overall_width_ft": 128.72,
+    "overall_depth_ft": 90.01,
+    "ridge_height_display": "28'-11\"",
+    "ridge_height_ft": 28.92,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 10.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.0",
+        "elevation": 20.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Steel & Timber Compound (28'-11\" Second-Story Observation Loft Canopy Ridge, Matte-Black Standing-Seam Metal Roofs, Honey-Cedar Soffits, Matte Charcoal-Black Vertical Board-and-Batten Siding & Grey Texas Fieldstone Wainscot)",
+    "second_story_723_sf_vaulted_observation_loft_deck": true,
+    "vaulted_great_room_with_texas_fieldstone_fireplace_and_led_shelves": true,
+    "gourmet_island_kitchen_with_walk_in_pantry": true,
+    "primary_suite_with_private_vaulted_twin_tub_outdoor_spa_patio": true,
+    "detached_conditioned_craft_and_workout_studios": true,
+    "angled_two_bay_garage_connected_by_covered_breezeway": true,
+    "expansive_1894_sf_covered_porches_breezeway_and_observation_loft": true
+  },
+  "shopify_tags": [
+    "Texas Barndominium Compound",
+    "Modern Ranch House Plan",
+    "Observation Loft",
+    "3 Bedrooms Plus 2 Studios",
+    "2 Bathrooms",
+    "Craft Studio",
+    "Home Gym Workout Studio",
+    "Outdoor Spa Patio",
+    "Vaulted Great Room",
+    "Angled 2 Car Garage",
+    "Covered Breezeway",
+    "Board and Batten and Stone",
+    "2279 Sq Ft Living",
+    "2968 Sq Ft Enclosed",
+    "4862 Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "2279",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "2279",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "0",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "1894",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "689",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "4862",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "3",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "2 Full + Outdoor Spa Patio",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "128'-9\" x 90'-0\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "28'-11\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_enclosed_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 8904.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-THERANCHVIEW-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "8904.00",
+        "sku": "BH-THERANCHVIEW-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "number": "1",
+      "name": "Vaulted Great Room, Dining Gallery & Gourmet Island Kitchen w/ Stone Fireplace & LED Floating Shelves",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 565.7,
+      "approx_clear_dims_ft": "30.0' x 19.0' (Vaulted)"
+    },
+    {
+      "number": "2",
+      "name": "Walk-In Kitchen Pantry w/ Custom Built-In Shelving",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 46.8,
+      "approx_clear_dims_ft": "5.2' x 9.0' (10'-0\" Ceiling)"
+    },
+    {
+      "number": "3",
+      "name": "Dedicated Mechanical / MEP Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 15.8,
+      "approx_clear_dims_ft": "5.2' x 3.0' (10'-0\" Ceiling)"
+    },
+    {
+      "number": "4",
+      "name": "Angled Utility / Laundry Mudroom Connector (Washer, Dryer & Breezeway Door)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 50.1,
+      "approx_clear_dims_ft": "9.0' x 5.6' (9'-0\" Ceiling)"
+    },
+    {
+      "number": "5",
+      "name": "West Bedroom Wing Gallery Hallway",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 132.7,
+      "approx_clear_dims_ft": "4.0' x 26.8' + Foyer Alcove"
+    },
+    {
+      "number": "6",
+      "name": "Primary Suite Bedroom (Master) w/ French Doors to Vaulted Rear Porch",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 238.9,
+      "approx_clear_dims_ft": "18.4' x 13.0' (10'-0\" Ceiling)"
+    },
+    {
+      "number": "7",
+      "name": "Primary En-Suite Bathroom (M Bath) w/ Dual Vanities, Slate Walk-In Shower, WC & Spa Patio Door",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 79.0,
+      "approx_clear_dims_ft": "7.8' x 10.5' (10'-0\" Ceiling)"
+    },
+    {
+      "number": "8",
+      "name": "Primary Walk-In Closet (M Clt) w/ Custom Wood Built-In Shelving",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 61.7,
+      "approx_clear_dims_ft": "5.9' x 10.5' (10'-0\" Ceiling)"
+    },
+    {
+      "number": "9",
+      "name": "Secondary Bedroom 2 (Bed 2) + Walk-In Closet 2 (Clt 2)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 164.3,
+      "approx_clear_dims_ft": "14.0' x 12.0' (10'-0\" Ceiling)"
+    },
+    {
+      "number": "10",
+      "name": "Secondary Bedroom 3 (Bed 3) + Reach-In Closet 3 (Clt 3)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 173.5,
+      "approx_clear_dims_ft": "14.0' x 14.0' (10'-0\" Ceiling)"
+    },
+    {
+      "number": "11",
+      "name": "Full Bathroom 2 (Bath 2) w/ Single Vanity, WC & Tile Tub/Shower Alcove",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 58.2,
+      "approx_clear_dims_ft": "5.8' x 10.3' (10'-0\" Ceiling)"
+    },
+    {
+      "number": "12",
+      "name": "Detached Studio Wing \u2014 Conditioned Craft Studio / Flex Office w/ French Doors to East Porch",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 180.0,
+      "approx_clear_dims_ft": "15.0' x 12.0' (10'-0\" Ceiling)"
+    },
+    {
+      "number": "13",
+      "name": "Detached Studio Wing \u2014 Conditioned Workout Gym / Flex Studio w/ French Doors to East Porch",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 120.0,
+      "approx_clear_dims_ft": "10.0' x 12.0' (10'-0\" Ceiling)"
+    },
+    {
+      "number": "14",
+      "name": "Angled Two-Bay Garage (13'-6\" Ceiling, Twin Matte-Black Overhead Doors)",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1",
+      "area_sqft": 640.7,
+      "approx_clear_dims_ft": "25.3' x 25.3' Clear (689 SF Gross)"
+    },
+    {
+      "number": "15",
+      "name": "Vaulted Covered Rear Porch & Breezeway Connector to Garage/Loft Stair",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 804.5,
+      "approx_clear_dims_ft": "L-Shaped Wrap + Breezeway"
+    },
+    {
+      "number": "16",
+      "name": "Covered East Studio Porch (Outside Craft & Workout Studios)",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 204.3,
+      "approx_clear_dims_ft": "27.5' x 7.4'"
+    },
+    {
+      "number": "17",
+      "name": "Private Vaulted Primary Outdoor Spa Patio w/ Twin Soaking Tubs",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 120.4,
+      "approx_clear_dims_ft": "8.9' x 13.5' (Vaulted)"
+    },
+    {
+      "number": "18",
+      "name": "Vaulted Covered Front Entry Porch",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 41.7,
+      "approx_clear_dims_ft": "10.0' x 4.2' (Vaulted)"
+    },
+    {
+      "number": "19",
+      "name": "Second-Story Vaulted Open-Air Observation Loft & Horizon Deck (Above Garage via 24-Riser Exterior Steel Stair)",
+      "zone_type": "covered_upper_deck",
+      "level": "Level 2",
+      "area_sqft": 723.3,
+      "approx_clear_dims_ft": "26.9' x 26.9' (Vaulted Canopy)"
+    }
+  ],
+  "plan_zone_labels": [
+    "Central Vaulted Living & Culinary Core: 30'x19' Vaulted Great Room, Dining & Gourmet Slate-Navy Island Kitchen w/ Texas Fieldstone Fireplace, LED-Backlit Floating Wood Shelves, Walk-In Pantry & Angled Laundry/Utility Connector",
+    "Private West Bedroom & Spa Wing: 239 SF Primary Suite w/ Rear Porch French Doors, Dual-Vanity En-Suite Bath, Custom Wood Walk-In Closet & Private Vaulted Twin-Tub Outdoor Spa Patio + Bedrooms 2 & 3 and Full Bath 2",
+    "Angled East Garage & Studio Wing: Covered Stone-Wainscot Breezeway Leading to 689 SF (13'-6\" Ceiling) 2-Bay Garage + Conditioned 180 SF Craft Studio, Conditioned 120 SF Workout Gym & 204 SF East Studio Porch",
+    "Second-Story Vaulted Observation Loft: 24-Riser Exterior Steel Stair Ascending to 723 SF Open-Air Horizon Deck w/ Honey-Cedar Vaulted Canopy, Dual Fans & Cable Railings Overlooking the Estate"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_01_Exterior_Front_Corner_SE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_02_Exterior_South_Full_Span_Broadside_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_03_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_04_Exterior_Rear_Corner_NW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_05_Exterior_Rear_Corner_NE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_06_Vaulted_Great_Room_Stone_Fireplace_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_07_Gourmet_Kitchen_And_Vaulted_Gallery.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_08_Gourmet_Waterfall_Island_Kitchen_Close.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_09_Great_Room_And_Rear_Covered_Porch_Glass.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_10_Primary_Suite_Bedroom_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_11_Primary_Ensuite_Shower_And_WalkIn_Closet.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_12_Secondary_Bedroom3_Suite_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_13_Covered_Breezeway_And_Exterior_Stair_Base.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_14_Two_Bay_Garage_Craft_And_Workout_Studios.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/bases/The_Ranch_View_Base_15_Second_Story_Vaulted_Observation_Loft_Hero.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_01_Exterior_Front_Corner_SE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_02_Exterior_South_Full_Span_Broadside_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_03_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_04_Exterior_Rear_Corner_NW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_05_Exterior_Rear_Corner_NE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_06_Vaulted_Great_Room_Stone_Fireplace_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_07_Gourmet_Kitchen_And_Vaulted_Gallery.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_08_Gourmet_Waterfall_Island_Kitchen_Close.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_09_Great_Room_And_Rear_Covered_Porch_Glass.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_10_Primary_Suite_Bedroom_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_11_Primary_Ensuite_Shower_And_WalkIn_Closet.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_12_Secondary_Bedroom3_Suite_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_13_Covered_Breezeway_And_Exterior_Stair_Base.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_14_Two_Bay_Garage_Craft_And_Workout_Studios.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Enhanced_15_Second_Story_Vaulted_Observation_Loft_Hero.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 2279,
+        "garage_sqft": 689,
+        "porch_sqft": 1171,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Floor_Plan_Level_1.png"
+      },
+      {
+        "level": "Level 2 (Vaulted Observation Loft)",
+        "living_sqft": 0,
+        "garage_sqft": 0,
+        "porch_sqft": 723,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_ranch_view/The_Ranch_View_Floor_Plan_Level_2.png"
+      }
+    ]
+  },
+  "filter_style": "modern",
+  "shopify_handle": "the-ranch-view",
+  "variants": [
+    {
+      "title": "PDF Study Set",
+      "price": "99.00",
+      "vid": 45856479903801
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "1600.00",
+      "vid": 45856479936569
+    }
+  ]
+}

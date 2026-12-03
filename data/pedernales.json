@@ -1,39 +1,386 @@
 {
- "source": "shopify_store",
- "slug": "pedernales",
- "name": "The Pedernales",
- "style": "Modern Farmhouse",
- "archetype": "Modern Farmhouse Plan",
- "beds": "4",
- "baths": null,
- "sqft": null,
- "feats": [
-  "Barndominium",
-  "Metal Framing",
-  "Mid Century",
-  "Mid Century Modern",
-  "River Home",
-  "Riverfront Home"
- ],
- "video": {
-  "type": "mp4",
-  "url": "https://cdn.shopify.com/videos/c/vp/4a47bd3f03e64efb94b7abf12614e1f4/4a47bd3f03e64efb94b7abf12614e1f4.HD-720p-1.6Mbps-61378157.mp4"
- },
- "handle": "the-pedernales-barndominium-4-bedrooms-3-baths-2-973-sf-living-riverfront-home-design-blueprints",
- "store_url": "https://store.barnhaussteelbuilders.com/products/the-pedernales-barndominium-4-bedrooms-3-baths-2-973-sf-living-riverfront-home-design-blueprints",
- "variants": [
-  {
-   "title": "PDF Study Set (Not For Construction)",
-   "price": "99.00",
-   "vid": "45434011680825"
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "The Pedernales",
+  "slug": "the_pedernales",
+  "plan_code": "BH-PED-4149",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\The Pedernales\\The Pedernales - Marketing Test.rvt",
+  "stories": 1,
+  "archetype": "Single-Story Modern Hill Country Stucco & Steel Barndominium Ranch w/ 3,098 SF Conditioned Living (4 Bedrooms, 3.5 Baths, Vaulted Clerestory Great Room, 15-Ft Waterfall-Island Kitchen, Butler's Pantry & Laundry-to-Closet Primary Wing), 1,051 SF Side-Entry 2-Bay Garage + Shop & 959 SF Covered Porches",
+  "sqft_breakdown": {
+    "living_sqft_total": 3098,
+    "level1_living_sqft": 3098,
+    "level2_living_sqft": 0,
+    "net_interior_room_sum_sqft": 2784,
+    "garage_enclosed_sqft": 1051,
+    "total_enclosed_sqft": 4149,
+    "porch_and_deck_sqft": 959,
+    "front_covered_porch_sqft": 383,
+    "rear_covered_patio_sqft": 576,
+    "upper_covered_deck_sqft": 0,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 5108,
+    "total_under_roof_sqft": 5108
   },
-  {
-   "title": "PDF Construction Set",
-   "price": "1600.00",
-   "vid": "45434011648057"
-  }
- ],
- "gallery_count": 6,
- "hero_source_img": 1,
- "filter_style": "farmhouse"
+  "program_counts": {
+    "bedrooms": 4,
+    "bedrooms_note": "4 Main-Level Split Bedrooms (Private East Primary Suite + West Wing w/ En-Suite Guest Bedroom 2, Bedroom 3 & Bedroom 4)",
+    "full_bathrooms": 3,
+    "half_bathrooms": 1,
+    "bathrooms_display": "3.5 Bathrooms (Primary En-Suite w/ Dual Vanities & Dual-Head Glass Shower + Bedroom 2 En-Suite + 72-In Double-Vanity Jack-and-Jill Bath 3 + Rear-Patio Pool Half Bath)",
+    "garage_bays": 2,
+    "garage_bays_note": "Side-Entry Two-Bay Garage (18'x10' Double Bay + 10'x10' Single Bay) plus Dedicated Storage / Shop Zone inside 1,051 SF (28' x 36') Garage Wing",
+    "window_count": 36,
+    "door_count": 26,
+    "lighting_fixture_count": 103,
+    "casework_element_count": 60,
+    "plumbing_fixture_count": 24
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "96'-0\" x 66'-5\"",
+    "overall_footprint_with_eaves_note": "96'-0\" x 66'-5\" overall roof & covered porch envelope (92'-0\" x 62'-5\" enclosed H-shaped ranch slab)",
+    "overall_width_ft": 96.0,
+    "overall_depth_ft": 66.42,
+    "ridge_height_display": "23'-6\"",
+    "ridge_height_ft": 23.54,
+    "levels": [
+      {
+        "id": 364856,
+        "name": "Level 0",
+        "elevation": -5.0
+      },
+      {
+        "id": 30,
+        "name": "Level 1 Area",
+        "elevation": 0.0
+      },
+      {
+        "id": 9946,
+        "name": "Level 2",
+        "elevation": 11.0
+      },
+      {
+        "id": 364585,
+        "name": "Level 3",
+        "elevation": 21.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Clear-Span Steel Frame (23'-7\" Clerestory Monitor Ridge, Matte-Black Standing-Seam Metal Roof & Timber Soffits) + Smooth Light Warm-Grey Stucco Exterior & Stucco Chimney",
+    "raised_clerestory_monitor_vaulted_great_room": true,
+    "gourmet_15ft_waterfall_island_kitchen_with_coffee_zone": true,
+    "walk_through_butlers_pantry": true,
+    "split_primary_wing_with_laundry_to_closet_pass_through": true,
+    "dedicated_pool_patio_half_bath": true,
+    "side_entry_two_bay_garage_with_storage_shop": true,
+    "expansive_959_sf_front_and_rear_covered_patios": true
+  },
+  "shopify_tags": [
+    "Hill Country Modern Ranch",
+    "Stucco Barndominium",
+    "Single Story",
+    "4 Bedrooms",
+    "3.5 Bathrooms",
+    "Clerestory Monitor Roof",
+    "Vaulted Great Room",
+    "15 Ft Kitchen Island",
+    "Butlers Pantry",
+    "Side Entry 2 Car Garage",
+    "Pool Bath",
+    "3098 Sq Ft Living",
+    "1051 Sq Ft Garage",
+    "4149 Sq Ft Enclosed",
+    "5108 Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "3098",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "3098",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "0",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "959",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "1051",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "5108",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "4",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "3 Full, 1 Half",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "96'-0\" x 66'-5\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "23'-6\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_enclosed_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 12447.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-THEPEDERNALES-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "12447.00",
+        "sku": "BH-THEPEDERNALES-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "number": "1",
+      "name": "Vaulted Clerestory Great Room & Open Dining Gallery w/ Stucco Fireplace & Built-Ins",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 728.0,
+      "approx_clear_dims_ft": "28.0' x 26.0'"
+    },
+    {
+      "number": "2",
+      "name": "Gourmet Kitchen w/ 15-Ft Stone Waterfall Island, 36-In Range/Hood & Coffee Bar",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 296.0,
+      "approx_clear_dims_ft": "10.0' x 26.0' + Coffee Zone"
+    },
+    {
+      "number": "3",
+      "name": "Walk-Through Butler's Pantry w/ Custom Floating Shelving",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 68.0,
+      "approx_clear_dims_ft": "5.5' x 12.3'"
+    },
+    {
+      "number": "4",
+      "name": "Main-Level Primary Suite Bedroom (Master)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 225.0,
+      "approx_clear_dims_ft": "15.0' x 15.0'"
+    },
+    {
+      "number": "5",
+      "name": "Primary En-Suite Bathroom w/ Dual Floating Vanities, Makeup Counter, Dual-Head Glass Shower & Private WC",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 180.0,
+      "approx_clear_dims_ft": "12.0' x 15.0'"
+    },
+    {
+      "number": "6",
+      "name": "Primary Suite Walk-In Closet (M Closet) w/ Built-In Drawers, Shoe Tower & Laundry Pass-Through",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 90.0,
+      "approx_clear_dims_ft": "10.0' x 9.0'"
+    },
+    {
+      "number": "7",
+      "name": "Utility / Laundry Room w/ Washer, Dryer, Folding Counter & Upper Cabinetry",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 100.0,
+      "approx_clear_dims_ft": "10.0' x 10.0'"
+    },
+    {
+      "number": "8",
+      "name": "Mudroom / Entry Drop Zone w/ Live-Edge Wood Bench & Coat Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 92.0,
+      "approx_clear_dims_ft": "13.5' x 6.8'"
+    },
+    {
+      "number": "9",
+      "name": "Pool / Rear Patio Powder Half Bath w/ Exterior Patio Door",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 34.0,
+      "approx_clear_dims_ft": "4.8' x 7.0'"
+    },
+    {
+      "number": "10",
+      "name": "Bedroom 2 Guest Suite w/ Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 182.0,
+      "approx_clear_dims_ft": "14.0' x 13.0'"
+    },
+    {
+      "number": "11",
+      "name": "En-Suite Bathroom 2 (Bath 2) w/ Floating Vanity, WC & Walk-In Tile Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 56.0,
+      "approx_clear_dims_ft": "10.2' x 5.5'"
+    },
+    {
+      "number": "12",
+      "name": "Bedroom 3 w/ Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 144.0,
+      "approx_clear_dims_ft": "12.0' x 12.0'"
+    },
+    {
+      "number": "13",
+      "name": "Jack-and-Jill Full Bathroom 3 (Bath 3) w/ 72-In Floating Double Vanity, WC & Alcove Tub/Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 88.0,
+      "approx_clear_dims_ft": "16.3' x 5.4'"
+    },
+    {
+      "number": "14",
+      "name": "Bedroom 4 w/ Reach-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 144.0,
+      "approx_clear_dims_ft": "12.0' x 12.0'"
+    },
+    {
+      "number": "15",
+      "name": "Side-Entry Two-Bay Garage & Storage/Shop (18'x10' + 10'x10' Overhead Doors)",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1",
+      "area_sqft": 1051.0,
+      "approx_clear_dims_ft": "28.0' x 36.0'"
+    },
+    {
+      "number": "16",
+      "name": "Covered South Front Patio",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 383.0,
+      "approx_clear_dims_ft": "48.0' x 8.0'"
+    },
+    {
+      "number": "17",
+      "name": "Vaulted Covered North Rear Patio",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 576.0,
+      "approx_clear_dims_ft": "48.0' x 12.0'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Central Vaulted Living & Culinary Core: 28'x26' Clerestory Great Room & Dining w/ Stucco Fireplace & Built-Ins + 10'x26' Gourmet Kitchen w/ 15' Waterfall Island, Coffee Zone & Walk-Through Butler's Pantry",
+    "Private East Primary & Service Wing: 15'x15' Primary Bedroom + 12'x15' Luxury En-Suite (Dual Vanities, Makeup Counter, Dual-Head Mosaic Walk-In Shower & Private WC) + 10'x9' Walk-In Closet Connected Directly to 10'x10' Laundry, Mudroom Bench & Rear-Patio Half Bath",
+    "West Secondary Bedroom Wing: Guest Suite Bedroom 2 (14'x13') w/ Private En-Suite Bath 2 + Bedrooms 3 & 4 (12'x12') Sharing 72-In Double-Vanity Jack-and-Jill Full Bath 3",
+    "Side-Entry Garage & Outdoor Living: 1,051 SF (28'x36') 2-Bay Side-Entry Garage (18'x10' + 10'x10' Bays + Storage/Shop) + 383 SF Covered Front Patio & 576 SF Vaulted Rear Patio"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_01_Exterior_Front_Corner_SE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_02_Exterior_South_Full_Span_Broadside_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_03_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_04_Exterior_East_Side_Entry_Garage_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_05_Exterior_Rear_Corner_NE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_06_Vaulted_Great_Room_Fireplace_And_BuiltIns.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_07_Gourmet_Kitchen_And_Clerestory_Reveal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_08_Gourmet_Waterfall_Island_Kitchen_Close.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_09_Vaulted_Great_Room_Reverse_180_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_10_Walk_Through_Butlers_Pantry_And_Coffee_Bar.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_11_Primary_Suite_Bedroom_Reveal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_12_Primary_Ensuite_Glass_WalkIn_Shower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_13_Jack_And_Jill_Bath_Floating_Double_Vanity.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_14_Mudroom_Drop_Zone_Cedar_Bench.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/bases/The_Pedernales_Base_15_Two_Bay_Garage_And_Workshop_Hero.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_01_Exterior_Front_Corner_SE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_02_Exterior_South_Full_Span_Broadside_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_03_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_04_Exterior_East_Side_Entry_Garage_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_05_Exterior_Rear_Corner_NE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_06_Vaulted_Great_Room_Fireplace_And_BuiltIns.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_07_Gourmet_Kitchen_And_Clerestory_Reveal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_08_Gourmet_Waterfall_Island_Kitchen_Close.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_09_Vaulted_Great_Room_Reverse_180_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_10_Walk_Through_Butlers_Pantry_And_Coffee_Bar.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_11_Primary_Suite_Bedroom_Reveal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_12_Primary_Ensuite_Glass_WalkIn_Shower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_13_Jack_And_Jill_Bath_Floating_Double_Vanity.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_14_Mudroom_Drop_Zone_Cedar_Bench.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Enhanced_15_Two_Bay_Garage_And_Workshop_Hero.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 3098,
+        "garage_sqft": 1051,
+        "porch_sqft": 959,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_pedernales/The_Pedernales_Floor_Plan_Level_1.png"
+      }
+    ]
+  },
+  "filter_style": "farmhouse",
+  "shopify_handle": "the-pedernales-barndominium-4-bedrooms-3-baths-2-973-sf-living-riverfront-home-design-blueprints",
+  "variants": [
+    {
+      "title": "PDF Study Set",
+      "price": "99.00",
+      "vid": 45434011680825
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "1600.00",
+      "vid": 45434011648057
+    }
+  ]
 }

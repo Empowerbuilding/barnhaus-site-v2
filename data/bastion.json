@@ -1,27 +1,458 @@
 {
- "name": "The Bastion",
- "slug": "bastion",
- "style": "Modern Ranch",
- "filter_style": "modern",
- "feats": [
-  "Modern Ranch",
-  "En-Suite Bedrooms",
-  "Single Story",
-  "Steel Frame"
- ],
- "video": "yt:edW7202Npu0",
- "handle": "the-bastion",
- "variants": [
-  {
-   "title": "PDF Study Set (Not for Construction)",
-   "price": "99.00",
-   "vid": 46265658310713
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "The Bastion",
+  "slug": "the_bastion",
+  "mode": "stills_only",
+  "video_required": false,
+  "video_url": null,
+  "plan_code": "BH-BST-4802",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\The Bastion\\The Bastion - Marketing Test.rvt",
+  "stories": 2,
+  "archetype": "Luxury Four-En-Suite Estate Barndominium w/ 3,060 SF Main-Level Living + 786 SF Vaulted Level 2 Bonus Loft (3,846 SF Total Living), Dedicated Home Office, 4.5 Baths, 956 SF Side-Load 2.5-Car Garage, and 912 SF Covered Porches w/ Outdoor Kitchen",
+  "sqft_breakdown": {
+    "living_sqft_total": 3846,
+    "level1_living_sqft": 3060,
+    "level2_bonus_loft_sqft": 786,
+    "level2_bonus_loft_clear_sqft": 625,
+    "net_interior_room_sum_sqft": 3296,
+    "garage_enclosed_sqft": 956,
+    "garage_clear_interior_sqft": 831,
+    "ground_enclosed_sqft": 4016,
+    "total_enclosed_sqft": 4802,
+    "porch_and_deck_sqft": 912,
+    "front_covered_porch_sqft": 360,
+    "rear_covered_patio_sqft": 552,
+    "ground_footprint_under_roof_sqft": 4928,
+    "total_under_roof_sqft": 5714
   },
-  {
-   "title": "PDF Construction Set",
-   "price": "2200.00",
-   "vid": 46265671581753
-  }
- ],
- "gallery_count": 12
+  "program_counts": {
+    "bedrooms": 4,
+    "bedrooms_note": "4 Private Main-Level En-Suite Bedrooms (Every Bedroom Includes Its Own Private Full Bath & Walk-In Closet) + Dedicated 123 SF Home Office + 786 SF Gross (625 SF Clear) Vaulted Level 2 Bonus Loft",
+    "full_bathrooms": 4,
+    "half_bathrooms": 1,
+    "bathrooms_display": "4.5 Bathrooms (Luxury Primary Wet-Room Spa Suite + 3 Private Secondary En-Suite Full Baths + Guest Powder Room)",
+    "kitchens": 2,
+    "kitchens_note": "Gourmet Waterfall-Island Indoor Kitchen w/ Walk-Through Butler's Pantry + Built-In Stainless Covered Back Porch Outdoor Kitchen",
+    "garage_bays": 2.5,
+    "garage_bays_note": "956 SF Gross (831 SF Clear, 24.0' x 37.3') Side-Load 2.5-Car Garage w/ 16'x8' Double Overhead Door + 10'x8' Single Overhead Door",
+    "window_count": 59,
+    "door_count": 32,
+    "lighting_fixture_count": 277,
+    "casework_element_count": 121,
+    "plumbing_fixture_count": 21
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "92'-5\" x 80'-2\"",
+    "overall_footprint_with_eaves_note": "92'-5\" x 80'-2\" overall multi-gable estate footprint including 360 SF front porch, 552 SF covered back porch, and projecting side-load garage wing (4,928 SF foundation slab)",
+    "overall_width_ft": 92.44,
+    "overall_depth_ft": 80.13,
+    "ridge_height_display": "25'-0\"",
+    "ridge_height_ft": 25.0,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 10.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 20.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Custom Luxury Estate Barndominium (25'-0\" Gable Peak, Smooth White Stucco Gables w/ Buff Limestone Wainscot, Warm Vertical Cedar Porch & Study Accents, and Matte Charcoal Standing-Seam Metal Roofs)",
+    "four_private_main_level_ensuite_bedroom_suites_with_walk_in_closets": true,
+    "dedicated_front_home_office_with_custom_built_in_bookcases": true,
+    "vaulted_wood_plank_great_room_with_clerestories_and_stone_fireplace": true,
+    "gourmet_navy_shaker_kitchen_with_butcher_block_island_and_butlers_pantry": true,
+    "primary_spa_wet_room_with_freestanding_soaking_tub_and_rain_shower": true,
+    "covered_back_porch_with_built_in_outdoor_kitchen_and_fireplace": true,
+    "vaulted_786_sf_level2_bonus_loft_over_side_load_garage": true
+  },
+  "shopify_tags": [
+    "Luxury Estate Barndominium",
+    "4 En Suite Bedrooms",
+    "4.5 Bathrooms",
+    "Home Office Study",
+    "Vaulted Bonus Loft",
+    "Outdoor Kitchen Porch",
+    "Side Load 2.5 Car Garage",
+    "White Stucco And Cedar",
+    "Butlers Pantry",
+    "Primary Wet Room Spa Bath",
+    "3846 Sq Ft Living",
+    "4802 Sq Ft Enclosed",
+    "5714 Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "3846",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "3060",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "786",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "912",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "956",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "5714",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "4",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "4.5 (4 Full En-Suites + Powder)",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "92'-5\" x 80'-2\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "25'-0\"",
+      "type": "single_line_text_field"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_enclosed_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 14406.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-THEBASTION-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "14406.00",
+        "sku": "BH-THEBASTION-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "number": "301",
+      "name": "Vaulted Open-Concept Great Room, 10-Seat Dining Room, Gourmet Waterfall-Island Kitchen & Walk-Through Butler's Pantry",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 1034.6,
+      "approx_clear_dims_ft": "49.3' x 22.0' (Vaulted Wood-Plank Gable Ceiling)"
+    },
+    {
+      "number": "305",
+      "name": "Great Room Stone Fireplace & Custom Built-In Media Hearth Alcove",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 15.6,
+      "approx_clear_dims_ft": "3.3' x 4.7'"
+    },
+    {
+      "number": "292",
+      "name": "Dedicated Home Office / Executive Study w/ Full-Wall Deep-Navy Built-In Bookcases & Corner Picture Windows",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 122.5,
+      "approx_clear_dims_ft": "12.3' x 10.0' (12'-0\" Ceiling)"
+    },
+    {
+      "number": "290",
+      "name": "Vaulted Primary Suite Bedroom w/ Charcoal Upper Gable Accent & Glass Sliding Barn Door",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 232.3,
+      "approx_clear_dims_ft": "15.8' x 14.8' (Vaulted)"
+    },
+    {
+      "number": "311",
+      "name": "Luxury Primary Spa Bathroom w/ Deep-Navy Dual-Sink Quartz Vanity & Travertine Accent Wall",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 90.0,
+      "approx_clear_dims_ft": "8.2' x 11.0'"
+    },
+    {
+      "number": "313",
+      "name": "Glass-Enclosed Primary Wet Room w/ Freestanding Soaking Tub & Slate Rain Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 47.9,
+      "approx_clear_dims_ft": "8.2' x 5.9'"
+    },
+    {
+      "number": "291",
+      "name": "Primary Suite Walk-In Wardrobe Closet w/ Custom Shelving",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 75.7,
+      "approx_clear_dims_ft": "7.1' x 10.6'"
+    },
+    {
+      "number": "302",
+      "name": "Primary Bath Private Water Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 21.0,
+      "approx_clear_dims_ft": "3.5' x 6.0'"
+    },
+    {
+      "number": "310",
+      "name": "Primary Bath Walk-In Linen & Storage Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 19.5,
+      "approx_clear_dims_ft": "3.3' x 6.0'"
+    },
+    {
+      "number": "287",
+      "name": "Bedroom Suite 2 (Northwest Corner En-Suite)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 152.7,
+      "approx_clear_dims_ft": "16.1' x 12.0'"
+    },
+    {
+      "number": "307",
+      "name": "En-Suite Bathroom 2 Vanity & WC (+ 17.2 SF Walk-In Tile Shower #314 = 61.0 SF Total)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 61.0,
+      "approx_clear_dims_ft": "11.2' x 5.5'"
+    },
+    {
+      "number": "295",
+      "name": "Bedroom 2 Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 36.0,
+      "approx_clear_dims_ft": "4.5' x 8.0'"
+    },
+    {
+      "number": "288",
+      "name": "Bedroom Suite 3 (West En-Suite)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 135.0,
+      "approx_clear_dims_ft": "11.3' x 12.0'"
+    },
+    {
+      "number": "308",
+      "name": "En-Suite Bathroom 3 Vanity & WC (+ 15.6 SF Walk-In Tile Shower #315 = 55.4 SF Total)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 55.4,
+      "approx_clear_dims_ft": "11.2' x 5.0'"
+    },
+    {
+      "number": "293",
+      "name": "Bedroom 3 Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 36.0,
+      "approx_clear_dims_ft": "4.5' x 8.0'"
+    },
+    {
+      "number": "289",
+      "name": "Bedroom Suite 4 (Southwest Corner En-Suite)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 135.0,
+      "approx_clear_dims_ft": "11.3' x 12.0'"
+    },
+    {
+      "number": "309",
+      "name": "En-Suite Bathroom 4 Vanity & WC (+ 15.6 SF Walk-In Tile Shower #316 = 55.4 SF Total)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 55.4,
+      "approx_clear_dims_ft": "11.2' x 5.0'"
+    },
+    {
+      "number": "294",
+      "name": "Bedroom 4 Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 34.9,
+      "approx_clear_dims_ft": "4.5' x 7.8'"
+    },
+    {
+      "number": "317-318",
+      "name": "West En-Suite Bedroom Wing Galleries & Linen Hallways",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 108.6,
+      "approx_clear_dims_ft": "4.5' x 24.1' Combined"
+    },
+    {
+      "number": "312",
+      "name": "Guest Powder Room (Half Bath w/ Direct Access Near Back Porch & Great Room)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 27.2,
+      "approx_clear_dims_ft": "4.4' x 6.3'"
+    },
+    {
+      "number": "303",
+      "name": "Mudroom, Laundry Suite & Stair Hall to Level 2 Bonus Loft",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 125.6,
+      "approx_clear_dims_ft": "15.8' x 8.0'"
+    },
+    {
+      "number": "300",
+      "name": "Mechanical & Utility Room (Off Butler's Pantry & Mudroom)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 49.3,
+      "approx_clear_dims_ft": "6.0' x 10.2'"
+    },
+    {
+      "number": "319",
+      "name": "Level 2 Vaulted Bonus Loft / Flex Attic Suite Above Garage w/ Oak Hardwood Floor & Cable Stair Railing",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 624.5,
+      "approx_clear_dims_ft": "18.4' x 37.3' Clear (785.8 SF Gross Deck)"
+    },
+    {
+      "number": "296",
+      "name": "Oversized 2.5-Car Side-Load Garage w/ 16'x8' and 10'x8' Overhead Doors",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1",
+      "area_sqft": 830.5,
+      "approx_clear_dims_ft": "24.0' x 37.3' Clear (956 SF Gross)"
+    },
+    {
+      "number": "297",
+      "name": "Covered Front Entry Porch w/ Tongue-and-Groove Wood Soffit & Vertical Cedar Cladding",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 359.7,
+      "approx_clear_dims_ft": "33.5' x 12.0'"
+    },
+    {
+      "number": "298-299",
+      "name": "Covered Back Porch w/ Built-In Stainless Outdoor Kitchen Grill Island, Range Hood, Exterior Fireplace Chase & Dual Fans",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 551.9,
+      "approx_clear_dims_ft": "44.3' x 12.0' (531.5 SF Clear + 20.4 SF Fireplace Chase)"
+    }
+  ],
+  "plan_zone_labels": [
+    "Central Vaulted Gathering Core & Executive Study: 1,050 SF Open Great Room, 10-Seat Dining, Gourmet Deep-Navy Shaker Kitchen & Walk-Through Butler's Pantry under Wood-Plank Clerestory Vault + 123 SF Dedicated Home Office",
+    "Private East Primary Sanctuary: 232 SF Vaulted Primary Bedroom w/ Glass Barn Door, 138 SF Spa Bath & Glass-Enclosed Tub/Shower Wet Room, Private WC, Linen Closet, 76 SF Walk-In Wardrobe & Direct Laundry/Mudroom Access",
+    "West Three-Suite Bedroom Wing: Bedrooms 2, 3 & 4 (153 SF, 135 SF & 135 SF), Each w/ Private Walk-In Tile Shower En-Suite Bath & Walk-In Closet + Guest Powder Bath off Back Porch",
+    "East Side-Load Garage, Vaulted Bonus Loft & Covered Porches: 956 SF Gross (831 SF Clear) 2.5-Car Side-Load Garage + 786 SF Gross (625 SF Clear) Level 2 Vaulted Bonus Loft w/ Cable Stair + 360 SF Front Porch & 552 SF Outdoor-Kitchen Back Porch"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": null,
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_01_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_02_Exterior_Front_Corner_SE_Garage_Court_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_03_Exterior_Rear_Elevation_North_Porch_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_04_Exterior_Rear_Corner_NE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_05_Exterior_Rear_Corner_NW_Outdoor_Living_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_06_Covered_Front_Entry_Porch.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_07_Vaulted_Great_Room_Fireplace_And_Media_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_08_Open_Concept_Great_Room_Dining_And_Kitchen.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_09_Gourmet_Kitchen_Island_And_Range_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_10_Kitchen_Reverse_To_Vaulted_Great_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_11_Dedicated_Home_Office_Custom_Built_Ins.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_12_Primary_Suite_Vaulted_Bedroom_Barn_Door.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_13_Primary_Spa_Bathroom_Dual_Vanity_And_Wet_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_14_Covered_Back_Porch_Outdoor_Kitchen.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/bases/The_Bastion_Base_15_Level2_Vaulted_Bonus_Loft_Over_Garage.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_01_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_02_Exterior_Front_Corner_SE_Garage_Court_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_03_Exterior_Rear_Elevation_North_Porch_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_04_Exterior_Rear_Corner_NE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_05_Exterior_Rear_Corner_NW_Outdoor_Living_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_06_Covered_Front_Entry_Porch.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_07_Vaulted_Great_Room_Fireplace_And_Media_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_08_Open_Concept_Great_Room_Dining_And_Kitchen.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_09_Gourmet_Kitchen_Island_And_Range_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_10_Kitchen_Reverse_To_Vaulted_Great_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_11_Dedicated_Home_Office_Custom_Built_Ins.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_12_Primary_Suite_Vaulted_Bedroom_Barn_Door.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_13_Primary_Spa_Bathroom_Dual_Vanity_And_Wet_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_14_Covered_Back_Porch_Outdoor_Kitchen.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Enhanced_15_Level2_Vaulted_Bonus_Loft_Over_Garage.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 3060,
+        "garage_sqft": 956,
+        "porch_sqft": 912,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Floor_Plan_Level_1.png"
+      },
+      {
+        "level": "Level 2 (Vaulted Bonus Loft Over Garage)",
+        "living_sqft": 786,
+        "garage_sqft": 0,
+        "porch_sqft": 0,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_bastion/The_Bastion_Floor_Plan_Level_2.png"
+      }
+    ]
+  },
+  "filter_style": "modern",
+  "shopify_handle": "the-bastion",
+  "variants": [
+    {
+      "title": "PDF Study Set",
+      "price": "99.00",
+      "vid": 46265658310713
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": 46265671581753
+    }
+  ]
 }

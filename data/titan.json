@@ -1,32 +1,495 @@
 {
- "name": "The Titan",
- "slug": "titan",
- "style": "Luxury Modern Barndominium",
- "beds": 5,
- "baths": 3.5,
- "sf": 6060,
- "shop_sf": 2838,
- "feats": [
-  "Luxury Barndominium",
-  "Attached Shop",
-  "Modern Industrial",
-  "Dual Kitchen",
-  "Steel Frame"
- ],
- "video": null,
- "handle": "the-titan-luxury-modern-steel-barndominium-plan-with-shop",
- "variants": [
-  {
-   "title": "PDF Study Set (Not for Construction)",
-   "price": "99.00",
-   "vid": 45795391799353
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "The Titan",
+  "slug": "the_titan",
+  "mode": "stills_only",
+  "video_required": false,
+  "video_url": null,
+  "plan_code": "BH-TTN-8809",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\The Titan\\The Titan - Marketing Test.rvt",
+  "stories": 2,
+  "archetype": "Flagship Modern Mountain-Ranch Estate Barndominium w/ 5,973 SF Conditioned Living (2,995 SF L1 + 2,978 SF L2), 2,836 SF (2,686 SF Clear 79'x34') 4-Bay Full-View Glass Collector Garage & Indoor Half-Court Basketball Gym, Executive Mezzanine Office, Hidden Bookcase Safe Room, Media Room, Play Loft, and 3,678 SF Covered Porches & Balconies",
+  "sqft_breakdown": {
+    "living_sqft_total": 5973,
+    "level1_living_sqft": 2995,
+    "level2_living_sqft": 2978,
+    "level1_living_clear_sqft": 2592,
+    "level2_living_clear_sqft": 2782,
+    "net_interior_room_sum_sqft": 5374,
+    "garage_enclosed_sqft": 2836,
+    "garage_clear_interior_sqft": 2686,
+    "ground_enclosed_sqft": 5831,
+    "total_enclosed_sqft": 8809,
+    "porch_and_deck_sqft": 3678,
+    "front_covered_porch_sqft": 627,
+    "rear_covered_patio_and_veranda_sqft": 2486,
+    "level2_covered_balconies_sqft": 565,
+    "ground_footprint_under_roof_sqft": 8944,
+    "total_under_roof_sqft": 12487
   },
-  {
-   "title": "PDF Construction Set",
-   "price": "2200.00",
-   "vid": 45795391832121
-  }
- ],
- "gallery_count": 14,
- "filter_style": "modern"
+  "program_counts": {
+    "bedrooms": 4,
+    "bedrooms_note": "Main-Level Primary Suite w/ Corner-Window Reading Nook + 3 Upstairs Bedrooms (En-Suite Bedroom 4 w/ Private Covered Balcony + Bedrooms 2 & 3) + 753 SF Clear Executive Office Mezzanine + 245 SF Media Room + 515 SF Play Lounge + 49 SF Hidden Bookcase Safe Room",
+    "full_bathrooms": 3,
+    "half_bathrooms": 1,
+    "bathrooms_display": "3.5 Bathrooms (Luxury Primary Spa Bath w/ Chandelier Tub & Dual Walk-Through Showers + Upstairs En-Suite Bath 4 + Upstairs Full Bath 3 + Main-Level Guest Powder Room)",
+    "kitchens": 2,
+    "kitchens_note": "Gourmet Two-Tier Waterfall-Island Kitchen w/ Bi-Fold Hangar Window & Walk-Through Island Butler's Pantry + Covered Rear Porch Stone-Island Outdoor Kitchen",
+    "garage_bays": 4,
+    "garage_bays_note": "2,836 SF Gross (2,686 SF Clear, 79'-0\" x 34'-0\") Angled 4-Bay Collector Garage & Vaulted Indoor Half-Court Basketball Gym w/ Three 14'x12' + One 16'x9' Full-View Black-Grid Glass Overhead Doors",
+    "window_count": 69,
+    "door_count": 40,
+    "lighting_fixture_count": 457,
+    "casework_element_count": 76,
+    "plumbing_fixture_count": 21
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "170'-1\" x 118'-3\"",
+    "overall_footprint_with_eaves_note": "170'-1\" x 118'-4\" overall modern shed-roof estate footprint including cantilevered west wing, curved front porch canopy, wrap-around rear outdoor kitchen veranda, and 45-degree angled 4-bay collector garage / indoor basketball court wing (8,944 SF ground foundation slabs)",
+    "overall_width_ft": 170.05,
+    "overall_depth_ft": 118.29,
+    "ridge_height_display": "27'-5\"",
+    "ridge_height_ft": 27.44,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 11.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 22.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Flagship Modern Shed-Roof Mountain-Ranch Estate (27'-5\" Peak, Matte Dark-Charcoal Standing-Seam Metal Massing, Pale Grey-Buff Limestone Wainscot, Honey-Cedar Curved Barrel-Vault Entry Canopy, and Two-Story Curtain-Wall Glass Living & Stair Pavilions)",
+    "four_bay_2686_sf_collector_garage_with_indoor_half_court_basketball_gym": true,
+    "vaulted_executive_office_mezzanine_overlooking_collector_garage_and_court": true,
+    "hidden_flush_mount_murphy_bookcase_door_to_walk_in_safe_vault": true,
+    "double_height_22ft_great_room_with_stone_fireplace_and_cable_rail_catwalk": true,
+    "gourmet_waterfall_island_kitchen_with_bifold_hangar_bar_window_and_island_pantry": true,
+    "primary_suite_with_corner_window_reading_nook_and_dual_shower_chandelier_spa_bath": true,
+    "dedicated_upstairs_media_theater_room_and_play_lounge_with_twin_covered_balconies": true,
+    "expansive_covered_rear_outdoor_kitchen_pavilion_and_wrap_around_veranda": true
+  },
+  "shopify_tags": [
+    "Flagship Modern Estate",
+    "Indoor Basketball Court",
+    "4 Car Collector Garage",
+    "4 Bedrooms",
+    "3.5 Bathrooms",
+    "Executive Office Mezzanine",
+    "Hidden Safe Room",
+    "Media Theater Room",
+    "Outdoor Kitchen Pavilion",
+    "Butlers Pantry With Island",
+    "5973 Sq Ft Living",
+    "8809 Sq Ft Enclosed",
+    "12487 Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "5973",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "2995",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "2978",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "3678",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "2836",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "12487",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "4",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "3.5 (Primary Spa + En-Suite 4 + Full 3 + Powder)",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "170'-1\" x 118'-3\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "27'-5\"",
+      "type": "single_line_text_field"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_enclosed_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 26427.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-THETITAN-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "26427.00",
+        "sku": "BH-THETITAN-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "number": "250",
+      "name": "22-Foot Double-Height Great Room w/ Stone Fireplace, Gourmet Waterfall-Island Kitchen (Bi-Fold Hangar Window), 10-Seat Formal Dining Gallery & Entry Foyer",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 1332.7,
+      "approx_clear_dims_ft": "40.7' x 37.4' (22'-0\" Vaulted Great Room)"
+    },
+    {
+      "number": "313",
+      "name": "Walk-Through Chef's Butler's Pantry w/ Marble Prep-Sink Island & Two-Story Curtain-Wall Stair Atrium",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 377.7,
+      "approx_clear_dims_ft": "25.6' x 20.9'"
+    },
+    {
+      "number": "251",
+      "name": "Main-Level Primary Suite Bedroom w/ Built-In Upholstered Corner-Window Reading Nook & Private Patio Door",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 293.0,
+      "approx_clear_dims_ft": "15.9' x 19.5'"
+    },
+    {
+      "number": "298",
+      "name": "Luxury Primary Spa Bathroom w/ Ring Chandelier, Freestanding Soaking Tub, Dual Warm-Oak Vanities & Makeup Counter",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 166.5,
+      "approx_clear_dims_ft": "14.1' x 12.0'"
+    },
+    {
+      "number": "301",
+      "name": "Primary Bath Dual Walk-Through Stone-Tile Rain Shower Suite w/ Twin Built-In Benches",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 71.1,
+      "approx_clear_dims_ft": "14.0' x 5.6'"
+    },
+    {
+      "number": "252",
+      "name": "Primary Suite Walk-In Wardrobe Closet w/ Custom Built-In Shelving",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 178.6,
+      "approx_clear_dims_ft": "12.9' x 13.9'"
+    },
+    {
+      "number": "297",
+      "name": "Private Primary Suite Entry Vestibule / Master Foyer",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 43.9,
+      "approx_clear_dims_ft": "6.4' x 6.9'"
+    },
+    {
+      "number": "299",
+      "name": "Primary Suite Walk-In Linen & Storage Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 21.6,
+      "approx_clear_dims_ft": "6.9' x 3.1'"
+    },
+    {
+      "number": "300",
+      "name": "Primary Bath Private Water Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 21.4,
+      "approx_clear_dims_ft": "6.8' x 3.1'"
+    },
+    {
+      "number": "314",
+      "name": "Mudroom & Laundry Suite (Washer/Dryer off Collector Garage & Stair Atrium)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 59.1,
+      "approx_clear_dims_ft": "10.9' x 10.9'"
+    },
+    {
+      "number": "321",
+      "name": "Guest Powder Room (Half Bath Near Butler's Pantry & Covered Outdoor Kitchen)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 27.0,
+      "approx_clear_dims_ft": "5.7' x 7.6'"
+    },
+    {
+      "number": "292-312",
+      "name": "Level 2 Vaulted Executive Office & Open Mezzanine Overlooking 4-Bay Collector Garage / Indoor Basketball Court",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 753.3,
+      "approx_clear_dims_ft": "34.0' x 21.8' Clear (683.8 SF Office + 69.5 SF Mezzanine Ledge)"
+    },
+    {
+      "number": "288",
+      "name": "Level 2 Vaulted Play Lounge, Game Loft & Matte-Black Steel Cable-Rail Catwalk Bridge Overlooking Great Room",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 515.4,
+      "approx_clear_dims_ft": "44.6' x 27.9'"
+    },
+    {
+      "number": "317",
+      "name": "Level 2 Vaulted Stair Landing Gallery & Rear Balcony Lounge Hallway",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 301.5,
+      "approx_clear_dims_ft": "30.9' x 13.2'"
+    },
+    {
+      "number": "308",
+      "name": "Dedicated Level 2 Media / Home Theater Room w/ Built-In Console",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 244.8,
+      "approx_clear_dims_ft": "18.7' x 13.1'"
+    },
+    {
+      "number": "265",
+      "name": "Bedroom Suite 4 (Northwest Upper En-Suite w/ Private Covered North Balcony)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 234.5,
+      "approx_clear_dims_ft": "15.9' x 18.8'"
+    },
+    {
+      "number": "315-269",
+      "name": "En-Suite Bathroom 4 Vanity, WC & Walk-In Tile Shower (#315 = 43.7 SF + #269 = 23.4 SF)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 67.1,
+      "approx_clear_dims_ft": "6.9' x 9.8'"
+    },
+    {
+      "number": "294-295",
+      "name": "Bedroom 4 Walk-In Closet & Entry Linen Alcove (#295 = 32.2 SF + #294 = 13.8 SF)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 46.0,
+      "approx_clear_dims_ft": "4.8' x 9.7'"
+    },
+    {
+      "number": "316",
+      "name": "Bedroom 3 (Cantilevered Southwest Corner Upper Bedroom w/ 11'-0\" Ceiling)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 229.6,
+      "approx_clear_dims_ft": "14.9' x 17.7'"
+    },
+    {
+      "number": "303",
+      "name": "Bedroom 3 Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 29.0,
+      "approx_clear_dims_ft": "9.9' x 2.9'"
+    },
+    {
+      "number": "274",
+      "name": "Bedroom 2 (South Upper Bedroom)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 181.6,
+      "approx_clear_dims_ft": "16.0' x 13.1'"
+    },
+    {
+      "number": "306",
+      "name": "Bedroom 2 Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 22.8,
+      "approx_clear_dims_ft": "2.5' x 9.1'"
+    },
+    {
+      "number": "271",
+      "name": "Full Bathroom 3 (Tub/Shower Combo Serving Bedrooms 2, 3 & Media Room)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 55.2,
+      "approx_clear_dims_ft": "6.1' x 9.1'"
+    },
+    {
+      "number": "311",
+      "name": "Hidden Walk-In Safe / Vault Room (Accessed Behind Flush-Mount Bookcase Secret Murphy Door)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 49.4,
+      "approx_clear_dims_ft": "10.4' x 7.6'"
+    },
+    {
+      "number": "309",
+      "name": "Level 2 Mechanical, MEP & Water Heater Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 51.4,
+      "approx_clear_dims_ft": "3.7' x 14.0'"
+    },
+    {
+      "number": "283",
+      "name": "Angled 4-Bay Full-View Glass Collector Garage & 18.6-Foot Vaulted Indoor Half-Court Basketball Gym (Three 14'x12' + One 16'x9' Glass Doors)",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1",
+      "area_sqft": 2686.0,
+      "approx_clear_dims_ft": "79.0' x 34.0' Clear (2,836 SF Gross)"
+    },
+    {
+      "number": "319",
+      "name": "Covered Curved-Canopy Front Entry Porch & South Walkway Terrace",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 627.4,
+      "approx_clear_dims_ft": "82.6' x 16.5'"
+    },
+    {
+      "number": "254",
+      "name": "Wrap-Around Covered Rear Porch, Veined-Stone Bar Island Outdoor Kitchen Pavilion & Angled Northeast Veranda",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 2485.6,
+      "approx_clear_dims_ft": "168.1' x 86.2' Wrap-Around"
+    },
+    {
+      "number": "290",
+      "name": "Level 2 Covered Rear Lounge Balcony (Off Play Lounge & Stair Gallery)",
+      "zone_type": "covered_balcony",
+      "level": "Level 2",
+      "area_sqft": 376.4,
+      "approx_clear_dims_ft": "21.2' x 17.8'"
+    },
+    {
+      "number": "318",
+      "name": "Bedroom Suite 4 Private Vaulted North Covered Balcony",
+      "zone_type": "covered_balcony",
+      "level": "Level 2",
+      "area_sqft": 188.9,
+      "approx_clear_dims_ft": "17.3' x 11.5'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Central Double-Height Gathering Core & Atrium Link: 1,333 SF 22-Foot Great Room w/ Stone Fireplace, Gourmet Two-Tier Marble Waterfall-Island Kitchen w/ Bi-Fold Hangar Window, 10-Seat Formal Dining Gallery & 378 SF Walk-Through Island Butler's Pantry + Two-Story Curtain-Wall Stair Atrium",
+    "Private West Main-Level Primary Sanctuary: 293 SF Primary Bedroom w/ Corner-Window Upholstered Reading Nook & Patio Door, 238 SF Chandelier Soaking-Tub & Dual Walk-Through Rain-Shower Spa Bath, Private WC, Linen Closet & 179 SF Walk-In Wardrobe",
+    "Upper Entertainment, Bedrooms & Executive Mezzanine: 515 SF Play Lounge & Cable-Rail Catwalk, 245 SF Dedicated Media Room, En-Suite Bedroom 4 w/ Covered North Balcony, Bedrooms 2 & 3 w/ Walk-In Closets & Full Bath 3, 49 SF Hidden Murphy-Bookcase Safe Vault, and 753 SF Clear Executive Office Mezzanine Overlooking Court",
+    "Angled 4-Bay Collector Garage / Basketball Gym & Outdoor Living: 2,836 SF Gross (2,686 SF Clear, 79'x34') Full-View Glass 4-Bay Garage & Vaulted Half-Court Basketball Gym + 627 SF Curved Front Porch, 2,486 SF Wrap-Around Outdoor Kitchen Veranda & 565 SF Twin Upper Covered Balconies"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": null,
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_01_Exterior_Front_Elevation_South_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_02_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_03_Exterior_Rear_Corner_NE_Outdoor_Living_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_04_Exterior_Rear_Elevation_North_Glass_Wall_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_05_Covered_Curved_Canopy_Front_Entry_Porch.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_06_Foyer_Reveal_To_Double_Height_Great_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_07_Double_Height_Great_Room_Stone_Fireplace_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_08_Open_Concept_Great_Room_Kitchen_And_Dining_Panorama.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_09_Gourmet_Kitchen_Waterfall_Island_And_Hangar_Window.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_10_Formal_Dining_Gallery_And_Butlers_Pantry_Sightline.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_11_Walk_Through_Chefs_Butlers_Pantry_With_Island.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_12_Primary_Suite_Bedroom_And_Corner_Window_Reading_Nook.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_13_Primary_Spa_Bathroom_Chandelier_Tub_And_Dual_Showers.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_14_Covered_Rear_Porch_Outdoor_Kitchen_And_Dining_Pavilion.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_15_Four_Bay_Collector_Garage_And_Indoor_Basketball_Court.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/bases/The_Titan_Base_16_Level2_Play_Lounge_And_Cable_Rail_Catwalk_Overlook.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_01_Exterior_Front_Elevation_South_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_02_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_03_Exterior_Rear_Corner_NE_Outdoor_Living_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_04_Exterior_Rear_Elevation_North_Glass_Wall_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_05_Covered_Curved_Canopy_Front_Entry_Porch.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_06_Foyer_Reveal_To_Double_Height_Great_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_07_Double_Height_Great_Room_Stone_Fireplace_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_08_Open_Concept_Great_Room_Kitchen_And_Dining_Panorama.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_09_Gourmet_Kitchen_Waterfall_Island_And_Hangar_Window.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_10_Formal_Dining_Gallery_And_Butlers_Pantry_Sightline.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_11_Walk_Through_Chefs_Butlers_Pantry_With_Island.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_12_Primary_Suite_Bedroom_And_Corner_Window_Reading_Nook.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_13_Primary_Spa_Bathroom_Chandelier_Tub_And_Dual_Showers.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_14_Covered_Rear_Porch_Outdoor_Kitchen_And_Dining_Pavilion.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_15_Four_Bay_Collector_Garage_And_Indoor_Basketball_Court.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Enhanced_16_Level2_Play_Lounge_And_Cable_Rail_Catwalk_Overlook.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 2995,
+        "garage_sqft": 2836,
+        "porch_sqft": 3113,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Floor_Plan_Level_1.png"
+      },
+      {
+        "level": "Level 2 (Upper Suites, Media, Play Catwalk, Safe & Executive Mezzanine)",
+        "living_sqft": 2978,
+        "garage_sqft": 0,
+        "porch_sqft": 565,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_titan/The_Titan_Floor_Plan_Level_2.png"
+      }
+    ]
+  },
+  "filter_style": "modern",
+  "shopify_handle": "the-titan-luxury-modern-steel-barndominium-plan-with-shop",
+  "variants": [
+    {
+      "title": "PDF Study Set",
+      "price": "99.00",
+      "vid": 45795391799353
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": 45795391832121
+    }
+  ]
 }

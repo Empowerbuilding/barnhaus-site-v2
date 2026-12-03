@@ -1,39 +1,329 @@
 {
- "source": "shopify_store",
- "slug": "evergreen",
- "name": "The Evergreen",
- "style": "Studio Loft Barndominium",
- "archetype": "Studio Loft Barndominium Plan",
- "beds": null,
- "baths": null,
- "sqft": null,
- "feats": [
-  "Barndominium",
-  "Barndominium Shop",
-  "Metal Building",
-  "Rollup Doors",
-  "Shop With Loft",
-  "Steel Building"
- ],
- "video": {
-  "type": "mp4",
-  "url": "https://cdn.shopify.com/videos/c/vp/70763c14f759438985a127e571a20664/70763c14f759438985a127e571a20664.HD-720p-1.6Mbps-61378166.mp4"
- },
- "handle": "the-evergreen-barndominium-shop-with-studio-loft-45-x-95-footprint-shop-design-build-plan",
- "store_url": "https://store.barnhaussteelbuilders.com/products/the-evergreen-barndominium-shop-with-studio-loft-45-x-95-footprint-shop-design-build-plan",
- "variants": [
-  {
-   "title": "PDF Study Set (Not For Construction)",
-   "price": "99.00",
-   "vid": "45438937989177"
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "The Evergreen",
+  "slug": "the_evergreen",
+  "plan_code": "BH-EVG-3807",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\The Evergreen\\The Evergreen - Marketing Test.rvt",
+  "stories": 2,
+  "archetype": "Two-Story Collector's Shop-House & Mezzanine Loft Barndominium w/ 2,998 SF 5-Bay Drive-Thru Vaulted Hall, Suspended Deep-Evergreen Mezzanine Suite, Cantilevered 2nd-Story Cedar Balcony, Dual 46'x15' Covered Porches, Under-Loft Wet-Bar Lounge & 1.5 Baths",
+  "sqft_breakdown": {
+    "living_sqft_total": 809,
+    "level1_living_sqft": 58,
+    "level2_living_sqft": 751,
+    "net_interior_room_sum_sqft": 703,
+    "garage_enclosed_sqft": 2998,
+    "total_enclosed_sqft": 3807,
+    "porch_and_deck_sqft": 1653,
+    "front_covered_porch_sqft": 675,
+    "rear_covered_patio_sqft": 675,
+    "upper_covered_balcony_sqft": 303,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 4406,
+    "total_under_roof_sqft": 5460
   },
-  {
-   "title": "PDF Construction Set",
-   "price": "850.00",
-   "vid": "45438937956409"
-  }
- ],
- "gallery_count": 9,
- "hero_source_img": 1,
- "filter_style": "modern"
+  "program_counts": {
+    "bedrooms": 1,
+    "bedrooms_note": "Open 608 SF Level 2 Mezzanine Loft Living / Primary Studio Suite w/ Private Covered Cedar Balcony & En-Suite Full Bath",
+    "full_bathrooms": 1,
+    "half_bathrooms": 1,
+    "bathrooms_display": "1.5 Bathrooms (Level 2 En-Suite Full Bath w/ Dark Subway-Tile Walk-In Rainfall Shower + Level 1 Shop Half Bath w/ Vessel Vanity)",
+    "garage_bays": 5,
+    "garage_bays_note": "5 Sectional 12'x14' Overhead Bays (Twin West Bays + Full North-to-South Drive-Thru Bays + East Patio Bay) inside 66'x46' Vaulted Shop",
+    "window_count": 9,
+    "door_count": 13,
+    "lighting_fixture_count": 97,
+    "casework_element_count": 5,
+    "plumbing_fixture_count": 9
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "95'-3\" x 49'-3\"",
+    "overall_footprint_with_eaves_note": "95'-3\" x 49'-3\" continuous gable roof & dual-porch envelope (66'-1\" x 46'-3\" enclosed shop slab; 65'-3\" N-S span including drive-thru concrete aprons)",
+    "overall_width_ft": 95.25,
+    "overall_depth_ft": 49.25,
+    "ridge_height_display": "24'-9\"",
+    "ridge_height_ft": 24.73,
+    "levels": [
+      {
+        "id": 364856,
+        "name": "Level 0",
+        "elevation": -5.0
+      },
+      {
+        "id": 30,
+        "name": "Level 1",
+        "elevation": 0.0
+      },
+      {
+        "id": 9946,
+        "name": "Level 2",
+        "elevation": 10.0
+      },
+      {
+        "id": 364585,
+        "name": "Level 3",
+        "elevation": 17.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Clear-Span Steel Barndominium Frame (24'-9\" Ridge Peak, 1.5:12 Standing-Seam Silver-Grey Metal Roof) + Deep Forest Evergreen Vertical Ribbed Metal Siding, 3'-6\" Natural Grey Stone Wainscot & Stone-Base Steel Porch Columns",
+    "vaulted_5bay_drivethru_collectors_shop_hall": true,
+    "suspended_evergreen_mezzanine_loft_suite_with_hardwood_floors": true,
+    "cantilevered_303_sf_covered_cedar_upper_balcony": true,
+    "symmetrical_dual_46x15_covered_east_and_west_porches": true,
+    "under_loft_tongue_and_groove_wood_ceiling_lounge_with_wet_bar_sink": true,
+    "open_riser_wood_and_steel_architectural_staircase": true,
+    "upper_full_bath_with_dark_subway_tile_walkin_shower_plus_main_half_bath": true
+  },
+  "shopify_tags": [
+    "Shop House Barndominium",
+    "Collector Garage",
+    "Mezzanine Loft",
+    "5-Bay Garage",
+    "Drive-Thru Shop",
+    "Covered Upper Balcony",
+    "Dual Covered Porches",
+    "Evergreen Metal Siding",
+    "Stone Wainscot",
+    "2 Story",
+    "1 Bedroom Loft",
+    "1.5 Bathrooms",
+    "809 Sq Ft Loft Living",
+    "3807 Sq Ft Enclosed",
+    "5460 Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "809",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "58",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "751",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "1653",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "2998",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "5460",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "1",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "1 Full, 1 Half",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "95'-3\" x 49'-3\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "24'-9\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_enclosed_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 11421.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-THEEVERGREEN-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "11421.00",
+        "sku": "BH-THEEVERGREEN-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "number": "1",
+      "name": "Vaulted 5-Bay Drive-Thru Collector's Shop, Car-Lift Hall & Under-Loft T&G Wet-Bar Lounge",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1",
+      "area_sqft": 2751.3,
+      "approx_clear_dims_ft": "63.9' x 43.9'"
+    },
+    {
+      "number": "7",
+      "name": "Main-Level Shop Half Bathroom w/ Vessel Sink Vanity & T&G Wood Ceiling",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 47.5,
+      "approx_clear_dims_ft": "9.7' x 4.9'"
+    },
+    {
+      "number": "5",
+      "name": "Covered West Front Porch w/ Stone-Base Steel Colonnade",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 670.4,
+      "approx_clear_dims_ft": "14.6' x 46.3'"
+    },
+    {
+      "number": "2",
+      "name": "Covered East Ground-Floor Outdoor Living Patio",
+      "zone_type": "covered_patio",
+      "level": "Level 1",
+      "area_sqft": 666.7,
+      "approx_clear_dims_ft": "14.6' x 46.3'"
+    },
+    {
+      "number": "3",
+      "name": "North Drive-Thru Overhead Bay Concrete Apron",
+      "zone_type": "concrete_apron",
+      "level": "Level 1",
+      "area_sqft": 115.0,
+      "approx_clear_dims_ft": "12.0' x 9.6'"
+    },
+    {
+      "number": "6",
+      "name": "South Drive-Thru Overhead Bay Concrete Apron",
+      "zone_type": "concrete_apron",
+      "level": "Level 1",
+      "area_sqft": 115.0,
+      "approx_clear_dims_ft": "12.0' x 9.6'"
+    },
+    {
+      "number": "8",
+      "name": "Level 2 Mezzanine Loft Living / Flex Bedroom Suite w/ Hardwood Flooring & French Doors",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 608.0,
+      "approx_clear_dims_ft": "28.3' x 23.3'"
+    },
+    {
+      "number": "10",
+      "name": "Level 2 En-Suite Full Bathroom w/ Vanity, WC & Subway-Tile Walk-In Rainfall Shower (#11)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 47.0,
+      "approx_clear_dims_ft": "9.7' x 4.9'"
+    },
+    {
+      "number": "9",
+      "name": "Cantilevered Level 2 Covered Cedar-Deck Balcony w/ Horizontal Steel Railing",
+      "zone_type": "covered_balcony",
+      "level": "Level 2",
+      "area_sqft": 303.1,
+      "approx_clear_dims_ft": "12.1' x 25.1'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Vaulted 5-Bay Drive-Thru Collector's Shop (Level 1): 64'x44' Clear-Span Polished-Concrete Hall w/ Twin West 12'x14' Bays, North-South Drive-Thru 12'x14' Bays, East 12'x14' Bay & 8' Honey-Amber Wood Wainscot",
+    "Under-Loft Hospitality Zone & Main Half Bath (Level 1): Warm Tongue-and-Groove Wood Ceiling Lounge, Built-In Shaker Utility Wet-Bar Sink, Open-Riser Wood-and-Steel Staircase & 48 SF Half Bath",
+    "Suspended Evergreen Mezzanine Suite (Level 2): 751 SF Gross / 608 SF Clear Hardwood-Floored Loft Living & Studio Bedroom Suite + 47 SF En-Suite Full Bath w/ Dark Subway-Tile Walk-In Rainfall Shower",
+    "Cantilevered Upper Balcony & Symmetrical Porches: 303 SF 2nd-Story Covered Cedar Balcony + Dual 675 SF West & East Covered Ground-Floor Porches (1,653 SF Total Covered Outdoor Living)"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_01_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_02_Exterior_South_Full_Span_Broadside_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_03_Exterior_Rear_East_Balcony_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_04_Exterior_Rear_Corner_SE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_05_Exterior_Rear_Corner_NE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_06_East_Balcony_And_Covered_Patio_Pavilion.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_07_Vaulted_Open_Shop_And_Evergreen_Mezzanine_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_08_Open_Shop_SW_Corner_Staircase_And_Loft.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_09_Open_Shop_NE_Reverse_Twin_Bays_Wide.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_10_Under_Loft_Wood_Ceiling_Lounge_And_Wet_Bar.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_11_Elevated_Mezzanine_Overlook_Across_Bays.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_12_Level2_Mezzanine_Loft_Suite_Wide.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_13_Cantilevered_Upper_Balcony_Estate_View.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_14_Level1_Shop_Half_Bath_Vanity_And_Wood_Ceiling.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/bases/The_Evergreen_Base_15_Level2_Full_Bath_Subway_Tile_WalkIn_Shower.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_01_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_02_Exterior_South_Full_Span_Broadside_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_03_Exterior_Rear_East_Balcony_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_04_Exterior_Rear_Corner_SE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_05_Exterior_Rear_Corner_NE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_06_East_Balcony_And_Covered_Patio_Pavilion.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_07_Vaulted_Open_Shop_And_Evergreen_Mezzanine_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_08_Open_Shop_SW_Corner_Staircase_And_Loft.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_09_Open_Shop_NE_Reverse_Twin_Bays_Wide.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_10_Under_Loft_Wood_Ceiling_Lounge_And_Wet_Bar.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_11_Elevated_Mezzanine_Overlook_Across_Bays.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_12_Level2_Mezzanine_Loft_Suite_Wide.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_13_Cantilevered_Upper_Balcony_Estate_View.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_14_Level1_Shop_Half_Bath_Vanity_And_Wood_Ceiling.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Enhanced_15_Level2_Full_Bath_Subway_Tile_WalkIn_Shower.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 58,
+        "garage_sqft": 2998,
+        "porch_sqft": 1350,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Floor_Plan_Level_1.png"
+      },
+      {
+        "level": "Level 2",
+        "living_sqft": 751,
+        "garage_sqft": 0,
+        "porch_sqft": 303,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_evergreen/The_Evergreen_Floor_Plan_Level_2.png"
+      }
+    ]
+  },
+  "filter_style": "modern",
+  "shopify_handle": "the-evergreen-barndominium-shop-with-studio-loft-45-x-95-footprint-shop-design-build-plan",
+  "variants": [
+    {
+      "title": "PDF Study Set",
+      "price": "99.00",
+      "vid": 45438937989177
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "850.00",
+      "vid": 45438937956409
+    }
+  ]
 }

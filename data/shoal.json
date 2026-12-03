@@ -1,0 +1,390 @@
+{
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "The Shoal",
+  "slug": "the_shoal",
+  "plan_code": "BH-SHL-3970",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\The Shoal\\The Shoal - Marketing Test.rvt",
+  "stories": 2,
+  "archetype": "Two-Story Dual-Living Waterfront & Collector-Shop Barndominium w/ 2,073 SF Conditioned Living (Dual Full Kitchens, Level 1 & Level 2 Bedroom Suites, 3 Full Baths & 201 SF 3rd-Level Loft), 1,897 SF Drive-Through Boat/RV Shop + Elevated Catwalk, and 1,248 SF Two-Story Waterfront Patio, Balcony & Covered Lean-To",
+  "sqft_breakdown": {
+    "living_sqft_total": 2073,
+    "level1_living_sqft": 936,
+    "level2_living_sqft": 1137,
+    "level3_loft_sqft": 201,
+    "net_interior_room_sum_sqft": 1739,
+    "garage_enclosed_sqft": 1897,
+    "garage_ground_gross_sqft": 1703,
+    "garage_clear_interior_sqft": 1633,
+    "shop_catwalk_mezzanine_sqft": 194,
+    "total_enclosed_sqft": 3970,
+    "porch_and_deck_sqft": 1248,
+    "front_covered_porch_sqft": 32,
+    "rear_covered_patio_sqft": 511,
+    "upper_covered_deck_sqft": 477,
+    "covered_carport_sqft": 228,
+    "ground_footprint_under_roof_sqft": 3410,
+    "total_under_roof_sqft": 5218
+  },
+  "program_counts": {
+    "bedrooms": 2,
+    "bedrooms_note": "2 Private Dual-Level Suites (184 SF Level 1 Waterfront Guest Suite + 228 SF Level 2 Vaulted Primary Suite w/ Twin Barn Closet Doors) plus 201 SF 3rd-Level Sleeping/Storage Loft",
+    "full_bathrooms": 3,
+    "half_bathrooms": 0,
+    "bathrooms_display": "3 Full Bathrooms (Level 1 Dual-Vanity Guest En-Suite + Level 1 Shop-Access Full Bath + Level 2 Luxury Dual-Vanity Walk-In Bench Shower En-Suite)",
+    "kitchens": 2,
+    "garage_bays": 3,
+    "garage_bays_note": "Drive-Through 3-Door Boat & RV Collector Shop (1,633 SF Clear / 1,703 SF Ground Gross + 194 SF Elevated Catwalk Mezzanine; Twin South Overhead Bays + North Pull-Through Bay to 228 SF Lean-To)",
+    "window_count": 14,
+    "door_count": 23,
+    "lighting_fixture_count": 130,
+    "casework_element_count": 69,
+    "plumbing_fixture_count": 29
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "75'-9\" x 58'-4\"",
+    "overall_footprint_with_eaves_note": "75'-9\" x 58'-4\" overall roof, two-story waterfront porch/balcony & North lean-to envelope (62'-4\" x 42'-4\" main enclosed building footprint)",
+    "overall_width_ft": 75.73,
+    "overall_depth_ft": 58.33,
+    "ridge_height_display": "32'-7\"",
+    "ridge_height_ft": 32.61,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 11.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 20.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Steel Barndominium (32'-7\" Main Gable Ridge, Uniform Matte Charcoal Corrugated Steel Siding & Standing-Seam Metal Roofs, Honey-Cedar Waterfront Porch & Balcony Soffits, and Matte-Black Horizontal Cable Railings)",
+    "dual_independent_full_kitchens_level1_and_level2": true,
+    "double_height_drive_through_boat_and_rv_shop_with_catwalk": true,
+    "two_story_covered_waterfront_patio_and_477_sf_upper_balcony": true,
+    "third_level_201_sf_loft_with_custom_bookcase_ladder": true,
+    "three_full_bathrooms_including_dedicated_shop_bath": true,
+    "covered_north_pull_through_lean_to_porch": true
+  },
+  "shopify_tags": [
+    "Shop House Barndominium",
+    "Lakefront Barndominium Plan",
+    "Dual Living Multi Generational",
+    "Two Full Kitchens",
+    "Drive Through RV Boat Shop",
+    "2 Story Barndominium",
+    "2 Bedrooms Plus Loft",
+    "3 Bathrooms",
+    "Two Story Balcony Porch",
+    "Corrugated Charcoal Metal",
+    "2073 Sq Ft Living",
+    "3970 Sq Ft Enclosed",
+    "5218 Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "2073",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "936",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "1137",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "1248",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "1897",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "5218",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "2",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "3 Full (Incl. Shop Bath)",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "75'-9\" x 58'-4\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "32'-7\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_enclosed_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 11910.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-THESHOAL-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "11910.00",
+        "sku": "BH-THESHOAL-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "number": "1",
+      "name": "Level 1 Open Living Room, Dining Flex, Full Kitchen & Foyer w/ Shiplap Electric Fireplace & 8-Ft Waterfront Patio Slider",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 386.8,
+      "approx_clear_dims_ft": "21.0' x 28.7' (9'-10\" Ceiling)"
+    },
+    {
+      "number": "2",
+      "name": "Level 1 Waterfront Guest Suite Bedroom w/ Direct Covered Patio Slider",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 183.7,
+      "approx_clear_dims_ft": "15.4' x 11.9' (9'-10\" Ceiling)"
+    },
+    {
+      "number": "3",
+      "name": "Level 1 Guest En-Suite Bathroom w/ Dual-Sink Vanity, WC & Walk-In Tile Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 70.5,
+      "approx_clear_dims_ft": "11.2' x 6.4' (9'-10\" Ceiling)"
+    },
+    {
+      "number": "4",
+      "name": "Level 1 Walk-In Closet w/ Built-In Shelving",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 48.7,
+      "approx_clear_dims_ft": "6.0' x 8.2' (9'-10\" Ceiling)"
+    },
+    {
+      "number": "5",
+      "name": "Level 1 Shop-Access Full Bathroom w/ Single Vanity, WC & Walk-In Tile Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 46.4,
+      "approx_clear_dims_ft": "6.0' x 8.0' (9'-10\" Ceiling)"
+    },
+    {
+      "number": "6",
+      "name": "Level 1 Laundry & Utility Mudroom (Washer/Dryer & Water Heater)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 33.5,
+      "approx_clear_dims_ft": "6.0' x 5.6' (9'-10\" Ceiling)"
+    },
+    {
+      "number": "7",
+      "name": "Level 1 Built-In Under-Stair Study / Desk Nook",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 17.1,
+      "approx_clear_dims_ft": "3.6' x 4.8'"
+    },
+    {
+      "number": "8",
+      "name": "Level 2 Vaulted Great Room, Study Desk & Full Gourmet L-Kitchen w/ Bookcase Ladder to Loft",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 413.1,
+      "approx_clear_dims_ft": "22.0' x 27.4' (Vaulted)"
+    },
+    {
+      "number": "9",
+      "name": "Level 2 Primary Suite Bedroom w/ Twin Oversized X-Braced Sliding Barn Doors & Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 227.9,
+      "approx_clear_dims_ft": "21.0' x 13.1' (Vaulted)"
+    },
+    {
+      "number": "10",
+      "name": "Level 2 Luxury En-Suite Bathroom w/ Dual-Sink Shaker Vanity, Linen Tower, Private WC & Stone Walk-In Bench Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 110.1,
+      "approx_clear_dims_ft": "11.1' x 10.1'"
+    },
+    {
+      "number": "11",
+      "name": "Level 3 Vaulted Storage / Sleeping Loft (Above Level 2 Bath & Hallway via Custom Bookcase Ladder)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 3",
+      "area_sqft": 200.8,
+      "approx_clear_dims_ft": "15.8' x 12.8' (+20'-10\" Deck)"
+    },
+    {
+      "number": "12",
+      "name": "Double-Height Vaulted Drive-Through Boat & RV Collector Shop (Twin South Overhead Bays, North Pull-Through Bay, Wet Sink/Ice Machine & 18-Riser Cable Stair)",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1",
+      "area_sqft": 1633.2,
+      "approx_clear_dims_ft": "44.9' x 41.0' Clear (1,703 SF Gross)"
+    },
+    {
+      "number": "13",
+      "name": "Elevated West Shop Storage Catwalk Mezzanine (Accessed via Fixed Wood Ladder)",
+      "zone_type": "enclosed_garage",
+      "level": "Level 2",
+      "area_sqft": 194.2,
+      "approx_clear_dims_ft": "11.5' x 41.0' (+10'-0\" Deck)"
+    },
+    {
+      "number": "14",
+      "name": "Level 1 Covered East Waterfront Patio w/ Honey-Cedar Ceiling Soffit, Dual Fans & Cable Railing",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 510.8,
+      "approx_clear_dims_ft": "11.8' x 43.2'"
+    },
+    {
+      "number": "15",
+      "name": "Level 2 Covered East Waterfront Balcony w/ Vaulted Honey-Cedar Gable Soffit & Cable Railing",
+      "zone_type": "covered_upper_deck",
+      "level": "Level 2",
+      "area_sqft": 477.0,
+      "approx_clear_dims_ft": "11.4' x 41.9'"
+    },
+    {
+      "number": "16",
+      "name": "Covered North Drive-Through Lean-To Equipment / Boat Porch",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 228.0,
+      "approx_clear_dims_ft": "19.0' x 12.0'"
+    },
+    {
+      "number": "17",
+      "name": "Covered South Bracketed Front Entry Awning",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 32.0,
+      "approx_clear_dims_ft": "8.0' x 4.0'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Level 1 Waterfront Residential Suite (936 SF Gross): Open Living Room, Dining Flex & Full Honey-Oak Kitchen w/ Shiplap Electric Fireplace, 184 SF Waterfront Guest Bedroom, Dual-Vanity En-Suite Bath, Walk-In Closet, Laundry, Under-Stair Nook & Dedicated Shop-Access Full Bath",
+    "Double-Height Drive-Through Collector Shop (1,633 SF Clear / 1,897 SF w/ Catwalk): Twin South Overhead Bays, North Pull-Through Overhead Door to 228 SF Lean-To, Wet Sink/Ice Machine, 194 SF Elevated West Catwalk Mezzanine & 18-Riser Cable Staircase",
+    "Level 2 Vaulted Primary Residence + Level 3 Loft (1,137 SF Gross): Vaulted Upper Great Room, Study Desk & Second Full Gourmet Kitchen, Custom Bookcase Ladder to 201 SF 3rd-Level Loft, 228 SF Primary Bedroom w/ Twin X-Braced Barn Doors & 110 SF Luxury Walk-In Shower Bath",
+    "Two-Story Waterfront Outdoor Living (1,248 SF Total Covered): 511 SF Level 1 Covered Patio + 477 SF Level 2 Covered Waterfront Balcony under Projecting Honey-Cedar Gable Soffit + 228 SF North Lean-To & 32 SF Entry Awning"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_01_Exterior_Front_Corner_SE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_02_Exterior_East_Waterfront_Balcony_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_03_Exterior_Front_South_Full_Span_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_04_Exterior_Front_Corner_SW_Shop_Bays_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_05_Exterior_Rear_Corner_NE_Balcony_LeanTo_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_06_Level1_Covered_Waterfront_Patio.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_07_Level1_Open_Living_And_Kitchen_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_08_Level1_Guest_Suite_Bedroom_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_09_Double_Height_Vaulted_Shop_Twin_Bays_And_Catwalk.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_10_Vaulted_Shop_Drive_Through_Bay_And_Staircase.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_11_Level2_Vaulted_Kitchen_And_Dining_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_12_Level2_Vaulted_Great_Room_And_Loft.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_13_Level2_Primary_Suite_Bedroom_Barn_Doors.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_14_Level2_Luxury_Ensuite_Bath_And_Shower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/bases/The_Shoal_Base_15_Level2_Covered_Waterfront_Balcony_Overlook.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_01_Exterior_Front_Corner_SE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_02_Exterior_East_Waterfront_Balcony_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_03_Exterior_Front_South_Full_Span_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_04_Exterior_Front_Corner_SW_Shop_Bays_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_05_Exterior_Rear_Corner_NE_Balcony_LeanTo_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_06_Level1_Covered_Waterfront_Patio.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_07_Level1_Open_Living_And_Kitchen_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_08_Level1_Guest_Suite_Bedroom_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_09_Double_Height_Vaulted_Shop_Twin_Bays_And_Catwalk.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_10_Vaulted_Shop_Drive_Through_Bay_And_Staircase.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_11_Level2_Vaulted_Kitchen_And_Dining_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_12_Level2_Vaulted_Great_Room_And_Loft.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_13_Level2_Primary_Suite_Bedroom_Barn_Doors.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_14_Level2_Luxury_Ensuite_Bath_And_Shower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Enhanced_15_Level2_Covered_Waterfront_Balcony_Overlook.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 936,
+        "garage_sqft": 1703,
+        "porch_sqft": 771,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Floor_Plan_Level_1.png"
+      },
+      {
+        "level": "Level 2 (Plus Catwalk & Loft Above)",
+        "living_sqft": 1137,
+        "garage_sqft": 194,
+        "porch_sqft": 477,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_shoal/The_Shoal_Floor_Plan_Level_2.png"
+      }
+    ]
+  },
+  "filter_style": "modern",
+  "shopify_handle": "the-shoal-modern-industrial-barndominium-plan-with-shop",
+  "variants": [
+    {
+      "title": "PDF Study Set",
+      "price": "99.00",
+      "vid": 45854012964921
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "1600.00",
+      "vid": 45854012932153
+    }
+  ]
+}

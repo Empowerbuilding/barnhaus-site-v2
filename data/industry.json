@@ -1,0 +1,340 @@
+{
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "The Industry",
+  "slug": "the_industry",
+  "plan_code": "BH-IND-3904",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\The Industry\\The Industry - Marketing Test.rvt",
+  "stories": 2,
+  "archetype": "Two-Story Shop-House Barndominium w/ 2,150 SF Conditioned Residence (Vaulted Clerestory Great Room, Waterfall-Island Kitchen, 2 Main-Level Bedrooms, 2 Full Baths & 725 SF Vaulted Level 2 Loft), 1,754 SF Vaulted Twin-16'x14' Collector's Shop & 768 SF Covered Porches + 2nd-Story Deck",
+  "sqft_breakdown": {
+    "living_sqft_total": 2150,
+    "level1_living_sqft": 1425,
+    "level2_living_sqft": 725,
+    "net_interior_room_sum_sqft": 1958,
+    "garage_enclosed_sqft": 1754,
+    "total_enclosed_sqft": 3904,
+    "porch_and_deck_sqft": 768,
+    "front_covered_porch_sqft": 384,
+    "side_covered_porch_sqft": 192,
+    "upper_covered_deck_sqft": 192,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 3755,
+    "total_under_roof_sqft": 4672
+  },
+  "program_counts": {
+    "bedrooms": 2,
+    "bedrooms_note": "2 Main-Level Bedrooms (Primary Suite w/ French Doors + Walk-In Closet + Secondary Bedroom) + 725 SF Vaulted Level 2 Loft / Craft Suite (Flex 3rd Bedroom)",
+    "full_bathrooms": 2,
+    "half_bathrooms": 0,
+    "bathrooms_display": "2 Full Bathrooms (Primary En-Suite w/ Curbless Tile Shower, Private WC & 72-In Vanity + Hall Full Bath w/ Black Herringbone-Tile Tub/Shower)",
+    "garage_bays": 2,
+    "garage_bays_note": "Twin Oversized 16'x14' Matte-Black Glass-Sectional Overhead Bays inside 1,754 SF Vaulted Collector's Shop w/ Skylights & Utility Laundry",
+    "window_count": 22,
+    "door_count": 17,
+    "lighting_fixture_count": 76,
+    "casework_element_count": 23,
+    "plumbing_fixture_count": 7
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "82'-4\" x 57'-4\"",
+    "overall_footprint_with_eaves_note": "82'-4\" x 57'-4\" overall roof & covered porch/deck envelope (70'-3\" x 45'-3\" enclosed building slab: 31'-6\" residential wing + 38'-9\" vaulted shop wing)",
+    "overall_width_ft": 82.33,
+    "overall_depth_ft": 57.33,
+    "ridge_height_display": "26'-2\"",
+    "ridge_height_ft": 26.16,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 10.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.0",
+        "elevation": 20.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Clear-Span Steel Barndominium Frame (26'-2\" Ridge Peak, Matte-Black Standing-Seam Metal Roof) + Crimson Barn-Red Vertical Metal Siding & Matte-Black Steel Porch/Deck Framing",
+    "vaulted_two_bay_16x14_collectors_shop_with_skylights": true,
+    "double_height_clerestory_vaulted_great_room": true,
+    "gourmet_10ft_quartz_waterfall_island_kitchen": true,
+    "main_level_primary_suite_with_curbless_shower_and_walkin_closet": true,
+    "expansive_725_sf_level2_vaulted_loft_and_craft_suite": true,
+    "two_story_west_covered_porch_and_upper_sunset_deck": true,
+    "covered_32x12_south_front_entry_porch": true
+  },
+  "shopify_tags": [
+    "Shop House Barndominium",
+    "Collector Garage",
+    "2-Bay 16x14 Shop",
+    "Vaulted Great Room",
+    "Waterfall Kitchen Island",
+    "Vaulted Loft",
+    "Covered Upper Deck",
+    "Barn Red Metal Siding",
+    "2 Story",
+    "2 Bedrooms Plus Loft",
+    "2 Bathrooms",
+    "2150 Sq Ft Living",
+    "1754 Sq Ft Shop",
+    "3904 Sq Ft Enclosed",
+    "4672 Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "2150",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "1425",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "725",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "768",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "1754",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "4672",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "2",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "2 Full",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "82'-4\" x 57'-4\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "26'-2\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_enclosed_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 11712.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-THEINDUSTRY-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "11712.00",
+        "sku": "BH-THEINDUSTRY-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "number": "1",
+      "name": "Double-Height Vaulted Great Room & Gourmet Waterfall-Island Kitchen",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 510.0,
+      "approx_clear_dims_ft": "26.4' x 19.3'"
+    },
+    {
+      "number": "2",
+      "name": "Main-Level Primary Suite Bedroom (Bedroom 1) w/ Double French Doors to West Porch",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 221.0,
+      "approx_clear_dims_ft": "15.3' x 14.5'"
+    },
+    {
+      "number": "3",
+      "name": "Primary En-Suite Full Bathroom (Bath 1) w/ Curbless Walk-In Tile Shower, Private WC & 72-In Vanity",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 132.0,
+      "approx_clear_dims_ft": "15.3' x 8.6'"
+    },
+    {
+      "number": "4",
+      "name": "Primary Suite Walk-In Closet (CLT 1) w/ Built-In Shelving",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 84.0,
+      "approx_clear_dims_ft": "14.5' x 5.8'"
+    },
+    {
+      "number": "5",
+      "name": "Main-Level Secondary Bedroom (Bedroom 2) w/ Double Solid-Wood Closet (CLT 2)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 174.0,
+      "approx_clear_dims_ft": "14.5' x 12.0'"
+    },
+    {
+      "number": "6",
+      "name": "Main-Level Hall Full Bathroom (Bath 2) w/ Herringbone-Tile Tub/Shower & Vanity",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 51.0,
+      "approx_clear_dims_ft": "10.2' x 5.0'"
+    },
+    {
+      "number": "7",
+      "name": "Level 2 Vaulted Loft / Craft Room Suite w/ Hardwood Floors & Double French Doors to Deck",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2",
+      "area_sqft": 706.6,
+      "approx_clear_dims_ft": "30.1' x 23.4'"
+    },
+    {
+      "number": "8",
+      "name": "Vaulted Two-Bay Collector's Garage / Workshop w/ Twin 16'x14' Glass-Sectional Doors & Laundry Zone",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1",
+      "area_sqft": 1609.0,
+      "approx_clear_dims_ft": "37.4' x 43.0'"
+    },
+    {
+      "number": "9",
+      "name": "Covered South Front Porch",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 384.0,
+      "approx_clear_dims_ft": "32.0' x 12.0'"
+    },
+    {
+      "number": "10",
+      "name": "Covered West Primary Suite Porch",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 192.0,
+      "approx_clear_dims_ft": "12.0' x 16.0'"
+    },
+    {
+      "number": "11",
+      "name": "Covered Level 2 West Sunset Deck",
+      "zone_type": "covered_balcony",
+      "level": "Level 2",
+      "area_sqft": 192.0,
+      "approx_clear_dims_ft": "12.0' x 16.0'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Double-Height Living Core (Level 1): 510 SF Vaulted Clerestory Great Room + Gourmet Kitchen w/ 10' Quartz Waterfall Island, 36-In Range/Hood & Polished Concrete Floor",
+    "Main-Level Bedroom Wing (Level 1): Primary Suite w/ West Porch French Doors, Curbless Subway-Tile Shower, 72-In Vanity & 84 SF Walk-In Closet + Bedroom 2 & Herringbone-Tile Full Bath 2",
+    "Vaulted Loft & Sunset Deck (Level 2): 725 SF Gross / 707 SF Clear Hardwood-Floored Vaulted Craft/Loft Suite Opening onto 192 SF Covered 2nd-Story West Deck",
+    "Vaulted Collector's Shop & Porches: 1,754 SF Gross / 1,609 SF Clear Vaulted Shop w/ Twin 16'x14' Glass-Sectional Overhead Doors, Skylights & Laundry + 384 SF South Porch & 192 SF West Porch"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_01_Exterior_Front_Corner_SE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_02_Exterior_South_Full_Span_Broadside_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_03_Exterior_East_Twin_Shop_Facade_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_04_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_05_Exterior_Rear_Corner_NE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_06_Vaulted_Great_Room_And_Kitchen_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_07_Gourmet_Waterfall_Island_Kitchen_Axial.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_08_Great_Room_Media_Wall_And_Clerestory.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_09_Primary_Suite_Bedroom_French_Doors.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_10_Primary_Ensuite_Bath_And_WalkIn_Closet.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_11_Hall_Full_Bathroom_Herringbone_Tub.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_12_Secondary_Bedroom_Suite_And_Closet.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_13_Level2_Vaulted_Loft_And_Craft_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_14_Covered_Second_Story_West_Deck_View.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/bases/The_Industry_Base_15_Vaulted_Two_Bay_Collector_Shop_Hero.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_01_Exterior_Front_Corner_SE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_02_Exterior_South_Full_Span_Broadside_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_03_Exterior_East_Twin_Shop_Facade_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_04_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_05_Exterior_Rear_Corner_NE_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_06_Vaulted_Great_Room_And_Kitchen_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_07_Gourmet_Waterfall_Island_Kitchen_Axial.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_08_Great_Room_Media_Wall_And_Clerestory.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_09_Primary_Suite_Bedroom_French_Doors.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_10_Primary_Ensuite_Bath_And_WalkIn_Closet.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_11_Hall_Full_Bathroom_Herringbone_Tub.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_12_Secondary_Bedroom_Suite_And_Closet.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_13_Level2_Vaulted_Loft_And_Craft_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_14_Covered_Second_Story_West_Deck_View.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Enhanced_15_Vaulted_Two_Bay_Collector_Shop_Hero.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 1425,
+        "garage_sqft": 1754,
+        "porch_sqft": 576,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Floor_Plan_Level_1.png"
+      },
+      {
+        "level": "Level 2",
+        "living_sqft": 725,
+        "garage_sqft": 0,
+        "porch_sqft": 192,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_industry/The_Industry_Floor_Plan_Level_2.png"
+      }
+    ]
+  },
+  "filter_style": "rustic",
+  "shopify_handle": "the-industry-modern-industrial-barndominium-plan-with-shop",
+  "variants": [
+    {
+      "title": "PDF Study Set",
+      "price": "99.00",
+      "vid": 45800197521465
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "1200.00",
+      "vid": 45800197554233
+    }
+  ]
+}

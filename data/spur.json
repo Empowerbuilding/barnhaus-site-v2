@@ -1,0 +1,351 @@
+{
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "The Spur",
+  "slug": "the_spur",
+  "plan_code": "BH-SPR-4700",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\The Spur\\The Spur.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\The Spur\\The Spur - Marketing Test.rvt",
+  "stories": 2,
+  "archetype": "Two-Story Sprawling Modern Hill Country Estate Barndominium w/ Heavy Timber Porte-Cochere, Soaring Cedar-Truss Great Room & Limestone Fireplace, Designer Wet Bar & Glass Wine Wall, Gourmet Waterfall Island Kitchen, Main-Floor Primary Sanctuary, Upper Game Room Loft & Deep Covered Rear Living Pavilion w/ Summer Kitchen",
+  "sqft_breakdown": {
+    "living_sqft_total": 4700,
+    "level1_living_sqft": 3580,
+    "level2_living_sqft": 1120,
+    "net_interior_room_sum_sqft": 4450,
+    "garage_enclosed_sqft": 920,
+    "total_enclosed_sqft": 5620,
+    "porch_and_deck_sqft": 1940,
+    "front_covered_porch_sqft": 340,
+    "rear_covered_patio_sqft": 1150,
+    "upper_covered_balcony_sqft": 0,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 6890,
+    "total_under_roof_sqft": 7560
+  },
+  "program_counts": {
+    "bedrooms": 4,
+    "bedrooms_note": "4 Private Bedroom Suites (Main-Floor Master Sanctuary w/ Spa Bath & Walk-In Wardrobe + Main-Floor Guest En-Suite Bed 2 + Upper Bedroom 3 + Upper Bedroom 4 + Upper Entertainment Game Room Loft)",
+    "full_bathrooms": 3,
+    "half_bathrooms": 1,
+    "bathrooms_display": "3 Full + 1 Half Bathrooms (Primary En-Suite Spa Sanctuary + Main-Floor Guest En-Suite Bath + Upper Jack & Jill Bath 3 + Main-Floor Powder Bath)",
+    "garage_bays": 3,
+    "garage_bays_note": "920 SF Oversized 3-Car Shop & Collector Garage Bay w/ High Ceilings & Modern Tinted Glass Overhead Doors + 450 SF Timber Porte-Cochere",
+    "window_count": 35,
+    "door_count": 39,
+    "lighting_fixture_count": 352,
+    "casework_element_count": 147,
+    "plumbing_fixture_count": 28
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "100'-2\" x 88'-3\"",
+    "overall_footprint_with_eaves_note": "131'-10\" x 52'-9\" structural wall envelope (131'-10\" x 77'-10\" overall roof eave and outdoor veranda envelope)",
+    "overall_width_ft": 100.16,
+    "overall_depth_ft": 88.25,
+    "ridge_height_display": "22'-0\"",
+    "ridge_height_ft": 22.0,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 11.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 20.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Heavy Timber & Structural Steel Hybrid Framing + Charcoal Vertical Board-and-Batten Siding, Texas Limestone Split-Face Foundation Plinth & Fireplace Chimney, Exposed Natural Douglas Fir Trusses, Matte Black Standing-Seam Metal Roof & Matte Black Storefront Mullions",
+    "curved_barrel_vault_front_entry_canopy_with_warm_cedar_soffit": true,
+    "soaring_great_room_with_full_height_dry_stack_stone_fireplace": true,
+    "gourmet_chefs_kitchen_with_waterfall_island_and_butlers_pantry": true,
+    "main_floor_primary_sanctuary_with_dual_walk_in_closets_and_spa_bath": true,
+    "second_story_gym_bedroom_with_panoramic_426_sf_covered_terrace": true,
+    "deep_covered_rear_outdoor_living_veranda_with_summer_kitchen": true,
+    "attached_oversized_793_sf_2_bay_garage_with_modern_glass_doors": true
+  },
+  "shopify_tags": [
+    "Modern Hill Country",
+    "Contemporary Barndominium",
+    "Two Story",
+    "Porte Cochere",
+    "Texas Limestone Fireplace",
+    "Chef Kitchen Waterfall Island",
+    "Butler Pantry",
+    "Main Level Primary Suite",
+    "Upper Game Room Loft",
+    "Outdoor Kitchen Pavilion",
+    "3-Car Garage",
+    "4 Bedrooms",
+    "3.5 Bathrooms",
+    "4700 Sq Ft Living",
+    "7500+ Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "4700",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "3580",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "1120",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "1940",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "920",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "7560",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "3",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "3 Full + 1 Half",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "100'-2\" x 88'-3\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "22'-0\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 14100.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-THESPUR-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "14100.00",
+        "sku": "BH-THESPUR-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "number": "316",
+      "name": "Guest En-Suite Bedroom 2 w/ Vaulted Ceiling",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 254.0,
+      "approx_clear_dims_ft": "16.4' x 15.5'"
+    },
+    {
+      "number": "317",
+      "name": "Guest En-Suite Bath 2 w/ Tile Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 34.0,
+      "approx_clear_dims_ft": "4.0' x 8.5'"
+    },
+    {
+      "number": "318",
+      "name": "Service Drop Zone, Laundry & Mudroom Suite",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 131.0,
+      "approx_clear_dims_ft": "7.0' x 18.8'"
+    },
+    {
+      "number": "319",
+      "name": "Primary Walk-In Wardrobe Suite w/ Custom Built-Ins",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 111.0,
+      "approx_clear_dims_ft": "11.8' x 9.4'"
+    },
+    {
+      "number": "320",
+      "name": "Primary King Bedroom Sanctuary w/ Vaulted Ceiling & Patio Portal",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 375.0,
+      "approx_clear_dims_ft": "18.8' x 20.0'"
+    },
+    {
+      "number": "321",
+      "name": "Walk-In Butler's Pantry & Scullery Prep Suite",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 45.0,
+      "approx_clear_dims_ft": "5.0' x 9.0'"
+    },
+    {
+      "number": "322",
+      "name": "Main-Floor Powder Bathroom (Half Bath)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 21.0,
+      "approx_clear_dims_ft": "5.0' x 4.3'"
+    },
+    {
+      "number": "330",
+      "name": "Monumental Vaulted Great Room, Chef's Kitchen & Dining Gallery",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 1450.0,
+      "approx_clear_dims_ft": "63.1' x 23.0'"
+    },
+    {
+      "number": "332",
+      "name": "Attached 3-Car Shop & Collector Garage Bay",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1.0",
+      "area_sqft": 920.0,
+      "approx_clear_dims_ft": "35.3' x 26.0'"
+    },
+    {
+      "number": "333",
+      "name": "Deep Covered Rear Outdoor Living Pavilion & Kitchen",
+      "zone_type": "covered_patio",
+      "level": "Level 1.0",
+      "area_sqft": 1150.0,
+      "approx_clear_dims_ft": "43.5' x 26.4'"
+    },
+    {
+      "number": "345",
+      "name": "Primary En-Suite Spa Sanctuary w/ Freestanding Soaking Tub & Dual Vanities",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 117.0,
+      "approx_clear_dims_ft": "11.4' x 10.2'"
+    },
+    {
+      "number": "334",
+      "name": "Upper Bedroom Suite 3 w/ Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 172.0,
+      "approx_clear_dims_ft": "13.0' x 13.3'"
+    },
+    {
+      "number": "335",
+      "name": "Upper Bedroom Suite 4 w/ Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 179.0,
+      "approx_clear_dims_ft": "13.5' x 13.3'"
+    },
+    {
+      "number": "338",
+      "name": "Second-Floor Entertainment & Game Room Loft",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 296.0,
+      "approx_clear_dims_ft": "22.8' x 13.0'"
+    },
+    {
+      "number": "341",
+      "name": "Jack & Jill Bathroom Suite (Bath 3)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 50.0,
+      "approx_clear_dims_ft": "7.2' x 6.8'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Vaulted Timber Portico & Great Room Pavilion: 340 SF Cedar Entry Porch, 63'x23' Soaring Vaulted Living, Dining & Kitchen Pavilion beneath Exposed Cedar Trusses, Monumental Limestone Fireplace & Seamless Sliding Glass Wall",
+    "Gourmet Scullery & Entertaining Bar: Waterfall Prep Island, Designer Wet Bar & Glass Wine Wall, 9'x5' Walk-In Butler's Pantry, Laundry Drop Zone & 920 SF 3-Car Shop Garage + 450 SF Timber Porte-Cochere",
+    "Main-Level Primary Sanctuary: Private 20'x19' King Bedroom Suite w/ Vaulted Ceiling & Patio Portal, 11'x10' Spa Bathroom w/ Freestanding Tub & Walk-In Wet Shower, 12'x9' Walk-In Dressing Wardrobe",
+    "Level 2 Game Room & Suites: 23'x13' Second-Floor Entertainment Game Room Loft, Bed 3 & Bed 4 Suites w/ Jack & Jill Full Bath, Overlooking Vaulted Great Room Below",
+    "Rear Outdoor Living Pavilion: Deep Covered Outdoor Pavilion w/ Built-In BBQ Kitchen & Bar Island, Vaulted Cedar Ceiling, and Direct Access to Sunlit Pool Deck"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/bases/The_Spur_Base_01_Exterior_Front_Entry_South_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/bases/The_Spur_Base_02_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/bases/The_Spur_Base_03_Exterior_Rear_Elevation_North_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/bases/The_Spur_Base_04_Exterior_Rear_Corner_NW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/bases/The_Spur_Base_05_Porte_Cochere_Motor_Court_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/bases/The_Spur_Base_06_Great_Room_Vaulted_Living_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/bases/The_Spur_Base_07_Wet_Bar_Wine_Wall_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/bases/The_Spur_Base_08_Chefs_Kitchen_Island_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/bases/The_Spur_Base_09_Primary_Spa_Bathroom_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/bases/The_Spur_Base_10_Rear_Covered_Patio_Kitchen_Bar.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_Enhanced_01_Exterior_Front_Entry_South_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_Enhanced_02_Exterior_Front_Corner_SW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_Enhanced_03_Exterior_Rear_Elevation_North_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_Enhanced_04_Exterior_Rear_Corner_NW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_Enhanced_05_Porte_Cochere_Motor_Court_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_Enhanced_06_Great_Room_Vaulted_Living_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_Enhanced_07_Wet_Bar_Wine_Wall_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_Enhanced_08_Chefs_Kitchen_Island_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_Enhanced_09_Primary_Spa_Bathroom_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_Enhanced_10_Rear_Covered_Patio_Kitchen_Bar.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 3580,
+        "garage_sqft": 920,
+        "porch_sqft": 1490,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_Floor_Plan_Level_1.png"
+      },
+      {
+        "level": "Level 2",
+        "living_sqft": 1120,
+        "garage_sqft": 0,
+        "porch_sqft": 0,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_Floor_Plan_Level_2.png"
+      }
+    ]
+  },
+  "filter_style": "hill_country"
+}
