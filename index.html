@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=28">
+<link rel="stylesheet" href="/assets/style.css?v=29">
 </head>
 <body>
 
@@ -63,6 +63,14 @@
 <div class="filterbar">
   <div class="wrap">
     <div class="filter-card">
+      <select class="fselect" aria-label="Filter by style">
+        <option value="all" selected>All Styles</option>
+        <option value="modern">Modern</option>
+        <option value="hill_country">Hill Country</option>
+        <option value="farmhouse">Farmhouse</option>
+        <option value="rustic">Rustic</option>
+        <option value="contemporary">Contemporary</option>
+      </select>
       <button class="fchip active" data-s="all">All Styles</button>
       <button class="fchip" data-s="modern">Modern</button>
       <button class="fchip" data-s="hill_country">Hill Country</button>
@@ -1425,6 +1433,11 @@
 
 <div class="lightbox" id="lightbox"><img id="lightbox-img" src="" alt="Enlarged image"></div>
 <script>
+var fsel = document.querySelector('.fselect');
+if (fsel) fsel.addEventListener('change', function(){
+  var chip = document.querySelector('.fchip[data-s="' + fsel.value + '"]');
+  if (chip) chip.click();
+});
 document.querySelectorAll('.fchip').forEach(function(c){
   c.addEventListener('click', function(){
     document.querySelectorAll('.fchip').forEach(function(x){x.classList.remove('active')});
