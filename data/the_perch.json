@@ -6,7 +6,7 @@
   "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\The Perch\\The Perch.rvt",
   "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\The Perch\\The Perch - Marketing Test.rvt",
   "stories": 2,
-  "archetype": "Two-Story Modern Hillside Architectural Estate w/ Curved Barrel-Vault Entry Portico, Soaring Great Room & Dry-Stack Stone Fireplace, Gourmet Waterfall Kitchen, Butler's Pantry, Main-Level Primary Spa Sanctuary, Upper-Level Gym/Guest Suite w/ Panoramic Covered Terrace, Deep Rear Outdoor Living Veranda w/ Kitchen & 2-Bay Garage",
+  "archetype": "Two-Story Modern Hillside Architectural Estate w/ Curved Barrel-Vault Cedar Entry Portico, Soaring Great Room & Dry-Stack Stone Fireplace, Gourmet Waterfall Kitchen, Butler's Pantry, Main-Level Primary Spa Sanctuary, Upper-Level Gym/Guest Suite w/ Panoramic Covered Terrace, Deep Rear Outdoor Living Veranda w/ Kitchen & 2-Bay Garage",
   "sqft_breakdown": {
     "living_sqft_total": 2471,
     "level1_living_sqft": 2026,
@@ -24,12 +24,12 @@
   },
   "program_counts": {
     "bedrooms": 3,
-    "bedrooms_note": "3 Private Bedroom Suites (Main-Floor Master Sanctuary w/ Spa Bath & Walk-In Wardrobe + Main-Floor Office/Study/Bed 2 + Upper Gym/Bedroom Suite w/ Murphy Bed & Terrace)",
+    "bedrooms_note": "3 Private Bedroom Suites (Main-Floor Master Sanctuary w/ Spa Bath & Dual Walk-In Wardrobes + Main-Floor Office/Study/Bed 2 + Upper Gym/Bedroom Suite w/ Murphy Bed & Viewing Terrace)",
     "full_bathrooms": 2,
     "half_bathrooms": 1,
-    "bathrooms_display": "2 Full + 1 Half Bathrooms (Primary En-Suite Spa Sanctuary w/ Dual Vanities & Walk-In Wet Room + Upper Suite Bath + Main-Floor Powder Bath)",
+    "bathrooms_display": "2 Full + 1 Half Bathrooms (Primary En-Suite Spa Sanctuary w/ Dual Vanities & Walk-In Wet Room + Upper Suite Full Bath + Main-Floor Powder Bath)",
     "garage_bays": 2,
-    "garage_bays_note": "793 SF Oversized 2-Bay Garage Bay w/ High Ceilings & Dual Sectional Doors w/ Modern Tinted Glass Lites",
+    "garage_bays_note": "793 SF Oversized 2-Bay Garage w/ High Ceilings & Dual Matte Black Sectional Doors w/ Glass Lites",
     "window_count": 31,
     "door_count": 22,
     "lighting_fixture_count": 196,
@@ -62,7 +62,7 @@
     ]
   },
   "architectural_features": {
-    "structural_system": "Barnhaus Engineered Heavy Timber & Structural Steel Hybrid Framing + Matte Dark Charcoal Corrugated Steel Siding, Light Grey Dry-Stack Natural Stone Plinth & Fireplace Chimney, Curved Barrel-Vault Cedar Soffit Entry Canopy & Matte Black Mullions",
+    "structural_system": "Barnhaus Engineered Heavy Timber & Structural Steel Hybrid Framing + Crisp Architectural White Vertical Metal Siding, Light Grey Dry-Stack Natural Stone Wainscoting & Fireplace Chimney, Curved Barrel-Vault Cedar Soffit Entry Canopy & Matte Black Metal Roofs/Mullions",
     "curved_barrel_vault_front_entry_canopy_with_warm_cedar_soffit": true,
     "soaring_great_room_with_full_height_dry_stack_stone_fireplace": true,
     "gourmet_chefs_kitchen_with_waterfall_island_and_butlers_pantry": true,
@@ -152,7 +152,7 @@
     {
       "namespace": "barnhaus",
       "key": "hero_video_reel_url",
-      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_FullHouse_Marketing_Enscape_v1.mp4",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_FullHouse_Marketing_Enscape_v2_wide.mp4",
       "type": "url"
     }
   ],
@@ -345,29 +345,30 @@
     "Rear Outdoor Living Veranda: Deep Covered Veranda w/ Integrated Outdoor Summer Kitchen & Bar, Dry-Stack Stone Accents, and Spiral Staircase connecting to the Upper Balcony"
   ],
   "media_assets": {
-    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_FullHouse_Marketing_Enscape_v1.mp4",
-    "raw_walkthrough_money_shots_v1_wide": [
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_01_Exterior_Front_Entry_Hero_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_02_Exterior_Front_Corner_Persp_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_03_Exterior_Rear_Veranda_and_Pool_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_04_Exterior_Front_Dusk_Twilight_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_05_Great_Room_Stone_Fireplace_Hero.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_06_Chefs_Kitchen_Island_Hero.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_07_Primary_Spa_Bathroom_Vanity.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_08_Open_Dining_and_Veranda_View.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_09_Walk_In_Butler_Pantry.png",
+    "walkthrough_video_v2_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_FullHouse_Marketing_Enscape_v2_wide.mp4",
+    "walkthrough_video_v1_alias_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v2_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_01_Exterior_Front_Entry_North_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_02_Exterior_Front_Corner_NW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_03_Exterior_Rear_Elevation_South_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_04_Exterior_Rear_Corner_SW_Twilight_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_05_Curved_Cedar_Entry_Canopy_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_06_Great_Room_Stone_Fireplace_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_07_Chefs_Kitchen_Island_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_08_Walk_In_Butler_Pantry.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_09_Primary_Spa_Bathroom_Suite.png",
       "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/bases/The_Perch_Base_10_Veranda_Outdoor_Kitchen_Bar.png"
     ],
     "enhanced_standalone_money_shots": [
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_01_Exterior_Front_Entry_Hero_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_02_Exterior_Front_Corner_Persp_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_03_Exterior_Rear_Veranda_and_Pool_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_04_Exterior_Front_Dusk_Twilight_60FOV.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_05_Great_Room_Stone_Fireplace_Hero.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_06_Chefs_Kitchen_Island_Hero.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_07_Primary_Spa_Bathroom_Vanity.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_08_Open_Dining_and_Veranda_View.png",
-      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_09_Walk_In_Butler_Pantry.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_01_Exterior_Front_Entry_North_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_02_Exterior_Front_Corner_NW_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_03_Exterior_Rear_Elevation_South_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_04_Exterior_Rear_Corner_SW_Twilight_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_05_Curved_Cedar_Entry_Canopy_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_06_Great_Room_Stone_Fireplace_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_07_Chefs_Kitchen_Island_Hero.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_08_Walk_In_Butler_Pantry.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_09_Primary_Spa_Bathroom_Suite.png",
       "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_perch/The_Perch_Enhanced_10_Veranda_Outdoor_Kitchen_Bar.png"
     ],
     "floorplans": [
