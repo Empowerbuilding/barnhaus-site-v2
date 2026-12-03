@@ -38,7 +38,7 @@ for slug in set(s for p in PLANS for s in p['related']):
 
 TPL = open(f'{SITE}/plans/silverton/index.html').read()
 # exact regions extracted once, replaced literally (no nested-div regex risk)
-FP_REGION = re.search(r'<div class="floorplan">.*?</div>\n      (?=<aside class="panel">)', TPL, re.S).group(0)
+FP_REGION = re.search(r'<div class="floorplan">.*?</div>(?=\n      </div>\n      <aside class="panel">)', TPL, re.S).group(0)
 REL_REGION = re.search(r'<div class="rel-grid">.*?</a>\n    </div>\n  </div>\n</section>', TPL, re.S).group(0)
 GALLERY_REGION = re.search(r'<div class="gallery">.*?</div>', TPL, re.S).group(0)
 SPECLIST_REGION = re.search(r'<ul class="speclist">.*?</ul>', TPL, re.S).group(0)

@@ -297,7 +297,7 @@ body.pdp .detail-head h3{font-size:clamp(26px,4vw,40px)}
 /* ============ v10: uniform card skeleton — price + CTAs always aligned ============ */
 .card-arch{min-height:62px}
 .price-row{margin-top:auto}
-.card-ctas{margin-top:0}
+.card-ctas{margin-top:auto}
 
 /* ============ v12: video play overlay (no native controls until play) ============ */
 .vplay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;cursor:pointer;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.35));z-index:2}

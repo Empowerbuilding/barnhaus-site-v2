@@ -82,7 +82,7 @@ def relinfo(slug):
     return rel_meta[slug]
 
 TPL = open(f'{SITE}/plans/silverton/index.html').read()
-FP_REGION = re.search(r'<div class="floorplan">.*?</div>\n      (?=<aside class="panel">)', TPL, re.S).group(0)
+FP_REGION = re.search(r'<div class="floorplan">.*?</div>(?=\n      </div>\n      <aside class="panel">)', TPL, re.S).group(0)
 REL_REGION = re.search(r'<div class="rel-grid">.*?</a>\n    </div>\n  </div>\n</section>', TPL, re.S).group(0)
 GALLERY_REGION = re.search(r'<div class="gallery">.*?</div>', TPL, re.S).group(0)
 SPECLIST_REGION = re.search(r'<ul class="speclist">.*?</ul>', TPL, re.S).group(0)
@@ -160,7 +160,7 @@ for plan in PLANS:
         fp_lines.append(f'          <div class="fp-label"><span>Level {i} Floor Plan</span><b>{fp_b}</b></div>')
         fp_lines.append(f'          <img src="/assets/plans/{slug}/fp{i}.webp{vb}" alt="{disp} floor plan — Level {i}" class="zoomable" loading="lazy">')
         fp_lines.append('        </div>')
-    cur_fp = re.search(r'<div class="floorplan">.*?</div>\n      (?=<aside class="panel">)', html, re.S).group(0)
+    cur_fp = re.search(r'<div class="floorplan">.*?</div>(?=\n      </div>\n      <aside class="panel">)', html, re.S).group(0)
     html = html.replace(cur_fp, '\n'.join(fp_lines) + '\n      ', 1)
     baths = f"{pc['full_bathrooms']} Full + {pc['half_bathrooms']} Half" if pc.get('half_bathrooms') else f"{pc['full_bathrooms']} Full"
     garage = f"{pc['garage_bays']}-Car · {fmt(sq['garage_enclosed_sqft'])} SF" if sq.get('garage_enclosed_sqft') else '—'
