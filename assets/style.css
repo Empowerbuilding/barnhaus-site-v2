@@ -17,6 +17,7 @@ a{text-decoration:none;color:inherit}
 nav{position:fixed;top:8px;left:0;right:0;z-index:50;padding:0 4px}
 @media(min-width:640px){nav{padding:0 8px}}
 @media(min-width:1024px){nav{padding:0 12px}}
+nav>.wrap{max-width:none;padding:0}
 .nav-inner{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:16px;border:1px solid rgba(31,41,55,.5);box-shadow:0 25px 50px -12px rgba(0,0,0,.5)}
 .nav-row{padding:8px 16px;display:flex;justify-content:space-between;align-items:center}
 @media(min-width:640px){.nav-row{padding:8px 24px}}
