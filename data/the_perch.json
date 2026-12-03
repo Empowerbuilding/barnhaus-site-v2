@@ -388,5 +388,18 @@
       }
     ]
   },
-  "filter_style": "contemporary"
+  "filter_style": "contemporary",
+  "shopify_handle": "the-perch-barndominium-plan",
+  "variants": [
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440806592569"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440806625337"
+    }
+  ]
 }

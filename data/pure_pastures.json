@@ -1,346 +1,359 @@
 {
- "schema_version": "barnhaus.catalog_shopify_data.v1",
- "plan_name": "Pure Pastures",
- "slug": "pure_pastures",
- "plan_code": "BH-PPA-2626",
- "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Pure Pastures\\Pure Pastures.rvt",
- "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Pure Pastures\\Pure Pastures - Marketing Test.rvt",
- "stories": 1,
- "archetype": "Single-Story Modern Pastoral Split-Shed Clerestory Barndominium w/ 4-Window Clerestory Monitor, 40.5'x19.6' Vaulted Stone-Fireplace Great Room, Chef's Waterfall-Island Kitchen & Walk-In Double-Oven Pantry, 4 Bedrooms, 2.5 Baths, Concealed Safe Alcove, Mudroom/Laundry/Pet Entry, 65'x11' Covered Rear Fireplace Patio & 26'x51' (1,345 SF) Open-Air Steel Carport Pavilion",
- "sqft_breakdown": {
-  "living_sqft_total": 2626,
-  "level1_living_sqft": 2626,
-  "level2_living_sqft": 0,
-  "net_interior_room_sum_sqft": 2393,
-  "garage_enclosed_sqft": 0,
-  "total_enclosed_sqft": 2626,
-  "porch_and_deck_sqft": 790,
-  "front_covered_porch_sqft": 61,
-  "rear_covered_fireplace_porch_sqft": 729,
-  "covered_carport_sqft": 1345,
-  "ground_footprint_under_roof_sqft": 4761,
-  "total_under_roof_sqft": 4761
- },
- "program_counts": {
-  "bedrooms": 4,
-  "bedrooms_note": "4 Bedrooms (14'x15' Primary Suite w/ Walk-In Closet & 14'x10' Spa Bath + 14'x11' South Bed 2 + 14'x15' Bed 3 w/ Built-In Wardrobes & Study Desk + 14'x13' Bed 4 w/ Built-In Wardrobes & Study Desk)",
-  "full_bathrooms": 2,
-  "half_bathrooms": 1,
-  "bathrooms_display": "2.5 Bathrooms (Primary Spa En-Suite w/ Dual Wall-Mount Vanities, Freestanding Soaking Tub, Frameless Walk-In Shower w/ Seat & Private WC + West Wing Full Bath 2 w/ Dual Vanities, Private WC & Walk-In Tile Shower w/ Bench + Guest Powder Bath)",
-  "garage_bays": 2,
-  "garage_bays_note": "1,345 SF (26'-2\" x 51'-5\") Open-Air Steel-Framed Covered Carport Pavilion w/ Diagonal Knee-Braces (accommodates 2 to 4 vehicles / ranch UTVs)",
-  "window_count": 31,
-  "door_count": 21,
-  "lighting_fixture_count": 82,
-  "casework_element_count": 87,
-  "plumbing_fixture_count": 21
- },
- "envelope_dimensions": {
-  "overall_footprint_display": "91'-5\" x 57'-5\"",
-  "overall_footprint_with_eaves_note": "65'-3\" x 40'-3\" conditioned living shell; 91'-5\" x 57'-5\" structural column & slab envelope including east carport & covered patios (93'-5\" x 57'-7\" overall standing-seam roof eave span)",
-  "overall_width_ft": 91.42,
-  "overall_depth_ft": 57.42,
-  "ridge_height_display": "19'-2\"",
-  "ridge_height_ft": 19.19,
-  "levels": [
-   {
-    "id": 364856,
-    "name": "Level 0",
-    "elevation": -5.0
-   }
-  ]
- },
- "architectural_features": {
-  "structural_system": "Barnhaus Engineered Steel & PBR Barndominium Framing + Warm Light Putty-Cream Vertical Ribbed Metal Lower Siding, Medium Slate-Pewter Vertical Ribbed Clerestory Monitor Band, Matte Charcoal-Bronze Standing-Seam Split-Shed Roofs, Slim Matte-Black HSS 4x4 Steel Porch & Carport Columns w/ Diagonal Knee-Braces & Natural Light-Gray Cut-Stone Rear Fireplace Chimney",
-  "split_shed_clerestory_monitor_with_four_horizontal_south_windows": true,
-  "vaulted_40x20_great_room_with_stone_fireplace_and_chefs_waterfall_island": true,
-  "walk_in_appliance_pantry_with_built_in_double_oven_and_secondary_refrigerator": true,
-  "mudroom_laundry_and_pet_entry_with_bench_boot_shelving_and_dog_food_station": true,
-  "primary_suite_with_soaking_tub_walk_in_shower_and_concealed_5x2_safe_alcove": true,
-  "open_air_26x51_steel_carport_pavilion_plus_65x11_covered_rear_fireplace_patio": true
- },
- "shopify_tags": [
-  "Single Story",
-  "Modern Barndominium",
-  "Split Shed Clerestory",
-  "4 Bedrooms",
-  "2.5 Bathrooms",
-  "Open Air Carport",
-  "Walk-In Appliance Pantry",
-  "Outdoor Fireplace Patio",
-  "Safe Room Alcove",
-  "Pet Friendly Mudroom",
-  "2500-3000 Sq Ft Living"
- ],
- "shopify_metafields": [
-  {
-   "namespace": "barnhaus",
-   "key": "living_sqft",
-   "value": "2626",
-   "type": "number_integer"
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "Pure Pastures",
+  "slug": "pure_pastures",
+  "plan_code": "BH-PPA-2626",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Pure Pastures\\Pure Pastures.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Pure Pastures\\Pure Pastures - Marketing Test.rvt",
+  "stories": 1,
+  "archetype": "Single-Story Modern Pastoral Split-Shed Clerestory Barndominium w/ 4-Window Clerestory Monitor, 40.5'x19.6' Vaulted Stone-Fireplace Great Room, Chef's Waterfall-Island Kitchen & Walk-In Double-Oven Pantry, 4 Bedrooms, 2.5 Baths, Concealed Safe Alcove, Mudroom/Laundry/Pet Entry, 65'x11' Covered Rear Fireplace Patio & 26'x51' (1,345 SF) Open-Air Steel Carport Pavilion",
+  "sqft_breakdown": {
+    "living_sqft_total": 2626,
+    "level1_living_sqft": 2626,
+    "level2_living_sqft": 0,
+    "net_interior_room_sum_sqft": 2393,
+    "garage_enclosed_sqft": 0,
+    "total_enclosed_sqft": 2626,
+    "porch_and_deck_sqft": 790,
+    "front_covered_porch_sqft": 61,
+    "rear_covered_fireplace_porch_sqft": 729,
+    "covered_carport_sqft": 1345,
+    "ground_footprint_under_roof_sqft": 4761,
+    "total_under_roof_sqft": 4761
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level1_living_sqft",
-   "value": "2626",
-   "type": "number_integer"
+  "program_counts": {
+    "bedrooms": 4,
+    "bedrooms_note": "4 Bedrooms (14'x15' Primary Suite w/ Walk-In Closet & 14'x10' Spa Bath + 14'x11' South Bed 2 + 14'x15' Bed 3 w/ Built-In Wardrobes & Study Desk + 14'x13' Bed 4 w/ Built-In Wardrobes & Study Desk)",
+    "full_bathrooms": 2,
+    "half_bathrooms": 1,
+    "bathrooms_display": "2.5 Bathrooms (Primary Spa En-Suite w/ Dual Wall-Mount Vanities, Freestanding Soaking Tub, Frameless Walk-In Shower w/ Seat & Private WC + West Wing Full Bath 2 w/ Dual Vanities, Private WC & Walk-In Tile Shower w/ Bench + Guest Powder Bath)",
+    "garage_bays": 2,
+    "garage_bays_note": "1,345 SF (26'-2\" x 51'-5\") Open-Air Steel-Framed Covered Carport Pavilion w/ Diagonal Knee-Braces (accommodates 2 to 4 vehicles / ranch UTVs)",
+    "window_count": 31,
+    "door_count": 21,
+    "lighting_fixture_count": 82,
+    "casework_element_count": 87,
+    "plumbing_fixture_count": 21
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level2_living_sqft",
-   "value": "0",
-   "type": "number_integer"
+  "envelope_dimensions": {
+    "overall_footprint_display": "91'-5\" x 57'-5\"",
+    "overall_footprint_with_eaves_note": "65'-3\" x 40'-3\" conditioned living shell; 91'-5\" x 57'-5\" structural column & slab envelope including east carport & covered patios (93'-5\" x 57'-7\" overall standing-seam roof eave span)",
+    "overall_width_ft": 91.42,
+    "overall_depth_ft": 57.42,
+    "ridge_height_display": "19'-2\"",
+    "ridge_height_ft": 19.19,
+    "levels": [
+      {
+        "id": 364856,
+        "name": "Level 0",
+        "elevation": -5.0
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "porch_carport_sqft",
-   "value": "2135",
-   "type": "number_integer"
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Steel & PBR Barndominium Framing + Warm Light Putty-Cream Vertical Ribbed Metal Lower Siding, Medium Slate-Pewter Vertical Ribbed Clerestory Monitor Band, Matte Charcoal-Bronze Standing-Seam Split-Shed Roofs, Slim Matte-Black HSS 4x4 Steel Porch & Carport Columns w/ Diagonal Knee-Braces & Natural Light-Gray Cut-Stone Rear Fireplace Chimney",
+    "split_shed_clerestory_monitor_with_four_horizontal_south_windows": true,
+    "vaulted_40x20_great_room_with_stone_fireplace_and_chefs_waterfall_island": true,
+    "walk_in_appliance_pantry_with_built_in_double_oven_and_secondary_refrigerator": true,
+    "mudroom_laundry_and_pet_entry_with_bench_boot_shelving_and_dog_food_station": true,
+    "primary_suite_with_soaking_tub_walk_in_shower_and_concealed_5x2_safe_alcove": true,
+    "open_air_26x51_steel_carport_pavilion_plus_65x11_covered_rear_fireplace_patio": true
   },
-  {
-   "namespace": "barnhaus",
-   "key": "garage_sqft",
-   "value": "0",
-   "type": "number_integer"
+  "shopify_tags": [
+    "Single Story",
+    "Modern Barndominium",
+    "Split Shed Clerestory",
+    "4 Bedrooms",
+    "2.5 Bathrooms",
+    "Open Air Carport",
+    "Walk-In Appliance Pantry",
+    "Outdoor Fireplace Patio",
+    "Safe Room Alcove",
+    "Pet Friendly Mudroom",
+    "2500-3000 Sq Ft Living"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "2626",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "2626",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "0",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "2135",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "0",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "4761",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "4",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "2.5",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "91'-5\" x 57'-5\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "19'-2\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 7878.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-PUREPASTURES-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "7878.00",
+        "sku": "BH-PUREPASTURES-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "total_under_roof_sqft",
-   "value": "4761",
-   "type": "number_integer"
+  "room_schedule": [
+    {
+      "number": "101",
+      "name": "Double-Sidelite Entry Foyer & West-Wing Gallery Hall",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 242.3,
+      "approx_clear_dims_ft": "7.0' x 14.7' Foyer + 34.0' x 4.1' Gallery"
+    },
+    {
+      "number": "102",
+      "name": "Vaulted Split-Shed Clerestory Great Room (Living Lounge w/ Stone Fireplace, 8-Seat Dining & Chef's Waterfall Island Kitchen)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 793.8,
+      "approx_clear_dims_ft": "40.5' x 19.6'"
+    },
+    {
+      "number": "103",
+      "name": "Walk-In Chef's Appliance Pantry w/ Built-In Double Oven, Secondary Refrigerator & 3-Tier Shelving",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 95.8,
+      "approx_clear_dims_ft": "9.3' x 10.3'"
+    },
+    {
+      "number": "104",
+      "name": "Mudroom, Laundry & Pet-Station Entry (Built-In Mud Bench, Hooks, Boot & Dog-Food Shelving, W/D & Utility Sink)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 184.9,
+      "approx_clear_dims_ft": "9.3' x 21.2' L-Shaped"
+    },
+    {
+      "number": "105",
+      "name": "Guest Powder Bathroom (1/2 Bath)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 21.7,
+      "approx_clear_dims_ft": "7.0' x 3.1'"
+    },
+    {
+      "number": "106",
+      "name": "Hall Linen Closet & Concealed 5'x2' Safe Alcove",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 17.2,
+      "approx_clear_dims_ft": "4.3' x 4.0'"
+    },
+    {
+      "number": "107",
+      "name": "Primary King Bedroom Suite (10'-0\" Ceiling)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 205.9,
+      "approx_clear_dims_ft": "14.1' x 14.6'"
+    },
+    {
+      "number": "108",
+      "name": "Primary Spa En-Suite Bathroom (Dual Wall-Mount Vanities, Freestanding Soaking Tub, Private WC & Frameless Walk-In Shower w/ Seat)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 133.4,
+      "approx_clear_dims_ft": "13.9' x 9.6'"
+    },
+    {
+      "number": "109",
+      "name": "Primary Walk-In Closet w/ Custom Built-Ins",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 53.9,
+      "approx_clear_dims_ft": "6.2' x 8.7'"
+    },
+    {
+      "number": "110",
+      "name": "South Front Bedroom 2 w/ Reach-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 171.3,
+      "approx_clear_dims_ft": "14.2' x 11.3'"
+    },
+    {
+      "number": "111",
+      "name": "Southwest Bedroom 3 w/ Custom Wardrobes & Built-In Study Desk",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 198.6,
+      "approx_clear_dims_ft": "13.6' x 14.6'"
+    },
+    {
+      "number": "112",
+      "name": "Northwest Bedroom 4 w/ Custom Wardrobes & Built-In Study Desk",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 179.5,
+      "approx_clear_dims_ft": "13.6' x 13.2'"
+    },
+    {
+      "number": "113",
+      "name": "West Wing Full Bathroom 2 (Dual Vanities, Private WC & Frameless Walk-In Tile Shower w/ Bench)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 94.2,
+      "approx_clear_dims_ft": "8.8' x 10.7'"
+    },
+    {
+      "number": "114",
+      "name": "Covered Front Entry Porch",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 61.0,
+      "approx_clear_dims_ft": "10.2' x 6.0'"
+    },
+    {
+      "number": "115",
+      "name": "Full-Width Covered Rear Patio w/ Indoor-Outdoor Masonry Fireplace",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 729.0,
+      "approx_clear_dims_ft": "65.3' x 11.2'"
+    },
+    {
+      "number": "116",
+      "name": "Open-Air Steel-Framed 2-to-4-Bay Covered Carport Pavilion",
+      "zone_type": "covered_carport",
+      "level": "Level 1",
+      "area_sqft": 1345.0,
+      "approx_clear_dims_ft": "26.2' x 51.4'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Vaulted Split-Shed Social Core: Double-Sidelite Foyer, 40.5'x19.6' Clerestory Great Room (Stone-Fireplace Lounge, 8-Seat Dining & Waterfall-Island Chef's Kitchen) & 9.3'x10.3' Walk-In Double-Oven Appliance Pantry",
+    "East Ranch Service & Carport Entry: L-Shaped Mudroom, Laundry & Dog-Food/Boot Station (185 SF) + Guest Powder Bath + 26.2'x51.4' (1,345 SF) Open-Air Steel Carport Pavilion",
+    "South-East Primary Suite Wing: 14.1'x14.6' Primary Bedroom, 13.9'x9.6' Spa En-Suite (Dual Wall-Mount Vanities, Freestanding Tub, Walk-In Shower w/ Seat & WC), Walk-In Closet & Concealed 5'x2' Safe Alcove",
+    "West Bedroom Wing & Covered Patios: South Bed 2 (14.2'x11.3'), Desk/Wardrobe Beds 3 & 4 (13.6'x14.6' & 13.6'x13.2'), Dual-Vanity Bath 2 w/ Walk-In Shower + 65.3'x11.2' (729 SF) Covered Rear Fireplace Patio"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_01_Exterior_SouthWest_SplitShed_Clerestory_and_MotorCourt_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_02_Exterior_South_Front_Clerestory_Monitor_and_Entry_Porch_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_03_Exterior_SouthEast_Open_Steel_Carport_Gable_and_Clerestory_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_04_Exterior_East_Open_Air_Steel_Carport_Pavilion_and_Mudroom_Entry_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_05_Exterior_NorthWest_SplitShed_Step_Profile_and_Covered_Rear_Patio_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_06_Exterior_North_Rear_Covered_Patio_and_Stone_Fireplace_Overlook_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_07_Covered_Front_Entry_Porch_and_Double_Sidelite_Front_Door_Approach.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_08_Double_Sidelite_Entry_Foyer_Reveal_to_Vaulted_Great_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_09_Grand_Cased_Opening_Portal_to_Vaulted_Clerestory_Living_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_10_Vaulted_Clerestory_Living_Room_and_Stone_Fireplace_Feature_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_11_Open_Concept_Dining_and_Chefs_Waterfall_Island_Kitchen_Panorama.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_12_Chefs_Kitchen_Waterfall_Island_and_48in_Rangetop_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_13_Primary_King_Bedroom_Suite_Retreat.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_14_Primary_Spa_Ensuite_Dual_Vanities_and_Frameless_Walk_In_Shower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_15_Primary_Spa_Ensuite_Freestanding_Soaking_Tub_Alcove.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_16_Full_Width_Covered_Rear_Patio_Lounge_and_Exterior_Fireplace.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_02_Exterior_South_Front_Clerestory_Monitor_and_Entry_Porch_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_03_Exterior_SouthEast_Open_Steel_Carport_Gable_and_Clerestory_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_04_Exterior_East_Open_Air_Steel_Carport_Pavilion_and_Mudroom_Entry_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_05_Exterior_NorthWest_SplitShed_Step_Profile_and_Covered_Rear_Patio_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_06_Exterior_North_Rear_Covered_Patio_and_Stone_Fireplace_Overlook_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_07_Covered_Front_Entry_Porch_and_Double_Sidelite_Front_Door_Approach.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_08_Double_Sidelite_Entry_Foyer_Reveal_to_Vaulted_Great_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_09_Grand_Cased_Opening_Portal_to_Vaulted_Clerestory_Living_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_10_Vaulted_Clerestory_Living_Room_and_Stone_Fireplace_Feature_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_11_Open_Concept_Dining_and_Chefs_Waterfall_Island_Kitchen_Panorama.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_12_Chefs_Kitchen_Waterfall_Island_and_48in_Rangetop_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_13_Primary_King_Bedroom_Suite_Retreat.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_14_Primary_Spa_Ensuite_Dual_Vanities_and_Frameless_Walk_In_Shower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_15_Primary_Spa_Ensuite_Freestanding_Soaking_Tub_Alcove.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_16_Full_Width_Covered_Rear_Patio_Lounge_and_Exterior_Fireplace.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 2626,
+        "garage_sqft": 0,
+        "porch_sqft": 2135,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Floor_Plan_Level_1.png"
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "bedrooms",
-   "value": "4",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "bathrooms",
-   "value": "2.5",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "footprint",
-   "value": "91'-5\" x 57'-5\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "ridge_height",
-   "value": "19'-2\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "hero_video_reel_url",
-   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_FullHouse_Marketing_Enscape_v1.mp4",
-   "type": "url"
-  }
- ],
- "pricing_inputs": {
-  "study_set_pdf_usd": 2500.0,
-  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-  "full_engineered_steel_cd_total_usd": 7878.0,
+  "filter_style": "modern",
+  "shopify_handle": "the-pure-pastures-barndominium-plan",
   "variants": [
-   {
-    "option1": "Architectural Study Set (PDF)",
-    "price": "2500.00",
-    "sku": "BH-PUREPASTURES-STUDY-V1",
-    "requires_shipping": false
-   },
-   {
-    "option1": "Full Engineered Steel CD Package",
-    "price": "7878.00",
-    "sku": "BH-PUREPASTURES-FULLCD-V1",
-    "requires_shipping": false
-   }
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440794566713"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440794599481"
+    }
   ]
- },
- "room_schedule": [
-  {
-   "number": "101",
-   "name": "Double-Sidelite Entry Foyer & West-Wing Gallery Hall",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 242.3,
-   "approx_clear_dims_ft": "7.0' x 14.7' Foyer + 34.0' x 4.1' Gallery"
-  },
-  {
-   "number": "102",
-   "name": "Vaulted Split-Shed Clerestory Great Room (Living Lounge w/ Stone Fireplace, 8-Seat Dining & Chef's Waterfall Island Kitchen)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 793.8,
-   "approx_clear_dims_ft": "40.5' x 19.6'"
-  },
-  {
-   "number": "103",
-   "name": "Walk-In Chef's Appliance Pantry w/ Built-In Double Oven, Secondary Refrigerator & 3-Tier Shelving",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 95.8,
-   "approx_clear_dims_ft": "9.3' x 10.3'"
-  },
-  {
-   "number": "104",
-   "name": "Mudroom, Laundry & Pet-Station Entry (Built-In Mud Bench, Hooks, Boot & Dog-Food Shelving, W/D & Utility Sink)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 184.9,
-   "approx_clear_dims_ft": "9.3' x 21.2' L-Shaped"
-  },
-  {
-   "number": "105",
-   "name": "Guest Powder Bathroom (1/2 Bath)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 21.7,
-   "approx_clear_dims_ft": "7.0' x 3.1'"
-  },
-  {
-   "number": "106",
-   "name": "Hall Linen Closet & Concealed 5'x2' Safe Alcove",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 17.2,
-   "approx_clear_dims_ft": "4.3' x 4.0'"
-  },
-  {
-   "number": "107",
-   "name": "Primary King Bedroom Suite (10'-0\" Ceiling)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 205.9,
-   "approx_clear_dims_ft": "14.1' x 14.6'"
-  },
-  {
-   "number": "108",
-   "name": "Primary Spa En-Suite Bathroom (Dual Wall-Mount Vanities, Freestanding Soaking Tub, Private WC & Frameless Walk-In Shower w/ Seat)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 133.4,
-   "approx_clear_dims_ft": "13.9' x 9.6'"
-  },
-  {
-   "number": "109",
-   "name": "Primary Walk-In Closet w/ Custom Built-Ins",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 53.9,
-   "approx_clear_dims_ft": "6.2' x 8.7'"
-  },
-  {
-   "number": "110",
-   "name": "South Front Bedroom 2 w/ Reach-In Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 171.3,
-   "approx_clear_dims_ft": "14.2' x 11.3'"
-  },
-  {
-   "number": "111",
-   "name": "Southwest Bedroom 3 w/ Custom Wardrobes & Built-In Study Desk",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 198.6,
-   "approx_clear_dims_ft": "13.6' x 14.6'"
-  },
-  {
-   "number": "112",
-   "name": "Northwest Bedroom 4 w/ Custom Wardrobes & Built-In Study Desk",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 179.5,
-   "approx_clear_dims_ft": "13.6' x 13.2'"
-  },
-  {
-   "number": "113",
-   "name": "West Wing Full Bathroom 2 (Dual Vanities, Private WC & Frameless Walk-In Tile Shower w/ Bench)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 94.2,
-   "approx_clear_dims_ft": "8.8' x 10.7'"
-  },
-  {
-   "number": "114",
-   "name": "Covered Front Entry Porch",
-   "zone_type": "covered_porch",
-   "level": "Level 1",
-   "area_sqft": 61.0,
-   "approx_clear_dims_ft": "10.2' x 6.0'"
-  },
-  {
-   "number": "115",
-   "name": "Full-Width Covered Rear Patio w/ Indoor-Outdoor Masonry Fireplace",
-   "zone_type": "covered_porch",
-   "level": "Level 1",
-   "area_sqft": 729.0,
-   "approx_clear_dims_ft": "65.3' x 11.2'"
-  },
-  {
-   "number": "116",
-   "name": "Open-Air Steel-Framed 2-to-4-Bay Covered Carport Pavilion",
-   "zone_type": "covered_carport",
-   "level": "Level 1",
-   "area_sqft": 1345.0,
-   "approx_clear_dims_ft": "26.2' x 51.4'"
-  }
- ],
- "plan_zone_labels": [
-  "Vaulted Split-Shed Social Core: Double-Sidelite Foyer, 40.5'x19.6' Clerestory Great Room (Stone-Fireplace Lounge, 8-Seat Dining & Waterfall-Island Chef's Kitchen) & 9.3'x10.3' Walk-In Double-Oven Appliance Pantry",
-  "East Ranch Service & Carport Entry: L-Shaped Mudroom, Laundry & Dog-Food/Boot Station (185 SF) + Guest Powder Bath + 26.2'x51.4' (1,345 SF) Open-Air Steel Carport Pavilion",
-  "South-East Primary Suite Wing: 14.1'x14.6' Primary Bedroom, 13.9'x9.6' Spa En-Suite (Dual Wall-Mount Vanities, Freestanding Tub, Walk-In Shower w/ Seat & WC), Walk-In Closet & Concealed 5'x2' Safe Alcove",
-  "West Bedroom Wing & Covered Patios: South Bed 2 (14.2'x11.3'), Desk/Wardrobe Beds 3 & 4 (13.6'x14.6' & 13.6'x13.2'), Dual-Vanity Bath 2 w/ Walk-In Shower + 65.3'x11.2' (729 SF) Covered Rear Fireplace Patio"
- ],
- "media_assets": {
-  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_FullHouse_Marketing_Enscape_v1.mp4",
-  "raw_walkthrough_money_shots_v1_wide": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_01_Exterior_SouthWest_SplitShed_Clerestory_and_MotorCourt_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_02_Exterior_South_Front_Clerestory_Monitor_and_Entry_Porch_Elevation_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_03_Exterior_SouthEast_Open_Steel_Carport_Gable_and_Clerestory_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_04_Exterior_East_Open_Air_Steel_Carport_Pavilion_and_Mudroom_Entry_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_05_Exterior_NorthWest_SplitShed_Step_Profile_and_Covered_Rear_Patio_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_06_Exterior_North_Rear_Covered_Patio_and_Stone_Fireplace_Overlook_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_07_Covered_Front_Entry_Porch_and_Double_Sidelite_Front_Door_Approach.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_08_Double_Sidelite_Entry_Foyer_Reveal_to_Vaulted_Great_Room.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_09_Grand_Cased_Opening_Portal_to_Vaulted_Clerestory_Living_Room.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_10_Vaulted_Clerestory_Living_Room_and_Stone_Fireplace_Feature_Wall.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_11_Open_Concept_Dining_and_Chefs_Waterfall_Island_Kitchen_Panorama.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_12_Chefs_Kitchen_Waterfall_Island_and_48in_Rangetop_Wall.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_13_Primary_King_Bedroom_Suite_Retreat.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_14_Primary_Spa_Ensuite_Dual_Vanities_and_Frameless_Walk_In_Shower.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_15_Primary_Spa_Ensuite_Freestanding_Soaking_Tub_Alcove.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/bases/Pure_Pastures_Base_16_Full_Width_Covered_Rear_Patio_Lounge_and_Exterior_Fireplace.png"
-  ],
-  "enhanced_standalone_money_shots": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_02_Exterior_South_Front_Clerestory_Monitor_and_Entry_Porch_Elevation_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_03_Exterior_SouthEast_Open_Steel_Carport_Gable_and_Clerestory_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_04_Exterior_East_Open_Air_Steel_Carport_Pavilion_and_Mudroom_Entry_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_05_Exterior_NorthWest_SplitShed_Step_Profile_and_Covered_Rear_Patio_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_06_Exterior_North_Rear_Covered_Patio_and_Stone_Fireplace_Overlook_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_07_Covered_Front_Entry_Porch_and_Double_Sidelite_Front_Door_Approach.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_08_Double_Sidelite_Entry_Foyer_Reveal_to_Vaulted_Great_Room.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_09_Grand_Cased_Opening_Portal_to_Vaulted_Clerestory_Living_Room.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_10_Vaulted_Clerestory_Living_Room_and_Stone_Fireplace_Feature_Wall.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_11_Open_Concept_Dining_and_Chefs_Waterfall_Island_Kitchen_Panorama.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_12_Chefs_Kitchen_Waterfall_Island_and_48in_Rangetop_Wall.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_13_Primary_King_Bedroom_Suite_Retreat.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_14_Primary_Spa_Ensuite_Dual_Vanities_and_Frameless_Walk_In_Shower.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_15_Primary_Spa_Ensuite_Freestanding_Soaking_Tub_Alcove.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Enhanced_16_Full_Width_Covered_Rear_Patio_Lounge_and_Exterior_Fireplace.png"
-  ],
-  "floorplans": [
-   {
-    "level": "Level 1",
-    "living_sqft": 2626,
-    "garage_sqft": 0,
-    "porch_sqft": 2135,
-    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_Floor_Plan_Level_1.png"
-   }
-  ]
- },
- "filter_style": "modern"
 }

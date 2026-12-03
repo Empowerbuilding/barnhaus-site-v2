@@ -394,5 +394,18 @@
       }
     ]
   },
-  "filter_style": "hill_country"
+  "filter_style": "hill_country",
+  "shopify_handle": "the-retreat-barndominium-plan",
+  "variants": [
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440794927161"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440794959929"
+    }
+  ]
 }

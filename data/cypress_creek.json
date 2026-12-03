@@ -1,422 +1,435 @@
 {
- "schema_version": "barnhaus.catalog_shopify_data.v1",
- "plan_name": "Cypress Creek",
- "slug": "cypress_creek",
- "plan_code": "BH-CYC-2702",
- "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Cypress Creek\\Cypress Creek.rvt",
- "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Cypress Creek\\Cypress Creek - Marketing Test.rvt",
- "stories": 1,
- "archetype": "Single-Story Texas Hill Country Modern Custom Home / Stucco & Stone Estate w/ Split 4-Bedroom + Dedicated Office + Safe Room Layout, Formal Dining, Vaulted Clerestory Great Room, 27'x19' Outdoor Kitchen Rear Porch & Side-Entry 2-Car Garage",
- "sqft_breakdown": {
-  "living_sqft_total": 2702,
-  "level1_living_sqft": 2702,
-  "level2_living_sqft": 0,
-  "net_interior_room_sum_sqft": 2407,
-  "garage_enclosed_sqft": 575,
-  "total_enclosed_sqft": 3277,
-  "porch_and_deck_sqft": 666,
-  "front_covered_porch_sqft": 140,
-  "rear_covered_outdoor_kitchen_porch_sqft": 526,
-  "covered_carport_sqft": 0,
-  "ground_footprint_under_roof_sqft": 3943,
-  "total_under_roof_sqft": 3943
- },
- "program_counts": {
-  "bedrooms": 4,
-  "bedrooms_note": "Split-Wing 4-Bedroom Layout (SE Primary Retreat + Private SW Guest Ensuite + 2 NW Wing Bedrooms) + Dedicated Front Home Office/Study + Reinforced Safe Room",
-  "full_bathrooms": 3,
-  "half_bathrooms": 1,
-  "bathrooms_display": "3.5 Bathrooms (Primary Spa Bath w/ Soaking Tub & Wet-Room Shower + SW Guest Ensuite Full Bath + NW Hall Full Bath + Exterior-Access Rear Porch / Pool Half Bath)",
-  "garage_bays": 2,
-  "garage_bays_note": "575 SF (25'-5\" x 22'-7\" clear) Side-Entry 2-Car Garage w/ Twin Wood-Plank Overhead Doors & Direct Mudroom/Pantry Entry",
-  "window_count": 29,
-  "door_count": 28,
-  "lighting_fixture_count": 219,
-  "casework_element_count": 57,
-  "plumbing_fixture_count": 18
- },
- "envelope_dimensions": {
-  "overall_footprint_display": "73'-2\" x 62'-2\"",
-  "overall_footprint_with_eaves_note": "73'-2\" x 62'-2\" structural under-roof slab (73'-11\" x 61'-10\" standing-seam roof drip-edge envelope)",
-  "overall_width_ft": 73.17,
-  "overall_depth_ft": 62.18,
-  "ridge_height_display": "23'-11\"",
-  "ridge_height_ft": 23.95,
-  "levels": [
-   {
-    "id": 722610,
-    "name": "Level 1.0",
-    "elevation": 0.0
-   },
-   {
-    "id": 723660,
-    "name": "Level 2.0",
-    "elevation": 9.0
-   },
-   {
-    "id": 724245,
-    "name": "Level 3.00",
-    "elevation": 22.0
-   }
-  ]
- },
- "architectural_features": {
-  "structural_system": "Barnhaus Hybrid Steel & Engineered Wood Framing + Matte Charcoal Standing-Seam Metal Roof, Smooth Warm Off-White Stucco, Texas Hill Country Stone Veneer & Stained Cedar Timber Trusses",
-  "vaulted_great_room_with_gable_clerestory_truss_window": true,
-  "chefs_kitchen_with_14ft_marble_waterfall_island_and_butlers_pantry": true,
-  "dedicated_formal_dining_room_and_front_home_office": true,
-  "vaulted_27x19_rear_porch_with_builtin_stone_outdoor_kitchen_and_pool_half_bath": true,
-  "split_4_bedroom_wings_with_private_guest_ensuite": true,
-  "primary_spa_bath_with_dual_vanities_soaking_tub_and_safe_room": true,
-  "side_entry_2_car_garage": true
- },
- "shopify_tags": [
-  "Texas Hill Country Modern",
-  "Single Story",
-  "4 Bedrooms",
-  "3.5 Bathrooms",
-  "Home Office",
-  "Formal Dining",
-  "Safe Room",
-  "Outdoor Kitchen",
-  "Pool Half Bath",
-  "Side-Entry 2-Car Garage",
-  "Stucco and Stone",
-  "2500-3000 Sq Ft Living",
-  "Under 4000 Sq Ft Under Roof"
- ],
- "shopify_metafields": [
-  {
-   "namespace": "barnhaus",
-   "key": "living_sqft",
-   "value": "2702",
-   "type": "number_integer"
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "Cypress Creek",
+  "slug": "cypress_creek",
+  "plan_code": "BH-CYC-2702",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Cypress Creek\\Cypress Creek.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Cypress Creek\\Cypress Creek - Marketing Test.rvt",
+  "stories": 1,
+  "archetype": "Single-Story Texas Hill Country Modern Custom Home / Stucco & Stone Estate w/ Split 4-Bedroom + Dedicated Office + Safe Room Layout, Formal Dining, Vaulted Clerestory Great Room, 27'x19' Outdoor Kitchen Rear Porch & Side-Entry 2-Car Garage",
+  "sqft_breakdown": {
+    "living_sqft_total": 2702,
+    "level1_living_sqft": 2702,
+    "level2_living_sqft": 0,
+    "net_interior_room_sum_sqft": 2407,
+    "garage_enclosed_sqft": 575,
+    "total_enclosed_sqft": 3277,
+    "porch_and_deck_sqft": 666,
+    "front_covered_porch_sqft": 140,
+    "rear_covered_outdoor_kitchen_porch_sqft": 526,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 3943,
+    "total_under_roof_sqft": 3943
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level1_living_sqft",
-   "value": "2702",
-   "type": "number_integer"
+  "program_counts": {
+    "bedrooms": 4,
+    "bedrooms_note": "Split-Wing 4-Bedroom Layout (SE Primary Retreat + Private SW Guest Ensuite + 2 NW Wing Bedrooms) + Dedicated Front Home Office/Study + Reinforced Safe Room",
+    "full_bathrooms": 3,
+    "half_bathrooms": 1,
+    "bathrooms_display": "3.5 Bathrooms (Primary Spa Bath w/ Soaking Tub & Wet-Room Shower + SW Guest Ensuite Full Bath + NW Hall Full Bath + Exterior-Access Rear Porch / Pool Half Bath)",
+    "garage_bays": 2,
+    "garage_bays_note": "575 SF (25'-5\" x 22'-7\" clear) Side-Entry 2-Car Garage w/ Twin Wood-Plank Overhead Doors & Direct Mudroom/Pantry Entry",
+    "window_count": 29,
+    "door_count": 28,
+    "lighting_fixture_count": 219,
+    "casework_element_count": 57,
+    "plumbing_fixture_count": 18
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level2_living_sqft",
-   "value": "0",
-   "type": "number_integer"
+  "envelope_dimensions": {
+    "overall_footprint_display": "73'-2\" x 62'-2\"",
+    "overall_footprint_with_eaves_note": "73'-2\" x 62'-2\" structural under-roof slab (73'-11\" x 61'-10\" standing-seam roof drip-edge envelope)",
+    "overall_width_ft": 73.17,
+    "overall_depth_ft": 62.18,
+    "ridge_height_display": "23'-11\"",
+    "ridge_height_ft": 23.95,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 9.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 22.0
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "porch_carport_sqft",
-   "value": "666",
-   "type": "number_integer"
+  "architectural_features": {
+    "structural_system": "Barnhaus Hybrid Steel & Engineered Wood Framing + Matte Charcoal Standing-Seam Metal Roof, Smooth Warm Off-White Stucco, Texas Hill Country Stone Veneer & Stained Cedar Timber Trusses",
+    "vaulted_great_room_with_gable_clerestory_truss_window": true,
+    "chefs_kitchen_with_14ft_marble_waterfall_island_and_butlers_pantry": true,
+    "dedicated_formal_dining_room_and_front_home_office": true,
+    "vaulted_27x19_rear_porch_with_builtin_stone_outdoor_kitchen_and_pool_half_bath": true,
+    "split_4_bedroom_wings_with_private_guest_ensuite": true,
+    "primary_spa_bath_with_dual_vanities_soaking_tub_and_safe_room": true,
+    "side_entry_2_car_garage": true
   },
-  {
-   "namespace": "barnhaus",
-   "key": "garage_sqft",
-   "value": "575",
-   "type": "number_integer"
+  "shopify_tags": [
+    "Texas Hill Country Modern",
+    "Single Story",
+    "4 Bedrooms",
+    "3.5 Bathrooms",
+    "Home Office",
+    "Formal Dining",
+    "Safe Room",
+    "Outdoor Kitchen",
+    "Pool Half Bath",
+    "Side-Entry 2-Car Garage",
+    "Stucco and Stone",
+    "2500-3000 Sq Ft Living",
+    "Under 4000 Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "2702",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "2702",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "0",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "666",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "575",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "3943",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "4",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "3.5",
+      "type": "number_decimal"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "73'-2\" x 62'-2\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "23'-11\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 8106.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-CYPRESSCREEK-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "8106.00",
+        "sku": "BH-CYPRESSCREEK-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "total_under_roof_sqft",
-   "value": "3943",
-   "type": "number_integer"
+  "room_schedule": [
+    {
+      "number": "256",
+      "name": "Vaulted Great Room, Chef's Kitchen w/ Waterfall Island, Formal Dining & Entry Foyer",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 879.0,
+      "approx_clear_dims_ft": "42.0' x 35.0'"
+    },
+    {
+      "number": "257",
+      "name": "Primary Bedroom Retreat (Southeast Wing)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 282.2,
+      "approx_clear_dims_ft": "17.9' x 15.8'"
+    },
+    {
+      "number": "254",
+      "name": "Primary En-Suite Spa Bathroom (Dual Floating Vanities, Freestanding Tub & Wet-Room Shower)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 153.1,
+      "approx_clear_dims_ft": "10.7' x 16.8'"
+    },
+    {
+      "number": "255",
+      "name": "Primary Private Water Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 14.7,
+      "approx_clear_dims_ft": "3.3' x 5.1'"
+    },
+    {
+      "number": "258",
+      "name": "Primary Walk-In Wardrobe Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 51.0,
+      "approx_clear_dims_ft": "6.1' x 8.3'"
+    },
+    {
+      "number": "253",
+      "name": "Reinforced Safe Room / Storm Closet (Off Primary Suite)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 20.7,
+      "approx_clear_dims_ft": "6.0' x 3.5'"
+    },
+    {
+      "number": "272",
+      "name": "Private Guest Ensuite Bedroom 2 (Southwest Wing)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 176.0,
+      "approx_clear_dims_ft": "12.9' x 15.9'"
+    },
+    {
+      "number": "269",
+      "name": "Guest Ensuite Full Bath 2 (Vanity & Water Closet)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 37.7,
+      "approx_clear_dims_ft": "5.9' x 6.4'"
+    },
+    {
+      "number": "271",
+      "name": "Guest Ensuite Bath 2 Walk-In Tile Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 16.6,
+      "approx_clear_dims_ft": "5.8' x 2.9'"
+    },
+    {
+      "number": "270",
+      "name": "Guest Ensuite Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 22.1,
+      "approx_clear_dims_ft": "3.1' x 7.1'"
+    },
+    {
+      "number": "267",
+      "name": "Bedroom 3 (West Wing)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 152.7,
+      "approx_clear_dims_ft": "13.7' x 12.0'"
+    },
+    {
+      "number": "268",
+      "name": "Bedroom 3 Wardrobe Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 14.9,
+      "approx_clear_dims_ft": "7.5' x 2.0'"
+    },
+    {
+      "number": "263",
+      "name": "Bedroom 4 (Northwest Front Gable Wing)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 149.6,
+      "approx_clear_dims_ft": "15.0' x 12.1'"
+    },
+    {
+      "number": "264",
+      "name": "Bedroom 4 Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 20.2,
+      "approx_clear_dims_ft": "3.3' x 6.2'"
+    },
+    {
+      "number": "265",
+      "name": "Northwest Hall Full Bath 3 (Vanity & Water Closet)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 37.3,
+      "approx_clear_dims_ft": "6.3' x 5.9'"
+    },
+    {
+      "number": "266",
+      "name": "Northwest Hall Bath 3 Walk-In Tile Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 16.9,
+      "approx_clear_dims_ft": "2.9' x 5.8'"
+    },
+    {
+      "number": "262",
+      "name": "Dedicated Front Home Office / Study",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 94.7,
+      "approx_clear_dims_ft": "8.9' x 10.6'"
+    },
+    {
+      "number": "261",
+      "name": "Foyer Gallery & Coat Vestibule",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 64.5,
+      "approx_clear_dims_ft": "8.8' x 7.4'"
+    },
+    {
+      "number": "251",
+      "name": "Butler's Pantry, Walk-In Food Pantry & Mudroom Entry Hall",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 93.2,
+      "approx_clear_dims_ft": "6.1' x 16.3'"
+    },
+    {
+      "number": "252",
+      "name": "Full Utility / Laundry Room (Washer/Dryer & Folding Counter)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 67.8,
+      "approx_clear_dims_ft": "7.0' x 9.6'"
+    },
+    {
+      "number": "259",
+      "name": "Exterior-Access Rear Porch / Pool Half Bathroom",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 42.1,
+      "approx_clear_dims_ft": "6.1' x 6.9'"
+    },
+    {
+      "number": "260",
+      "name": "Side-Entry 2-Car Garage",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1.0",
+      "area_sqft": 531.8,
+      "approx_clear_dims_ft": "25.4' x 22.6'"
+    },
+    {
+      "number": "274",
+      "name": "Vaulted Timber-Truss Covered Rear Porch w/ Built-In Stone Outdoor Kitchen & Lounge",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 517.1,
+      "approx_clear_dims_ft": "27.1' x 19.4'"
+    },
+    {
+      "number": "273",
+      "name": "Vaulted Hill Country Stone & Cedar Truss Covered Front Porch",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 131.3,
+      "approx_clear_dims_ft": "20.5' x 9.5'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Center Core: Vaulted Clerestory Great Room, Chef's Kitchen w/ Marble Waterfall Island, Formal Dining & Front Study",
+    "Southeast Wing: Primary Bedroom Retreat (18'x16'), Dual-Vanity Wet-Room Spa Bath, Walk-In Closet & Safe Room",
+    "Southwest Wing: Private Guest Ensuite Bedroom 2 (13'x16') w/ Walk-In Closet & Walk-In Tile Shower Bath",
+    "Northwest Wing: Bedroom 3 (14'x12'), Bedroom 4 (15'x12') & Shared Full Hall Bath 3 w/ Walk-In Shower",
+    "Northeast Service Wing: Side-Entry 2-Car Garage (25'x23'), Mudroom/Butler's Pantry Hall & Full Laundry Room",
+    "Outdoor Living: 27'x19' (517 SF) Vaulted Timber Rear Porch w/ Stone Outdoor Kitchen + Exterior Pool Half Bath & Stone Front Porch"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_01_Exterior_Front_North_Gables_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_02_Exterior_Front_NorthEast_Garage_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_03_Exterior_Front_NorthWest_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_04_Exterior_Rear_SouthWest_Porch_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_05_Exterior_Rear_SouthEast_Primary_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_06_Front_Porch_Stone_Arch_Entry.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_07_Foyer_Portal_to_Vaulted_Great_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_08_Formal_Dining_Room_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_09_Chefs_Kitchen_and_Waterfall_Island.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_10_Vaulted_Great_Room_and_Clerestory.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_11_Private_Guest_Ensuite_Bedroom.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_12_Vaulted_Rear_Porch_Outdoor_Kitchen.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_13_Primary_Bedroom_Retreat.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_14_Primary_Spa_Bathroom_Vanities_and_Tub.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_01_Exterior_Front_North_Gables_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_02_Exterior_Front_NorthEast_Garage_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_03_Exterior_Front_NorthWest_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_04_Exterior_Rear_SouthWest_Porch_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_05_Exterior_Rear_SouthEast_Primary_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_06_Front_Porch_Stone_Arch_Entry.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_07_Foyer_Portal_to_Vaulted_Great_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_08_Formal_Dining_Room_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_09_Chefs_Kitchen_and_Waterfall_Island.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_10_Vaulted_Great_Room_and_Clerestory.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_11_Private_Guest_Ensuite_Bedroom.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_12_Vaulted_Rear_Porch_Outdoor_Kitchen.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_13_Primary_Bedroom_Retreat.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_14_Primary_Spa_Bathroom_Vanities_and_Tub.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 2702,
+        "garage_sqft": 575,
+        "porch_sqft": 666,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Floor_Plan_Level_1.png"
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "bedrooms",
-   "value": "4",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "bathrooms",
-   "value": "3.5",
-   "type": "number_decimal"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "footprint",
-   "value": "73'-2\" x 62'-2\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "ridge_height",
-   "value": "23'-11\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "hero_video_reel_url",
-   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_FullHouse_Marketing_Enscape_v1.mp4",
-   "type": "url"
-  }
- ],
- "pricing_inputs": {
-  "study_set_pdf_usd": 2500.0,
-  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-  "full_engineered_steel_cd_total_usd": 8106.0,
+  "filter_style": "hill_country",
+  "shopify_handle": "the-cypress-creek-barndominium-plan",
   "variants": [
-   {
-    "option1": "Architectural Study Set (PDF)",
-    "price": "2500.00",
-    "sku": "BH-CYPRESSCREEK-STUDY-V1",
-    "requires_shipping": false
-   },
-   {
-    "option1": "Full Engineered Steel CD Package",
-    "price": "8106.00",
-    "sku": "BH-CYPRESSCREEK-FULLCD-V1",
-    "requires_shipping": false
-   }
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440754393145"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440754425913"
+    }
   ]
- },
- "room_schedule": [
-  {
-   "number": "256",
-   "name": "Vaulted Great Room, Chef's Kitchen w/ Waterfall Island, Formal Dining & Entry Foyer",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 879.0,
-   "approx_clear_dims_ft": "42.0' x 35.0'"
-  },
-  {
-   "number": "257",
-   "name": "Primary Bedroom Retreat (Southeast Wing)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 282.2,
-   "approx_clear_dims_ft": "17.9' x 15.8'"
-  },
-  {
-   "number": "254",
-   "name": "Primary En-Suite Spa Bathroom (Dual Floating Vanities, Freestanding Tub & Wet-Room Shower)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 153.1,
-   "approx_clear_dims_ft": "10.7' x 16.8'"
-  },
-  {
-   "number": "255",
-   "name": "Primary Private Water Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 14.7,
-   "approx_clear_dims_ft": "3.3' x 5.1'"
-  },
-  {
-   "number": "258",
-   "name": "Primary Walk-In Wardrobe Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 51.0,
-   "approx_clear_dims_ft": "6.1' x 8.3'"
-  },
-  {
-   "number": "253",
-   "name": "Reinforced Safe Room / Storm Closet (Off Primary Suite)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 20.7,
-   "approx_clear_dims_ft": "6.0' x 3.5'"
-  },
-  {
-   "number": "272",
-   "name": "Private Guest Ensuite Bedroom 2 (Southwest Wing)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 176.0,
-   "approx_clear_dims_ft": "12.9' x 15.9'"
-  },
-  {
-   "number": "269",
-   "name": "Guest Ensuite Full Bath 2 (Vanity & Water Closet)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 37.7,
-   "approx_clear_dims_ft": "5.9' x 6.4'"
-  },
-  {
-   "number": "271",
-   "name": "Guest Ensuite Bath 2 Walk-In Tile Shower",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 16.6,
-   "approx_clear_dims_ft": "5.8' x 2.9'"
-  },
-  {
-   "number": "270",
-   "name": "Guest Ensuite Walk-In Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 22.1,
-   "approx_clear_dims_ft": "3.1' x 7.1'"
-  },
-  {
-   "number": "267",
-   "name": "Bedroom 3 (West Wing)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 152.7,
-   "approx_clear_dims_ft": "13.7' x 12.0'"
-  },
-  {
-   "number": "268",
-   "name": "Bedroom 3 Wardrobe Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 14.9,
-   "approx_clear_dims_ft": "7.5' x 2.0'"
-  },
-  {
-   "number": "263",
-   "name": "Bedroom 4 (Northwest Front Gable Wing)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 149.6,
-   "approx_clear_dims_ft": "15.0' x 12.1'"
-  },
-  {
-   "number": "264",
-   "name": "Bedroom 4 Walk-In Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 20.2,
-   "approx_clear_dims_ft": "3.3' x 6.2'"
-  },
-  {
-   "number": "265",
-   "name": "Northwest Hall Full Bath 3 (Vanity & Water Closet)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 37.3,
-   "approx_clear_dims_ft": "6.3' x 5.9'"
-  },
-  {
-   "number": "266",
-   "name": "Northwest Hall Bath 3 Walk-In Tile Shower",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 16.9,
-   "approx_clear_dims_ft": "2.9' x 5.8'"
-  },
-  {
-   "number": "262",
-   "name": "Dedicated Front Home Office / Study",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 94.7,
-   "approx_clear_dims_ft": "8.9' x 10.6'"
-  },
-  {
-   "number": "261",
-   "name": "Foyer Gallery & Coat Vestibule",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 64.5,
-   "approx_clear_dims_ft": "8.8' x 7.4'"
-  },
-  {
-   "number": "251",
-   "name": "Butler's Pantry, Walk-In Food Pantry & Mudroom Entry Hall",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 93.2,
-   "approx_clear_dims_ft": "6.1' x 16.3'"
-  },
-  {
-   "number": "252",
-   "name": "Full Utility / Laundry Room (Washer/Dryer & Folding Counter)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 67.8,
-   "approx_clear_dims_ft": "7.0' x 9.6'"
-  },
-  {
-   "number": "259",
-   "name": "Exterior-Access Rear Porch / Pool Half Bathroom",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 42.1,
-   "approx_clear_dims_ft": "6.1' x 6.9'"
-  },
-  {
-   "number": "260",
-   "name": "Side-Entry 2-Car Garage",
-   "zone_type": "enclosed_garage",
-   "level": "Level 1.0",
-   "area_sqft": 531.8,
-   "approx_clear_dims_ft": "25.4' x 22.6'"
-  },
-  {
-   "number": "274",
-   "name": "Vaulted Timber-Truss Covered Rear Porch w/ Built-In Stone Outdoor Kitchen & Lounge",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 517.1,
-   "approx_clear_dims_ft": "27.1' x 19.4'"
-  },
-  {
-   "number": "273",
-   "name": "Vaulted Hill Country Stone & Cedar Truss Covered Front Porch",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 131.3,
-   "approx_clear_dims_ft": "20.5' x 9.5'"
-  }
- ],
- "plan_zone_labels": [
-  "Center Core: Vaulted Clerestory Great Room, Chef's Kitchen w/ Marble Waterfall Island, Formal Dining & Front Study",
-  "Southeast Wing: Primary Bedroom Retreat (18'x16'), Dual-Vanity Wet-Room Spa Bath, Walk-In Closet & Safe Room",
-  "Southwest Wing: Private Guest Ensuite Bedroom 2 (13'x16') w/ Walk-In Closet & Walk-In Tile Shower Bath",
-  "Northwest Wing: Bedroom 3 (14'x12'), Bedroom 4 (15'x12') & Shared Full Hall Bath 3 w/ Walk-In Shower",
-  "Northeast Service Wing: Side-Entry 2-Car Garage (25'x23'), Mudroom/Butler's Pantry Hall & Full Laundry Room",
-  "Outdoor Living: 27'x19' (517 SF) Vaulted Timber Rear Porch w/ Stone Outdoor Kitchen + Exterior Pool Half Bath & Stone Front Porch"
- ],
- "media_assets": {
-  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_FullHouse_Marketing_Enscape_v1.mp4",
-  "raw_walkthrough_money_shots_v1_wide": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_01_Exterior_Front_North_Gables_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_02_Exterior_Front_NorthEast_Garage_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_03_Exterior_Front_NorthWest_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_04_Exterior_Rear_SouthWest_Porch_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_05_Exterior_Rear_SouthEast_Primary_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_06_Front_Porch_Stone_Arch_Entry.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_07_Foyer_Portal_to_Vaulted_Great_Room.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_08_Formal_Dining_Room_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_09_Chefs_Kitchen_and_Waterfall_Island.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_10_Vaulted_Great_Room_and_Clerestory.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_11_Private_Guest_Ensuite_Bedroom.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_12_Vaulted_Rear_Porch_Outdoor_Kitchen.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_13_Primary_Bedroom_Retreat.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/bases/Cypress_Creek_Base_14_Primary_Spa_Bathroom_Vanities_and_Tub.png"
-  ],
-  "enhanced_standalone_money_shots": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_01_Exterior_Front_North_Gables_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_02_Exterior_Front_NorthEast_Garage_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_03_Exterior_Front_NorthWest_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_04_Exterior_Rear_SouthWest_Porch_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_05_Exterior_Rear_SouthEast_Primary_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_06_Front_Porch_Stone_Arch_Entry.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_07_Foyer_Portal_to_Vaulted_Great_Room.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_08_Formal_Dining_Room_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_09_Chefs_Kitchen_and_Waterfall_Island.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_10_Vaulted_Great_Room_and_Clerestory.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_11_Private_Guest_Ensuite_Bedroom.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_12_Vaulted_Rear_Porch_Outdoor_Kitchen.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_13_Primary_Bedroom_Retreat.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Enhanced_14_Primary_Spa_Bathroom_Vanities_and_Tub.png"
-  ],
-  "floorplans": [
-   {
-    "level": "Level 1",
-    "living_sqft": 2702,
-    "garage_sqft": 575,
-    "porch_sqft": 666,
-    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_Floor_Plan_Level_1.png"
-   }
-  ]
- },
- "filter_style": "hill_country"
 }

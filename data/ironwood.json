@@ -1,380 +1,393 @@
 {
- "schema_version": "barnhaus.catalog_shopify_data.v1",
- "plan_name": "Ironwood",
- "slug": "ironwood",
- "plan_code": "BH-IRW-2564",
- "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Ironwood\\Ironwood.rvt",
- "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Ironwood\\Ironwood - Marketing Test.rvt",
- "stories": 1,
- "archetype": "Single-Story Modern Luxury Contemporary Ranch & Collector RV Garage Estate w/ Raised Clerestory Monitor Great Room, Custom U-Shaped Quartz Waterfall Banquette Island, Private Home Office, Split 3-Bedroom / 3-Full-Bath Wing Layout, 36'x16' Covered Rear Spa Patio & 34'x51' Three-Car + RV Garage",
- "sqft_breakdown": {
-  "living_sqft_total": 2564,
-  "level1_living_sqft": 2564,
-  "level2_living_sqft": 0,
-  "net_interior_room_sum_sqft": 2361,
-  "garage_enclosed_sqft": 1657,
-  "total_enclosed_sqft": 4221,
-  "porch_and_deck_sqft": 798,
-  "front_covered_porch_sqft": 196,
-  "rear_covered_outdoor_kitchen_porch_sqft": 602,
-  "covered_carport_sqft": 0,
-  "ground_footprint_under_roof_sqft": 5019,
-  "total_under_roof_sqft": 5019
- },
- "program_counts": {
-  "bedrooms": 3,
-  "bedrooms_note": "Split 3-Bedroom Single-Level Plan + Dedicated 10'x10' Private Home Office (16'x16' Vaulted Master Suite + 15'x27' Vaulted En-Suite Bedroom 2 + 13'x12' Vaulted Bedroom 3)",
-  "full_bathrooms": 3,
-  "half_bathrooms": 0,
-  "bathrooms_display": "3 Full Bathrooms (Master En-Suite Spa Bath w/ Walk-In Rain Shower & Private WC + En-Suite Bath 2 w/ Walk-In Shower + Full Hall Bath 3 w/ Tub/Shower)",
-  "garage_bays": 3,
-  "garage_bays_note": "1,657 SF Gross / 1,540 SF Clear (34'x51') Vaulted Three-Car + RV Garage w/ 16'Wx8'H Double Door + 10'Wx12'H RV/Boat Overhead Glass-Lite Door",
-  "window_count": 36,
-  "door_count": 22,
-  "lighting_fixture_count": 118,
-  "casework_element_count": 59,
-  "plumbing_fixture_count": 33
- },
- "envelope_dimensions": {
-  "overall_footprint_display": "89'-0\" x 87'-9\"",
-  "overall_footprint_with_eaves_note": "89'-0\" x 87'-9\" structural concrete foundation slab (93'-9\" x 91'-9\" overall standing-seam roof overhang envelope)",
-  "overall_width_ft": 89.0,
-  "overall_depth_ft": 87.71,
-  "ridge_height_display": "22'-6\"",
-  "ridge_height_ft": 22.46,
-  "levels": [
-   {
-    "id": 722610,
-    "name": "Level 1.0",
-    "elevation": 0.0
-   }
-  ]
- },
- "architectural_features": {
-  "structural_system": "Barnhaus Hybrid Structural Steel & Engineered Framing + Smooth Off-White Architectural Stucco, Matte Charcoal Standing-Seam Shed Roofs, Black Window Mullions & Warm Stained Wood Soffits",
-  "raised_clerestory_monitor_vaulted_41x25_open_great_room": true,
-  "custom_u_shaped_veined_quartz_waterfall_island_with_integrated_dining_banquette": true,
-  "dedicated_10x10_private_home_office_plus_walk_in_pantry_with_prep_fridge": true,
-  "split_bedroom_privacy_with_vaulted_master_suite_and_oversized_15x27_guest_suite": true,
-  "massive_34x51_vaulted_three_car_and_rv_garage_with_12ft_rv_bay_door": true,
-  "covered_36x16_rear_patio_with_hot_tub_spa_and_12ft_sliding_glass_wall": true
- },
- "shopify_tags": [
-  "Modern Contemporary Ranch",
-  "Single Story",
-  "One Story",
-  "RV Garage",
-  "3-Car Garage",
-  "Shop House",
-  "Clerestory Windows",
-  "3 Bedrooms",
-  "Home Office",
-  "3 Bathrooms",
-  "Waterfall Banquette Island",
-  "Stucco and Black Metal",
-  "2500-3000 Sq Ft Living",
-  "5000 Sq Ft Under Roof"
- ],
- "shopify_metafields": [
-  {
-   "namespace": "barnhaus",
-   "key": "living_sqft",
-   "value": "2564",
-   "type": "number_integer"
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "Ironwood",
+  "slug": "ironwood",
+  "plan_code": "BH-IRW-2564",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Ironwood\\Ironwood.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Ironwood\\Ironwood - Marketing Test.rvt",
+  "stories": 1,
+  "archetype": "Single-Story Modern Luxury Contemporary Ranch & Collector RV Garage Estate w/ Raised Clerestory Monitor Great Room, Custom U-Shaped Quartz Waterfall Banquette Island, Private Home Office, Split 3-Bedroom / 3-Full-Bath Wing Layout, 36'x16' Covered Rear Spa Patio & 34'x51' Three-Car + RV Garage",
+  "sqft_breakdown": {
+    "living_sqft_total": 2564,
+    "level1_living_sqft": 2564,
+    "level2_living_sqft": 0,
+    "net_interior_room_sum_sqft": 2361,
+    "garage_enclosed_sqft": 1657,
+    "total_enclosed_sqft": 4221,
+    "porch_and_deck_sqft": 798,
+    "front_covered_porch_sqft": 196,
+    "rear_covered_outdoor_kitchen_porch_sqft": 602,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 5019,
+    "total_under_roof_sqft": 5019
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level1_living_sqft",
-   "value": "2564",
-   "type": "number_integer"
+  "program_counts": {
+    "bedrooms": 3,
+    "bedrooms_note": "Split 3-Bedroom Single-Level Plan + Dedicated 10'x10' Private Home Office (16'x16' Vaulted Master Suite + 15'x27' Vaulted En-Suite Bedroom 2 + 13'x12' Vaulted Bedroom 3)",
+    "full_bathrooms": 3,
+    "half_bathrooms": 0,
+    "bathrooms_display": "3 Full Bathrooms (Master En-Suite Spa Bath w/ Walk-In Rain Shower & Private WC + En-Suite Bath 2 w/ Walk-In Shower + Full Hall Bath 3 w/ Tub/Shower)",
+    "garage_bays": 3,
+    "garage_bays_note": "1,657 SF Gross / 1,540 SF Clear (34'x51') Vaulted Three-Car + RV Garage w/ 16'Wx8'H Double Door + 10'Wx12'H RV/Boat Overhead Glass-Lite Door",
+    "window_count": 36,
+    "door_count": 22,
+    "lighting_fixture_count": 118,
+    "casework_element_count": 59,
+    "plumbing_fixture_count": 33
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level2_living_sqft",
-   "value": "0",
-   "type": "number_integer"
+  "envelope_dimensions": {
+    "overall_footprint_display": "89'-0\" x 87'-9\"",
+    "overall_footprint_with_eaves_note": "89'-0\" x 87'-9\" structural concrete foundation slab (93'-9\" x 91'-9\" overall standing-seam roof overhang envelope)",
+    "overall_width_ft": 89.0,
+    "overall_depth_ft": 87.71,
+    "ridge_height_display": "22'-6\"",
+    "ridge_height_ft": 22.46,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "porch_carport_sqft",
-   "value": "798",
-   "type": "number_integer"
+  "architectural_features": {
+    "structural_system": "Barnhaus Hybrid Structural Steel & Engineered Framing + Smooth Off-White Architectural Stucco, Matte Charcoal Standing-Seam Shed Roofs, Black Window Mullions & Warm Stained Wood Soffits",
+    "raised_clerestory_monitor_vaulted_41x25_open_great_room": true,
+    "custom_u_shaped_veined_quartz_waterfall_island_with_integrated_dining_banquette": true,
+    "dedicated_10x10_private_home_office_plus_walk_in_pantry_with_prep_fridge": true,
+    "split_bedroom_privacy_with_vaulted_master_suite_and_oversized_15x27_guest_suite": true,
+    "massive_34x51_vaulted_three_car_and_rv_garage_with_12ft_rv_bay_door": true,
+    "covered_36x16_rear_patio_with_hot_tub_spa_and_12ft_sliding_glass_wall": true
   },
-  {
-   "namespace": "barnhaus",
-   "key": "garage_sqft",
-   "value": "1657",
-   "type": "number_integer"
+  "shopify_tags": [
+    "Modern Contemporary Ranch",
+    "Single Story",
+    "One Story",
+    "RV Garage",
+    "3-Car Garage",
+    "Shop House",
+    "Clerestory Windows",
+    "3 Bedrooms",
+    "Home Office",
+    "3 Bathrooms",
+    "Waterfall Banquette Island",
+    "Stucco and Black Metal",
+    "2500-3000 Sq Ft Living",
+    "5000 Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "2564",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "2564",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "0",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "798",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "1657",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "5019",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "3",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "3",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "89'-0\" x 87'-9\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "22'-6\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 7692.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-IRONWOOD-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "7692.00",
+        "sku": "BH-IRONWOOD-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "total_under_roof_sqft",
-   "value": "5019",
-   "type": "number_integer"
+  "room_schedule": [
+    {
+      "number": "271",
+      "name": "Vaulted Clerestory Great Room, Chef's Kitchen w/ U-Shaped Waterfall Banquette Island & Foyer",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 857.4,
+      "approx_clear_dims_ft": "40.9' x 25.2'"
+    },
+    {
+      "number": "273",
+      "name": "Walk-In Pantry w/ Custom Floor-to-Ceiling Oak Shelving & Prep Fridge",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 66.1,
+      "approx_clear_dims_ft": "10.0' x 6.6'"
+    },
+    {
+      "number": "272",
+      "name": "Private Home Office / Study off Owner's Vestibule",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 99.2,
+      "approx_clear_dims_ft": "10.0' x 9.9'"
+    },
+    {
+      "number": "276",
+      "name": "Vaulted Master Bedroom Retreat w/ Rear Patio Access",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 246.7,
+      "approx_clear_dims_ft": "15.5' x 15.9'"
+    },
+    {
+      "number": "275",
+      "name": "Master En-Suite Spa Bathroom w/ Walk-In Marble Rain Shower & Floating Vanity",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 82.9,
+      "approx_clear_dims_ft": "7.0' x 11.9'"
+    },
+    {
+      "number": "286",
+      "name": "Master Private Water Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 17.8,
+      "approx_clear_dims_ft": "3.6' x 5.0'"
+    },
+    {
+      "number": "274",
+      "name": "Master Walk-In Wardrobe Closet w/ Custom Built-Ins",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 98.3,
+      "approx_clear_dims_ft": "10.9' x 9.0'"
+    },
+    {
+      "number": "287",
+      "name": "Master Hall Linen Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 22.4,
+      "approx_clear_dims_ft": "5.8' x 3.9'"
+    },
+    {
+      "number": "277",
+      "name": "Vaulted Bedroom 2 En-Suite Guest Suite (North-East Wing)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 344.5,
+      "approx_clear_dims_ft": "15.5' x 27.0'"
+    },
+    {
+      "number": "289",
+      "name": "En-Suite Bathroom 2 w/ Walk-In Tile Shower & Quartz Vanity",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 54.0,
+      "approx_clear_dims_ft": "8.9' x 6.1'"
+    },
+    {
+      "number": "280",
+      "name": "Vaulted Bedroom 3 (South-East Front Wing)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 142.8,
+      "approx_clear_dims_ft": "13.4' x 12.3'"
+    },
+    {
+      "number": "282",
+      "name": "Bedroom 3 Walk-In / Reach-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 38.6,
+      "approx_clear_dims_ft": "10.1' x 3.9'"
+    },
+    {
+      "number": "279",
+      "name": "Full Hall Bathroom 3 w/ Tub/Shower & Quartz Vanity",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 72.5,
+      "approx_clear_dims_ft": "12.1' x 6.0'"
+    },
+    {
+      "number": "281",
+      "name": "East Bedroom Wing Hallway",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 58.3,
+      "approx_clear_dims_ft": "4.1' x 14.2'"
+    },
+    {
+      "number": "278",
+      "name": "East Hall Linen Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 18.2,
+      "approx_clear_dims_ft": "3.0' x 6.0'"
+    },
+    {
+      "number": "285",
+      "name": "Foyer Coat Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 24.2,
+      "approx_clear_dims_ft": "3.7' x 6.5'"
+    },
+    {
+      "number": "283",
+      "name": "Mudroom & Laundry Utility Suite (Washer/Dryer, Sink & Cubbies)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 117.0,
+      "approx_clear_dims_ft": "12.3' x 11.1'"
+    },
+    {
+      "number": "284",
+      "name": "Vaulted Three-Car + RV Collector Garage (16'x8' + 10'x12' RV Glass-Lite Overhead Doors)",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1.0",
+      "area_sqft": 1540.2,
+      "approx_clear_dims_ft": "34.1' x 51.0'"
+    },
+    {
+      "number": "288",
+      "name": "Covered Rear Outdoor Living Patio w/ Wood-Plank Soffit & Hot Tub Spa",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 588.9,
+      "approx_clear_dims_ft": "36.3' x 16.2'"
+    },
+    {
+      "number": "290",
+      "name": "Covered Front Entry Porch w/ Steel Posts & Craftsman Wood Portal",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 182.7,
+      "approx_clear_dims_ft": "26.8' x 11.0'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Center Clerestory Living Pavilion: 41'x25' Vaulted Great Room, Chef's Kitchen w/ U-Shaped Waterfall Banquette Island, 10'x7' Walk-In Pantry & Foyer",
+    "Northwest Private Owner's Wing: 16'x16' Vaulted Master Bedroom, 10'x10' Private Home Office, Walk-In Rain-Shower Spa Bath & 11'x9' Walk-In Closet",
+    "East Guest & Family Wing: 15'x27' Vaulted En-Suite Bedroom 2 w/ Private Bath 2 + 13'x12' Front Bedroom 3 & Full Hall Bath 3",
+    "Southwest Service & Collector Garage Wing: 12'x11' Mudroom/Laundry Suite + 34'x51' (1,540 SF clear / 1,657 SF gross) Vaulted Three-Car & RV Garage",
+    "Outdoor Living & Arrival Porches: 36'x16' (602 SF gross) Covered Rear Patio w/ Wood Soffit & Hot Tub Spa + 27'x11' (196 SF gross) Covered Front Entry Porch"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_01_Exterior_Front_SouthEast_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_02_Exterior_Motor_Court_Garage_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_03_Exterior_Front_Porch_Clerestory_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_04_Exterior_NorthEast_Rear_Patio_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_05_Exterior_NorthWest_Rear_HotTub_Patio_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_06_Front_Porch_Craftsman_Entry_Sightline.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_07_Vaulted_Great_Room_Foyer_Reveal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_08_Vaulted_Great_Room_Clerestory_Lounge.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_09_Chefs_Kitchen_U_Waterfall_Banquette_Island.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_10_Chefs_Kitchen_Pro_Range_and_Island_Aisle.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_11_Mudroom_Laundry_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_12_Three_Car_and_RV_Garage_Showroom.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_13_Vaulted_Master_Bedroom_Retreat.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_14_Master_Spa_Bath_and_WalkIn_Closet.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_15_Covered_Rear_Patio_and_Hot_Tub_Spa.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_01_Exterior_Front_SouthEast_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_02_Exterior_Motor_Court_Garage_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_04_Exterior_NorthEast_Rear_Patio_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_05_Exterior_NorthWest_Rear_HotTub_Patio_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_06_Front_Porch_Craftsman_Entry_Sightline.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_07_Vaulted_Great_Room_Foyer_Reveal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_08_Vaulted_Great_Room_Clerestory_Lounge.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_09_Chefs_Kitchen_U_Waterfall_Banquette_Island.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_10_Chefs_Kitchen_Pro_Range_and_Island_Aisle.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_11_Mudroom_Laundry_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_12_Three_Car_and_RV_Garage_Showroom.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_13_Vaulted_Master_Bedroom_Retreat.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_14_Master_Spa_Bath_and_WalkIn_Closet.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_15_Covered_Rear_Patio_and_Hot_Tub_Spa.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 2564,
+        "garage_sqft": 1657,
+        "porch_sqft": 798,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Floor_Plan_Level_1.png"
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "bedrooms",
-   "value": "3",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "bathrooms",
-   "value": "3",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "footprint",
-   "value": "89'-0\" x 87'-9\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "ridge_height",
-   "value": "22'-6\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "hero_video_reel_url",
-   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_FullHouse_Marketing_Enscape_v1.mp4",
-   "type": "url"
-  }
- ],
- "pricing_inputs": {
-  "study_set_pdf_usd": 2500.0,
-  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-  "full_engineered_steel_cd_total_usd": 7692.0,
+  "filter_style": "contemporary",
+  "shopify_handle": "the-ironwood-barndominium-plan",
   "variants": [
-   {
-    "option1": "Architectural Study Set (PDF)",
-    "price": "2500.00",
-    "sku": "BH-IRONWOOD-STUDY-V1",
-    "requires_shipping": false
-   },
-   {
-    "option1": "Full Engineered Steel CD Package",
-    "price": "7692.00",
-    "sku": "BH-IRONWOOD-FULLCD-V1",
-    "requires_shipping": false
-   }
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440764649529"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440764682297"
+    }
   ]
- },
- "room_schedule": [
-  {
-   "number": "271",
-   "name": "Vaulted Clerestory Great Room, Chef's Kitchen w/ U-Shaped Waterfall Banquette Island & Foyer",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 857.4,
-   "approx_clear_dims_ft": "40.9' x 25.2'"
-  },
-  {
-   "number": "273",
-   "name": "Walk-In Pantry w/ Custom Floor-to-Ceiling Oak Shelving & Prep Fridge",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 66.1,
-   "approx_clear_dims_ft": "10.0' x 6.6'"
-  },
-  {
-   "number": "272",
-   "name": "Private Home Office / Study off Owner's Vestibule",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 99.2,
-   "approx_clear_dims_ft": "10.0' x 9.9'"
-  },
-  {
-   "number": "276",
-   "name": "Vaulted Master Bedroom Retreat w/ Rear Patio Access",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 246.7,
-   "approx_clear_dims_ft": "15.5' x 15.9'"
-  },
-  {
-   "number": "275",
-   "name": "Master En-Suite Spa Bathroom w/ Walk-In Marble Rain Shower & Floating Vanity",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 82.9,
-   "approx_clear_dims_ft": "7.0' x 11.9'"
-  },
-  {
-   "number": "286",
-   "name": "Master Private Water Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 17.8,
-   "approx_clear_dims_ft": "3.6' x 5.0'"
-  },
-  {
-   "number": "274",
-   "name": "Master Walk-In Wardrobe Closet w/ Custom Built-Ins",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 98.3,
-   "approx_clear_dims_ft": "10.9' x 9.0'"
-  },
-  {
-   "number": "287",
-   "name": "Master Hall Linen Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 22.4,
-   "approx_clear_dims_ft": "5.8' x 3.9'"
-  },
-  {
-   "number": "277",
-   "name": "Vaulted Bedroom 2 En-Suite Guest Suite (North-East Wing)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 344.5,
-   "approx_clear_dims_ft": "15.5' x 27.0'"
-  },
-  {
-   "number": "289",
-   "name": "En-Suite Bathroom 2 w/ Walk-In Tile Shower & Quartz Vanity",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 54.0,
-   "approx_clear_dims_ft": "8.9' x 6.1'"
-  },
-  {
-   "number": "280",
-   "name": "Vaulted Bedroom 3 (South-East Front Wing)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 142.8,
-   "approx_clear_dims_ft": "13.4' x 12.3'"
-  },
-  {
-   "number": "282",
-   "name": "Bedroom 3 Walk-In / Reach-In Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 38.6,
-   "approx_clear_dims_ft": "10.1' x 3.9'"
-  },
-  {
-   "number": "279",
-   "name": "Full Hall Bathroom 3 w/ Tub/Shower & Quartz Vanity",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 72.5,
-   "approx_clear_dims_ft": "12.1' x 6.0'"
-  },
-  {
-   "number": "281",
-   "name": "East Bedroom Wing Hallway",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 58.3,
-   "approx_clear_dims_ft": "4.1' x 14.2'"
-  },
-  {
-   "number": "278",
-   "name": "East Hall Linen Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 18.2,
-   "approx_clear_dims_ft": "3.0' x 6.0'"
-  },
-  {
-   "number": "285",
-   "name": "Foyer Coat Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 24.2,
-   "approx_clear_dims_ft": "3.7' x 6.5'"
-  },
-  {
-   "number": "283",
-   "name": "Mudroom & Laundry Utility Suite (Washer/Dryer, Sink & Cubbies)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 117.0,
-   "approx_clear_dims_ft": "12.3' x 11.1'"
-  },
-  {
-   "number": "284",
-   "name": "Vaulted Three-Car + RV Collector Garage (16'x8' + 10'x12' RV Glass-Lite Overhead Doors)",
-   "zone_type": "enclosed_garage",
-   "level": "Level 1.0",
-   "area_sqft": 1540.2,
-   "approx_clear_dims_ft": "34.1' x 51.0'"
-  },
-  {
-   "number": "288",
-   "name": "Covered Rear Outdoor Living Patio w/ Wood-Plank Soffit & Hot Tub Spa",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 588.9,
-   "approx_clear_dims_ft": "36.3' x 16.2'"
-  },
-  {
-   "number": "290",
-   "name": "Covered Front Entry Porch w/ Steel Posts & Craftsman Wood Portal",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 182.7,
-   "approx_clear_dims_ft": "26.8' x 11.0'"
-  }
- ],
- "plan_zone_labels": [
-  "Center Clerestory Living Pavilion: 41'x25' Vaulted Great Room, Chef's Kitchen w/ U-Shaped Waterfall Banquette Island, 10'x7' Walk-In Pantry & Foyer",
-  "Northwest Private Owner's Wing: 16'x16' Vaulted Master Bedroom, 10'x10' Private Home Office, Walk-In Rain-Shower Spa Bath & 11'x9' Walk-In Closet",
-  "East Guest & Family Wing: 15'x27' Vaulted En-Suite Bedroom 2 w/ Private Bath 2 + 13'x12' Front Bedroom 3 & Full Hall Bath 3",
-  "Southwest Service & Collector Garage Wing: 12'x11' Mudroom/Laundry Suite + 34'x51' (1,540 SF clear / 1,657 SF gross) Vaulted Three-Car & RV Garage",
-  "Outdoor Living & Arrival Porches: 36'x16' (602 SF gross) Covered Rear Patio w/ Wood Soffit & Hot Tub Spa + 27'x11' (196 SF gross) Covered Front Entry Porch"
- ],
- "media_assets": {
-  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_FullHouse_Marketing_Enscape_v1.mp4",
-  "raw_walkthrough_money_shots_v1_wide": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_01_Exterior_Front_SouthEast_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_02_Exterior_Motor_Court_Garage_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_03_Exterior_Front_Porch_Clerestory_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_04_Exterior_NorthEast_Rear_Patio_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_05_Exterior_NorthWest_Rear_HotTub_Patio_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_06_Front_Porch_Craftsman_Entry_Sightline.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_07_Vaulted_Great_Room_Foyer_Reveal.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_08_Vaulted_Great_Room_Clerestory_Lounge.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_09_Chefs_Kitchen_U_Waterfall_Banquette_Island.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_10_Chefs_Kitchen_Pro_Range_and_Island_Aisle.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_11_Mudroom_Laundry_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_12_Three_Car_and_RV_Garage_Showroom.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_13_Vaulted_Master_Bedroom_Retreat.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_14_Master_Spa_Bath_and_WalkIn_Closet.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/bases/Ironwood_Base_15_Covered_Rear_Patio_and_Hot_Tub_Spa.png"
-  ],
-  "enhanced_standalone_money_shots": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_01_Exterior_Front_SouthEast_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_02_Exterior_Motor_Court_Garage_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_04_Exterior_NorthEast_Rear_Patio_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_05_Exterior_NorthWest_Rear_HotTub_Patio_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_06_Front_Porch_Craftsman_Entry_Sightline.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_07_Vaulted_Great_Room_Foyer_Reveal.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_08_Vaulted_Great_Room_Clerestory_Lounge.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_09_Chefs_Kitchen_U_Waterfall_Banquette_Island.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_10_Chefs_Kitchen_Pro_Range_and_Island_Aisle.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_11_Mudroom_Laundry_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_12_Three_Car_and_RV_Garage_Showroom.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_13_Vaulted_Master_Bedroom_Retreat.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_14_Master_Spa_Bath_and_WalkIn_Closet.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Enhanced_15_Covered_Rear_Patio_and_Hot_Tub_Spa.png"
-  ],
-  "floorplans": [
-   {
-    "level": "Level 1",
-    "living_sqft": 2564,
-    "garage_sqft": 1657,
-    "porch_sqft": 798,
-    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_Floor_Plan_Level_1.png"
-   }
-  ]
- },
- "filter_style": "contemporary"
 }

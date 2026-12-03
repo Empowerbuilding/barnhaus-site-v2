@@ -1,396 +1,409 @@
 {
- "schema_version": "barnhaus.catalog_shopify_data.v1",
- "plan_name": "Canyon Ridge",
- "slug": "canyon_ridge",
- "plan_code": "BH-CNR-4186",
- "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Canyon Ridge\\Canyon Ridge.rvt",
- "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Canyon Ridge\\Canyon Ridge - Marketing Test.rvt",
- "stories": 1,
- "archetype": "Single-Story Luxury Hill Country Modern Ranch Barndominium w/ Dual Multi-Slide Glass Walls, Custom Quad Bunk Suite, 3-Car Garage & Resort Outdoor Fireplace Porch",
- "sqft_breakdown": {
-  "living_sqft_total": 4186,
-  "level1_living_sqft": 4186,
-  "level2_living_sqft": 0,
-  "enclosed_storage_sqft": 0,
-  "total_enclosed_sqft": 5101,
-  "porch_and_deck_sqft": 1649,
-  "garage_enclosed_sqft": 915,
-  "ground_footprint_under_roof_sqft": 6750,
-  "total_under_roof_sqft": 6750,
-  "uncovered_outdoor_firepit_patio_sqft": 1586,
-  "total_indoor_outdoor_footprint_sqft": 8336
- },
- "program_counts": {
-  "bedrooms": 4,
-  "bedrooms_note": "West-Wing Primary Suite (w/ Window Bench Nook & Dual WICs) + 2 En-Suite Guest Bedrooms + Custom Built-In Quad Bunk Suite",
-  "full_bathrooms": 4,
-  "half_bathrooms": 1,
-  "bathrooms_display": "4.5 Bathrooms (Primary Marble Spa Bath w/ Tub & Rain Shower + 2 Guest En-Suite Full Baths + Triple-Vanity Bunk Full Bath + Guest Powder Bath)",
-  "garage_bays": 3,
-  "window_count": 29,
-  "door_count": 30,
-  "lighting_fixture_count": 288,
-  "casework_element_count": 136,
-  "plumbing_fixture_count": 26
- },
- "envelope_dimensions": {
-  "overall_footprint_display": "118'-2\" x 68'-4\"",
-  "overall_footprint_with_eaves_and_patio_note": "118'-2\" x 68'-4\" structural under-roof slab (121'-0\" x 71'-2\" w/ roof eaves; 121'-0\" x 85'-5\" incl. 24' uncovered outdoor firepit patio)",
-  "overall_width_ft": 118.17,
-  "overall_depth_ft": 68.33,
-  "ridge_height_display": "22'-2\"",
-  "ridge_height_ft": 22.13,
-  "levels": [
-   {
-    "id": 722610,
-    "name": "Level 1.0",
-    "elevation": 0.0
-   },
-   {
-    "id": 723660,
-    "name": "Level 2.0",
-    "elevation": 12.0
-   },
-   {
-    "id": 724245,
-    "name": "Level 3.00",
-    "elevation": 22.0
-   }
-  ]
- },
- "architectural_features": {
-  "structural_system": "Barnhaus Hybrid Structural Steel + Standing-Seam Metal Roof + Board-and-Batten & Texas Limestone Wainscot",
-  "dual_see_through_multislide_pocket_glass_walls": true,
-  "vaulted_great_room_with_floor_to_ridge_stone_fireplace": true,
-  "wood_ceiling_chefs_kitchen_with_waterfall_island": true,
-  "walk_through_butlers_prep_pantry": true,
-  "custom_built_in_quad_bunk_room_with_center_stair": true,
-  "primary_suite_with_window_nook_marble_spa_bath_and_dual_wics": true,
-  "covered_rear_porch_with_outdoor_fireplace_and_hot_tub": true,
-  "uncovered_concrete_firepit_patio": true,
-  "three_car_side_entry_garage": true
- },
- "shopify_tags": [
-  "Luxury Ranch",
-  "Modern Barndominium",
-  "Single Story",
-  "4 Bedrooms",
-  "4.5 Bathrooms",
-  "3-Car Garage",
-  "Bunk Room",
-  "Butler's Pantry",
-  "Multi-Slide Glass Walls",
-  "Outdoor Fireplace",
-  "Texas Hill Country",
-  "Barnhaus Hybrid Steel",
-  "4000-4500 Sq Ft"
- ],
- "shopify_metafields": [
-  {
-   "namespace": "barnhaus",
-   "key": "living_sqft",
-   "value": "4186",
-   "type": "number_integer"
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "Canyon Ridge",
+  "slug": "canyon_ridge",
+  "plan_code": "BH-CNR-4186",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Canyon Ridge\\Canyon Ridge.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Canyon Ridge\\Canyon Ridge - Marketing Test.rvt",
+  "stories": 1,
+  "archetype": "Single-Story Luxury Hill Country Modern Ranch Barndominium w/ Dual Multi-Slide Glass Walls, Custom Quad Bunk Suite, 3-Car Garage & Resort Outdoor Fireplace Porch",
+  "sqft_breakdown": {
+    "living_sqft_total": 4186,
+    "level1_living_sqft": 4186,
+    "level2_living_sqft": 0,
+    "enclosed_storage_sqft": 0,
+    "total_enclosed_sqft": 5101,
+    "porch_and_deck_sqft": 1649,
+    "garage_enclosed_sqft": 915,
+    "ground_footprint_under_roof_sqft": 6750,
+    "total_under_roof_sqft": 6750,
+    "uncovered_outdoor_firepit_patio_sqft": 1586,
+    "total_indoor_outdoor_footprint_sqft": 8336
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level1_living_sqft",
-   "value": "4186",
-   "type": "number_integer"
+  "program_counts": {
+    "bedrooms": 4,
+    "bedrooms_note": "West-Wing Primary Suite (w/ Window Bench Nook & Dual WICs) + 2 En-Suite Guest Bedrooms + Custom Built-In Quad Bunk Suite",
+    "full_bathrooms": 4,
+    "half_bathrooms": 1,
+    "bathrooms_display": "4.5 Bathrooms (Primary Marble Spa Bath w/ Tub & Rain Shower + 2 Guest En-Suite Full Baths + Triple-Vanity Bunk Full Bath + Guest Powder Bath)",
+    "garage_bays": 3,
+    "window_count": 29,
+    "door_count": 30,
+    "lighting_fixture_count": 288,
+    "casework_element_count": 136,
+    "plumbing_fixture_count": 26
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level2_living_sqft",
-   "value": "0",
-   "type": "number_integer"
+  "envelope_dimensions": {
+    "overall_footprint_display": "118'-2\" x 68'-4\"",
+    "overall_footprint_with_eaves_and_patio_note": "118'-2\" x 68'-4\" structural under-roof slab (121'-0\" x 71'-2\" w/ roof eaves; 121'-0\" x 85'-5\" incl. 24' uncovered outdoor firepit patio)",
+    "overall_width_ft": 118.17,
+    "overall_depth_ft": 68.33,
+    "ridge_height_display": "22'-2\"",
+    "ridge_height_ft": 22.13,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 12.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 22.0
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "porch_carport_sqft",
-   "value": "1649",
-   "type": "number_integer"
+  "architectural_features": {
+    "structural_system": "Barnhaus Hybrid Structural Steel + Standing-Seam Metal Roof + Board-and-Batten & Texas Limestone Wainscot",
+    "dual_see_through_multislide_pocket_glass_walls": true,
+    "vaulted_great_room_with_floor_to_ridge_stone_fireplace": true,
+    "wood_ceiling_chefs_kitchen_with_waterfall_island": true,
+    "walk_through_butlers_prep_pantry": true,
+    "custom_built_in_quad_bunk_room_with_center_stair": true,
+    "primary_suite_with_window_nook_marble_spa_bath_and_dual_wics": true,
+    "covered_rear_porch_with_outdoor_fireplace_and_hot_tub": true,
+    "uncovered_concrete_firepit_patio": true,
+    "three_car_side_entry_garage": true
   },
-  {
-   "namespace": "barnhaus",
-   "key": "garage_sqft",
-   "value": "915",
-   "type": "number_integer"
+  "shopify_tags": [
+    "Luxury Ranch",
+    "Modern Barndominium",
+    "Single Story",
+    "4 Bedrooms",
+    "4.5 Bathrooms",
+    "3-Car Garage",
+    "Bunk Room",
+    "Butler's Pantry",
+    "Multi-Slide Glass Walls",
+    "Outdoor Fireplace",
+    "Texas Hill Country",
+    "Barnhaus Hybrid Steel",
+    "4000-4500 Sq Ft"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "4186",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "4186",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "0",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "1649",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "915",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "6750",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "4",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "4.5",
+      "type": "number_decimal"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "118'-2\" x 68'-4\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "22'-2\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 12558.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-CANYONRIDGE-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "12558.00",
+        "sku": "BH-CANYONRIDGE-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "total_under_roof_sqft",
-   "value": "6750",
-   "type": "number_integer"
+  "room_schedule": [
+    {
+      "number": "331",
+      "name": "Vaulted Great Room, 10-Seat Dining Hall & Chef's Kitchen (w/ Stone Fireplace & Waterfall Island)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 1294.6,
+      "approx_clear_dims_ft": "60.5' x 26.0'"
+    },
+    {
+      "number": "327",
+      "name": "Walk-Through Butler's Pantry & Prep Kitchen",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 95.2,
+      "approx_clear_dims_ft": "8.1' x 11.8'"
+    },
+    {
+      "number": "335",
+      "name": "Primary Suite Bedroom, Panoramic Window Bench Nook & Marble Spa Bathroom",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 500.8,
+      "approx_clear_dims_ft": "30.5' x 24.8'"
+    },
+    {
+      "number": "337",
+      "name": "Primary Spa Bath Private Water Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 17.9,
+      "approx_clear_dims_ft": "5.5' x 3.3'"
+    },
+    {
+      "number": "336",
+      "name": "Primary Walk-In Closet 1",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 81.8,
+      "approx_clear_dims_ft": "12.0' x 7.9'"
+    },
+    {
+      "number": "341",
+      "name": "Primary Walk-In Closet 2",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 71.2,
+      "approx_clear_dims_ft": "12.0' x 6.0'"
+    },
+    {
+      "number": "324",
+      "name": "Custom Built-In Quad Bunk Suite (Bedroom 3)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 254.2,
+      "approx_clear_dims_ft": "17.6' x 14.5'"
+    },
+    {
+      "number": "315",
+      "name": "Dedicated Bunk En-Suite Triple-Vanity Full Bath & East Hall",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 137.1,
+      "approx_clear_dims_ft": "8.6' x 16.4'"
+    },
+    {
+      "number": "322",
+      "name": "South-East Guest Bedroom 2",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 165.7,
+      "approx_clear_dims_ft": "12.9' x 13.0'"
+    },
+    {
+      "number": "340",
+      "name": "Guest Bedroom 2 En-Suite Full Bath & Walk-In Closet (#323/#314)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 135.7,
+      "approx_clear_dims_ft": "12.4' x 13.0'"
+    },
+    {
+      "number": "320",
+      "name": "North-East Guest Bedroom 4",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 191.8,
+      "approx_clear_dims_ft": "12.9' x 16.6'"
+    },
+    {
+      "number": "313",
+      "name": "Guest Bedroom 4 En-Suite Full Bath & Walk-In Closet (#321/#339)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 143.2,
+      "approx_clear_dims_ft": "12.4' x 14.1'"
+    },
+    {
+      "number": "328",
+      "name": "Mudroom & Drop-Zone Corridor",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 168.6,
+      "approx_clear_dims_ft": "20.0' x 12.1'"
+    },
+    {
+      "number": "329",
+      "name": "Laundry & Utility Suite",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 116.8,
+      "approx_clear_dims_ft": "12.1' x 9.7'"
+    },
+    {
+      "number": "318",
+      "name": "Storage & Mechanical Room",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 110.6,
+      "approx_clear_dims_ft": "13.6' x 8.1'"
+    },
+    {
+      "number": "317",
+      "name": "Guest Powder Bath (Half Bath)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 40.1,
+      "approx_clear_dims_ft": "7.1' x 5.7'"
+    },
+    {
+      "number": "333",
+      "name": "Primary Wing Vestibule / Study Gallery",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 93.3,
+      "approx_clear_dims_ft": "15.6' x 11.0'"
+    },
+    {
+      "number": "319",
+      "name": "3-Car Side-Entry Garage",
+      "zone_type": "garage_enclosed",
+      "level": "Level 1.0",
+      "area_sqft": 874.5,
+      "approx_clear_dims_ft": "30.5' x 32.3'"
+    },
+    {
+      "number": "334",
+      "name": "Covered Front Entry Porch",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 779.9,
+      "approx_clear_dims_ft": "66.8' x 13.8'"
+    },
+    {
+      "number": "330",
+      "name": "Covered Rear Entertaining Porch (w/ Outdoor Stone Fireplace & Hot Tub Spa)",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 869.0,
+      "approx_clear_dims_ft": "66.8' x 15.2'"
+    },
+    {
+      "number": "342",
+      "name": "Uncovered Concrete Outdoor Living & Firepit Patio",
+      "zone_type": "outdoor_patio",
+      "level": "Level 1.0",
+      "area_sqft": 1589.3,
+      "approx_clear_dims_ft": "66.8' x 24.0'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Vaulted Great Room, Dining & Chef's Kitchen (60.5'x26')",
+    "Walk-Through Butler's Pantry (8'x12')",
+    "Primary Suite, Window Bench Nook & Marble Spa Bath (30.5'x25')",
+    "Dual Primary Walk-In Closets (12'x8' & 12'x6')",
+    "Custom Quad Bunk Suite (17.6'x14.5') & Triple-Vanity Bunk Bath",
+    "Guest Suite 2 (13'x13') w/ En-Suite Bath & WIC",
+    "Guest Suite 4 (13'x16.6') w/ En-Suite Bath & WIC",
+    "Mudroom (20'x12'), Laundry (12'x10'), Storage & Guest Powder Bath",
+    "3-Car Side-Entry Garage (30.5'x32.3')",
+    "Covered Front Entry Porch (67'x14')",
+    "Covered Rear Fireplace & Spa Porch (67'x15')",
+    "Uncovered Outdoor Firepit Lounge Patio (67'x24')"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_01_Exterior_Front_South_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_02_Exterior_Front_SouthWest_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_03_Exterior_Front_SouthEast_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_04_Exterior_Rear_NorthEast_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_05_Outdoor_Living_Porch_and_Firepit_Patio.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_06_Exterior_Rear_Twilight_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_07_Vaulted_Great_Room_and_Stone_Fireplace.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_08_Great_Room_Dining_and_Kitchen_Vista.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_09_Chefs_Kitchen_and_Waterfall_Island.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_10_Custom_Quad_Bunk_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_11_Primary_Bedroom_Retreat.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_12_Primary_Marble_Spa_Bathroom.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_04_Exterior_Rear_NorthEast_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_03_Exterior_Front_SouthEast_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_05_Outdoor_Living_Porch_and_Firepit_Patio.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_06_Exterior_Rear_Twilight_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_07_Vaulted_Great_Room_and_Stone_Fireplace.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_08_Great_Room_Dining_and_Kitchen_Vista.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_09_Chefs_Kitchen_and_Waterfall_Island.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_10_Custom_Quad_Bunk_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_11_Primary_Bedroom_Retreat.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_12_Primary_Marble_Spa_Bathroom.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 4186,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Floor_Plan_Level_1.png"
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "bedrooms",
-   "value": "4",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "bathrooms",
-   "value": "4.5",
-   "type": "number_decimal"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "footprint",
-   "value": "118'-2\" x 68'-4\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "ridge_height",
-   "value": "22'-2\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "hero_video_reel_url",
-   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_FullHouse_Marketing_Enscape_v1.mp4",
-   "type": "url"
-  }
- ],
- "pricing_inputs": {
-  "study_set_pdf_usd": 2500.0,
-  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-  "full_engineered_steel_cd_total_usd": 12558.0,
+  "filter_style": "hill_country",
+  "shopify_handle": "the-canyon-ridge-barndominium-plan",
   "variants": [
-   {
-    "option1": "Architectural Study Set (PDF)",
-    "price": "2500.00",
-    "sku": "BH-CANYONRIDGE-STUDY-V1",
-    "requires_shipping": false
-   },
-   {
-    "option1": "Full Engineered Steel CD Package",
-    "price": "12558.00",
-    "sku": "BH-CANYONRIDGE-FULLCD-V1",
-    "requires_shipping": false
-   }
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440737845305"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440737878073"
+    }
   ]
- },
- "room_schedule": [
-  {
-   "number": "331",
-   "name": "Vaulted Great Room, 10-Seat Dining Hall & Chef's Kitchen (w/ Stone Fireplace & Waterfall Island)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 1294.6,
-   "approx_clear_dims_ft": "60.5' x 26.0'"
-  },
-  {
-   "number": "327",
-   "name": "Walk-Through Butler's Pantry & Prep Kitchen",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 95.2,
-   "approx_clear_dims_ft": "8.1' x 11.8'"
-  },
-  {
-   "number": "335",
-   "name": "Primary Suite Bedroom, Panoramic Window Bench Nook & Marble Spa Bathroom",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 500.8,
-   "approx_clear_dims_ft": "30.5' x 24.8'"
-  },
-  {
-   "number": "337",
-   "name": "Primary Spa Bath Private Water Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 17.9,
-   "approx_clear_dims_ft": "5.5' x 3.3'"
-  },
-  {
-   "number": "336",
-   "name": "Primary Walk-In Closet 1",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 81.8,
-   "approx_clear_dims_ft": "12.0' x 7.9'"
-  },
-  {
-   "number": "341",
-   "name": "Primary Walk-In Closet 2",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 71.2,
-   "approx_clear_dims_ft": "12.0' x 6.0'"
-  },
-  {
-   "number": "324",
-   "name": "Custom Built-In Quad Bunk Suite (Bedroom 3)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 254.2,
-   "approx_clear_dims_ft": "17.6' x 14.5'"
-  },
-  {
-   "number": "315",
-   "name": "Dedicated Bunk En-Suite Triple-Vanity Full Bath & East Hall",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 137.1,
-   "approx_clear_dims_ft": "8.6' x 16.4'"
-  },
-  {
-   "number": "322",
-   "name": "South-East Guest Bedroom 2",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 165.7,
-   "approx_clear_dims_ft": "12.9' x 13.0'"
-  },
-  {
-   "number": "340",
-   "name": "Guest Bedroom 2 En-Suite Full Bath & Walk-In Closet (#323/#314)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 135.7,
-   "approx_clear_dims_ft": "12.4' x 13.0'"
-  },
-  {
-   "number": "320",
-   "name": "North-East Guest Bedroom 4",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 191.8,
-   "approx_clear_dims_ft": "12.9' x 16.6'"
-  },
-  {
-   "number": "313",
-   "name": "Guest Bedroom 4 En-Suite Full Bath & Walk-In Closet (#321/#339)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 143.2,
-   "approx_clear_dims_ft": "12.4' x 14.1'"
-  },
-  {
-   "number": "328",
-   "name": "Mudroom & Drop-Zone Corridor",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 168.6,
-   "approx_clear_dims_ft": "20.0' x 12.1'"
-  },
-  {
-   "number": "329",
-   "name": "Laundry & Utility Suite",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 116.8,
-   "approx_clear_dims_ft": "12.1' x 9.7'"
-  },
-  {
-   "number": "318",
-   "name": "Storage & Mechanical Room",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 110.6,
-   "approx_clear_dims_ft": "13.6' x 8.1'"
-  },
-  {
-   "number": "317",
-   "name": "Guest Powder Bath (Half Bath)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 40.1,
-   "approx_clear_dims_ft": "7.1' x 5.7'"
-  },
-  {
-   "number": "333",
-   "name": "Primary Wing Vestibule / Study Gallery",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 93.3,
-   "approx_clear_dims_ft": "15.6' x 11.0'"
-  },
-  {
-   "number": "319",
-   "name": "3-Car Side-Entry Garage",
-   "zone_type": "garage_enclosed",
-   "level": "Level 1.0",
-   "area_sqft": 874.5,
-   "approx_clear_dims_ft": "30.5' x 32.3'"
-  },
-  {
-   "number": "334",
-   "name": "Covered Front Entry Porch",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 779.9,
-   "approx_clear_dims_ft": "66.8' x 13.8'"
-  },
-  {
-   "number": "330",
-   "name": "Covered Rear Entertaining Porch (w/ Outdoor Stone Fireplace & Hot Tub Spa)",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 869.0,
-   "approx_clear_dims_ft": "66.8' x 15.2'"
-  },
-  {
-   "number": "342",
-   "name": "Uncovered Concrete Outdoor Living & Firepit Patio",
-   "zone_type": "outdoor_patio",
-   "level": "Level 1.0",
-   "area_sqft": 1589.3,
-   "approx_clear_dims_ft": "66.8' x 24.0'"
-  }
- ],
- "plan_zone_labels": [
-  "Vaulted Great Room, Dining & Chef's Kitchen (60.5'x26')",
-  "Walk-Through Butler's Pantry (8'x12')",
-  "Primary Suite, Window Bench Nook & Marble Spa Bath (30.5'x25')",
-  "Dual Primary Walk-In Closets (12'x8' & 12'x6')",
-  "Custom Quad Bunk Suite (17.6'x14.5') & Triple-Vanity Bunk Bath",
-  "Guest Suite 2 (13'x13') w/ En-Suite Bath & WIC",
-  "Guest Suite 4 (13'x16.6') w/ En-Suite Bath & WIC",
-  "Mudroom (20'x12'), Laundry (12'x10'), Storage & Guest Powder Bath",
-  "3-Car Side-Entry Garage (30.5'x32.3')",
-  "Covered Front Entry Porch (67'x14')",
-  "Covered Rear Fireplace & Spa Porch (67'x15')",
-  "Uncovered Outdoor Firepit Lounge Patio (67'x24')"
- ],
- "media_assets": {
-  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_FullHouse_Marketing_Enscape_v1.mp4",
-  "raw_walkthrough_money_shots_v1_wide": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_01_Exterior_Front_South_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_02_Exterior_Front_SouthWest_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_03_Exterior_Front_SouthEast_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_04_Exterior_Rear_NorthEast_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_05_Outdoor_Living_Porch_and_Firepit_Patio.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_06_Exterior_Rear_Twilight_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_07_Vaulted_Great_Room_and_Stone_Fireplace.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_08_Great_Room_Dining_and_Kitchen_Vista.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_09_Chefs_Kitchen_and_Waterfall_Island.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_10_Custom_Quad_Bunk_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_11_Primary_Bedroom_Retreat.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/bases/Canyon_Ridge_Base_12_Primary_Marble_Spa_Bathroom.png"
-  ],
-  "enhanced_standalone_money_shots": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_04_Exterior_Rear_NorthEast_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_03_Exterior_Front_SouthEast_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_05_Outdoor_Living_Porch_and_Firepit_Patio.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_06_Exterior_Rear_Twilight_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_07_Vaulted_Great_Room_and_Stone_Fireplace.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_08_Great_Room_Dining_and_Kitchen_Vista.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_09_Chefs_Kitchen_and_Waterfall_Island.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_10_Custom_Quad_Bunk_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_11_Primary_Bedroom_Retreat.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Enhanced_12_Primary_Marble_Spa_Bathroom.png"
-  ],
-  "floorplans": [
-   {
-    "level": "Level 1",
-    "living_sqft": 4186,
-    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_Floor_Plan_Level_1.png"
-   }
-  ]
- },
- "filter_style": "hill_country"
 }

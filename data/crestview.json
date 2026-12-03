@@ -1,382 +1,395 @@
 {
- "schema_version": "barnhaus.catalog_shopify_data.v1",
- "plan_name": "Crestview",
- "slug": "crestview",
- "plan_code": "BH-CRV-2616",
- "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Crestview\\Crestview.rvt",
- "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Crestview\\Crestview - Marketing Test.rvt",
- "stories": 2,
- "archetype": "Two-Story Gambrel Luxury Toy-Barn / Shouse Barndominium w/ 2,420 SF 4-Way Drive-Through RV & Auto Shop, Savaria Panoramic Glass Elevator, 1,062 SF Vaulted Bonus Loft, 40'x10' Covered Upper Balcony & Wraparound Porches",
- "sqft_breakdown": {
-  "living_sqft_total": 2616,
-  "level1_living_sqft": 98,
-  "level2_living_sqft": 2518,
-  "level2_main_residence_sqft": 1375,
-  "level2_vaulted_bonus_loft_sqft": 1143,
-  "net_interior_room_sum_sqft": 2288,
-  "garage_enclosed_sqft": 2420,
-  "total_enclosed_sqft": 5036,
-  "porch_and_deck_sqft": 2920,
-  "level2_covered_balcony_sqft": 404,
-  "level1_wraparound_porches_sqft": 2516,
-  "covered_carport_sqft": 0,
-  "ground_footprint_under_roof_sqft": 5034,
-  "total_under_roof_sqft": 7956
- },
- "program_counts": {
-  "bedrooms": 2,
-  "bedrooms_note": "Level 2 Primary Suite + Bedroom 2 Suite + 1,062 SF Vaulted Upper Bonus Loft / Bunk / Game Room (easily convertible to Bedrooms 3 & 4)",
-  "full_bathrooms": 2,
-  "half_bathrooms": 1,
-  "bathrooms_display": "2.5 Bathrooms (Level 2 Primary Spa Bath + Level 2 Guest Full Bath + Level 1 Shop Half Bath)",
-  "garage_bays": 4,
-  "garage_bays_note": "2,420 SF (39'x59' clear, 14'-3\" truss height) 4-Way Drive-Through RV & Auto Toy-Barn Shop w/ 12'x14' RV Bay, Front/East/West Overhead Doors & Dedicated Vehicle Lift Bay",
-  "window_count": 29,
-  "door_count": 21,
-  "lighting_fixture_count": 89,
-  "casework_element_count": 39,
-  "plumbing_fixture_count": 15
- },
- "envelope_dimensions": {
-  "overall_footprint_display": "68'-4\" x 73'-8\"",
-  "overall_footprint_with_eaves_note": "68'-4\" x 73'-8\" structural under-roof slab including twin 14' lean-to porches & 10' south porch (41'-2\" x 61'-2\" enclosed 2-story gambrel core; 68'-8\" x 86'-8\" overall w/ north hayloft canopy & driveway apron)",
-  "overall_width_ft": 68.33,
-  "overall_depth_ft": 73.67,
-  "ridge_height_display": "37'-0\"",
-  "ridge_height_ft": 36.99,
-  "levels": [
-   {
-    "id": 722610,
-    "name": "Level 1.0",
-    "elevation": 0.0
-   },
-   {
-    "id": 723660,
-    "name": "Level 2.0",
-    "elevation": 16.0
-   },
-   {
-    "id": 724245,
-    "name": "Level 3.00",
-    "elevation": 24.0
-   }
-  ]
- },
- "architectural_features": {
-  "structural_system": "Barnhaus Hybrid Structural Steel (Concrete-Filled 8\" HSS Columns, W21x50 Steel I-Beams & 18\" Open-Web Floor Trusses) + Gambrel Corrugated Charcoal Metal Roof/Siding & Splitface Limestone Wainscoting",
-  "four_way_drive_through_rv_and_auto_toy_barn_shop_with_lift_bay": true,
-  "savaria_panoramic_glass_residential_elevator": true,
-  "covered_40x10_second_story_crestview_balcony": true,
-  "vaulted_1062sf_upper_bonus_game_room_loft": true,
-  "open_concept_chefs_kitchen_with_waterfall_island_and_wet_bar": true,
-  "wraparound_twin_14ft_leanto_covered_porches": true,
-  "hayloft_crossbuck_north_gable_with_ridge_canopy": true
- },
- "shopify_tags": [
-  "Gambrel Barndominium",
-  "Shouse / Shop-House",
-  "Two Story",
-  "RV Garage / Toy Barn",
-  "Drive-Through Shop",
-  "Residential Glass Elevator",
-  "Covered Upper Balcony",
-  "2 Bedrooms + Loft",
-  "2.5 Bathrooms",
-  "Wraparound Porch",
-  "Barnhaus Hybrid Steel",
-  "2500-3000 Sq Ft Living",
-  "5000+ Sq Ft Enclosed"
- ],
- "shopify_metafields": [
-  {
-   "namespace": "barnhaus",
-   "key": "living_sqft",
-   "value": "2616",
-   "type": "number_integer"
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "Crestview",
+  "slug": "crestview",
+  "plan_code": "BH-CRV-2616",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Crestview\\Crestview.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Crestview\\Crestview - Marketing Test.rvt",
+  "stories": 2,
+  "archetype": "Two-Story Gambrel Luxury Toy-Barn / Shouse Barndominium w/ 2,420 SF 4-Way Drive-Through RV & Auto Shop, Savaria Panoramic Glass Elevator, 1,062 SF Vaulted Bonus Loft, 40'x10' Covered Upper Balcony & Wraparound Porches",
+  "sqft_breakdown": {
+    "living_sqft_total": 2616,
+    "level1_living_sqft": 98,
+    "level2_living_sqft": 2518,
+    "level2_main_residence_sqft": 1375,
+    "level2_vaulted_bonus_loft_sqft": 1143,
+    "net_interior_room_sum_sqft": 2288,
+    "garage_enclosed_sqft": 2420,
+    "total_enclosed_sqft": 5036,
+    "porch_and_deck_sqft": 2920,
+    "level2_covered_balcony_sqft": 404,
+    "level1_wraparound_porches_sqft": 2516,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 5034,
+    "total_under_roof_sqft": 7956
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level1_living_sqft",
-   "value": "98",
-   "type": "number_integer"
+  "program_counts": {
+    "bedrooms": 2,
+    "bedrooms_note": "Level 2 Primary Suite + Bedroom 2 Suite + 1,062 SF Vaulted Upper Bonus Loft / Bunk / Game Room (easily convertible to Bedrooms 3 & 4)",
+    "full_bathrooms": 2,
+    "half_bathrooms": 1,
+    "bathrooms_display": "2.5 Bathrooms (Level 2 Primary Spa Bath + Level 2 Guest Full Bath + Level 1 Shop Half Bath)",
+    "garage_bays": 4,
+    "garage_bays_note": "2,420 SF (39'x59' clear, 14'-3\" truss height) 4-Way Drive-Through RV & Auto Toy-Barn Shop w/ 12'x14' RV Bay, Front/East/West Overhead Doors & Dedicated Vehicle Lift Bay",
+    "window_count": 29,
+    "door_count": 21,
+    "lighting_fixture_count": 89,
+    "casework_element_count": 39,
+    "plumbing_fixture_count": 15
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level2_living_sqft",
-   "value": "2518",
-   "type": "number_integer"
+  "envelope_dimensions": {
+    "overall_footprint_display": "68'-4\" x 73'-8\"",
+    "overall_footprint_with_eaves_note": "68'-4\" x 73'-8\" structural under-roof slab including twin 14' lean-to porches & 10' south porch (41'-2\" x 61'-2\" enclosed 2-story gambrel core; 68'-8\" x 86'-8\" overall w/ north hayloft canopy & driveway apron)",
+    "overall_width_ft": 68.33,
+    "overall_depth_ft": 73.67,
+    "ridge_height_display": "37'-0\"",
+    "ridge_height_ft": 36.99,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 16.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 24.0
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "porch_carport_sqft",
-   "value": "2920",
-   "type": "number_integer"
+  "architectural_features": {
+    "structural_system": "Barnhaus Hybrid Structural Steel (Concrete-Filled 8\" HSS Columns, W21x50 Steel I-Beams & 18\" Open-Web Floor Trusses) + Gambrel Corrugated Charcoal Metal Roof/Siding & Splitface Limestone Wainscoting",
+    "four_way_drive_through_rv_and_auto_toy_barn_shop_with_lift_bay": true,
+    "savaria_panoramic_glass_residential_elevator": true,
+    "covered_40x10_second_story_crestview_balcony": true,
+    "vaulted_1062sf_upper_bonus_game_room_loft": true,
+    "open_concept_chefs_kitchen_with_waterfall_island_and_wet_bar": true,
+    "wraparound_twin_14ft_leanto_covered_porches": true,
+    "hayloft_crossbuck_north_gable_with_ridge_canopy": true
   },
-  {
-   "namespace": "barnhaus",
-   "key": "garage_sqft",
-   "value": "2420",
-   "type": "number_integer"
+  "shopify_tags": [
+    "Gambrel Barndominium",
+    "Shouse / Shop-House",
+    "Two Story",
+    "RV Garage / Toy Barn",
+    "Drive-Through Shop",
+    "Residential Glass Elevator",
+    "Covered Upper Balcony",
+    "2 Bedrooms + Loft",
+    "2.5 Bathrooms",
+    "Wraparound Porch",
+    "Barnhaus Hybrid Steel",
+    "2500-3000 Sq Ft Living",
+    "5000+ Sq Ft Enclosed"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "2616",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "98",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "2518",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "2920",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "2420",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "7956",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "2",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "2.5",
+      "type": "number_decimal"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "68'-4\" x 73'-8\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "37'-0\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 7848.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-CRESTVIEW-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "7848.00",
+        "sku": "BH-CRESTVIEW-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "total_under_roof_sqft",
-   "value": "7956",
-   "type": "number_integer"
+  "room_schedule": [
+    {
+      "number": "188",
+      "name": "Vaulted Open-Concept Living Room, Chef's Kitchen w/ Waterfall Island & Wet Bar",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 610.5,
+      "approx_clear_dims_ft": "39.0' x 19.4'"
+    },
+    {
+      "number": "190",
+      "name": "Vaulted Upper Bonus Loft / Game Room / Conditioned Flex Storage (w/ Glass Elevator Landing)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 1062.1,
+      "approx_clear_dims_ft": "39.0' x 27.3'"
+    },
+    {
+      "number": "184",
+      "name": "Primary Bedroom Suite",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 163.4,
+      "approx_clear_dims_ft": "12.9' x 12.7'"
+    },
+    {
+      "number": "193",
+      "name": "Primary En-Suite Spa Bathroom (Vanity & Water Closet)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 43.1,
+      "approx_clear_dims_ft": "5.7' x 7.6'"
+    },
+    {
+      "number": "194",
+      "name": "Primary Walk-In Custom Tile Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 17.2,
+      "approx_clear_dims_ft": "3.6' x 4.7'"
+    },
+    {
+      "number": "189",
+      "name": "Primary Bath Linen Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 8.5,
+      "approx_clear_dims_ft": "3.5' x 2.5'"
+    },
+    {
+      "number": "183",
+      "name": "Primary Walk-In Wardrobe Closet (Double Pocket Doors)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 35.9,
+      "approx_clear_dims_ft": "12.9' x 2.8'"
+    },
+    {
+      "number": "187",
+      "name": "Bedroom 2 Suite",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 117.5,
+      "approx_clear_dims_ft": "10.5' x 11.2'"
+    },
+    {
+      "number": "191",
+      "name": "Bedroom 2 Wardrobe Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 14.5,
+      "approx_clear_dims_ft": "2.0' x 7.3'"
+    },
+    {
+      "number": "195",
+      "name": "Guest Full Bathroom 2 (Vanity & Water Closet)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 42.4,
+      "approx_clear_dims_ft": "5.4' x 7.9'"
+    },
+    {
+      "number": "186",
+      "name": "Guest Bath 2 Walk-In Tile Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 16.8,
+      "approx_clear_dims_ft": "5.3' x 3.2'"
+    },
+    {
+      "number": "185",
+      "name": "Utility & Full Laundry Breezeway (Washer/Dryer & Built-Ins)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 76.7,
+      "approx_clear_dims_ft": "6.8' x 11.2'"
+    },
+    {
+      "number": "196",
+      "name": "Upper Gallery Linen Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 2.0",
+      "area_sqft": 7.2,
+      "approx_clear_dims_ft": "2.0' x 3.6'"
+    },
+    {
+      "number": "201",
+      "name": "Level 1 Shop Half Bathroom",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 29.5,
+      "approx_clear_dims_ft": "4.0' x 7.4'"
+    },
+    {
+      "number": "200",
+      "name": "Enclosed 3-Run Stairwell Core",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 42.3,
+      "approx_clear_dims_ft": "4.0' x 10.5'"
+    },
+    {
+      "number": "180",
+      "name": "4-Way Drive-Through RV & Auto Toy-Barn Shop (14'-3\" Clear Truss Height, Vehicle Lift Bay & Savaria Glass Elevator)",
+      "zone_type": "enclosed_garage_shop",
+      "level": "Level 1.0",
+      "area_sqft": 2215.3,
+      "approx_clear_dims_ft": "39.0' x 59.0'"
+    },
+    {
+      "number": "199",
+      "name": "Covered Second-Story Crestview Balcony (Beneath Gambrel Roof Overhang)",
+      "zone_type": "covered_balcony",
+      "level": "Level 2.0",
+      "area_sqft": 404.0,
+      "approx_clear_dims_ft": "39.9' x 10.1'"
+    },
+    {
+      "number": "P-1",
+      "name": "Wraparound Covered Ground-Level Porches (Twin 14'x70' East/West Lean-To Wings + 40'x10' Front Porch)",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 2516.0,
+      "approx_clear_dims_ft": "68.3' x 73.7' wraparound"
+    }
+  ],
+  "plan_zone_labels": [
+    "Level 1: 39'x59' (2,420 SF) 4-Way Drive-Through RV & Auto Toy-Barn Shop (14'-3\" Clear Truss Height & Lift Bay)",
+    "Level 1 & 2: Savaria Panoramic Glass Residential Elevator + Enclosed 3-Run Staircase & Shop Half Bath",
+    "Level 2 South: Vaulted Living Room, Chef's Kitchen w/ Waterfall Island & Built-In Beverage Bar (39'x19')",
+    "Level 2 South: 40'x10' (404 SF) Covered Second-Story Crestview Balcony Beneath Gambrel Overhang",
+    "Level 2 West: Primary Suite (13'x13'), Walk-In Tile Shower Spa Bath & Double-Pocket Walk-In Closet",
+    "Level 2 East/Center: Bedroom 2 Suite (10.5'x11'), Guest Full Bath 2 (8'x8') & Full Laundry/Utility Breezeway (7'x11')",
+    "Level 2 North: 39'x27' (1,062 SF) Vaulted Upper Bonus Loft / Game Room / Flex Storage",
+    "Level 1 Exterior: 2,516 SF Wraparound Covered Porches (Twin 14'x70' Lean-To Wings + 40'x10' Front Porch)"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_01_Exterior_Front_SouthEast_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_02_Exterior_Front_South_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_03_Exterior_Front_SouthWest_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_04_Exterior_Rear_NorthWest_RV_Bay_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_05_Exterior_Rear_NorthEast_Hayloft_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_06_Drive_Through_Toy_Barn_Shop.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_07_Panoramic_Glass_Elevator_and_Stair.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_08_Vaulted_Upper_Game_Room_Loft.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_09_Upper_Loft_Glass_Elevator_Landing.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_10_Vaulted_Living_Room_Lounge.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_11_Chefs_Kitchen_Waterfall_Island.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_12_Covered_Upper_Crestview_Balcony.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_13_West_Kitchen_Dining_and_Wet_Bar.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_14_Primary_Bedroom_and_Spa_Suite.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_01_Exterior_Front_SouthEast_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_02_Exterior_Front_South_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_03_Exterior_Front_SouthWest_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_04_Exterior_Rear_NorthWest_RV_Bay_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_05_Exterior_Rear_NorthEast_Hayloft_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_06_Drive_Through_Toy_Barn_Shop.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_07_Panoramic_Glass_Elevator_and_Stair.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_08_Vaulted_Upper_Game_Room_Loft.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_09_Upper_Loft_Glass_Elevator_Landing.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_10_Vaulted_Living_Room_Lounge.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_11_Chefs_Kitchen_Waterfall_Island.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_12_Covered_Upper_Crestview_Balcony.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_13_West_Kitchen_Dining_and_Wet_Bar.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_14_Primary_Bedroom_and_Spa_Suite.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 98,
+        "shop_sqft": 2420,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Floor_Plan_Level_1.png"
+      },
+      {
+        "level": "Level 2",
+        "living_sqft": 2518,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Floor_Plan_Level_2.png"
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "bedrooms",
-   "value": "2",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "bathrooms",
-   "value": "2.5",
-   "type": "number_decimal"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "footprint",
-   "value": "68'-4\" x 73'-8\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "ridge_height",
-   "value": "37'-0\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "hero_video_reel_url",
-   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_FullHouse_Marketing_Enscape_v1.mp4",
-   "type": "url"
-  }
- ],
- "pricing_inputs": {
-  "study_set_pdf_usd": 2500.0,
-  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-  "full_engineered_steel_cd_total_usd": 7848.0,
+  "filter_style": "rustic",
+  "shopify_handle": "the-crestview-barndominium-plan",
   "variants": [
-   {
-    "option1": "Architectural Study Set (PDF)",
-    "price": "2500.00",
-    "sku": "BH-CRESTVIEW-STUDY-V1",
-    "requires_shipping": false
-   },
-   {
-    "option1": "Full Engineered Steel CD Package",
-    "price": "7848.00",
-    "sku": "BH-CRESTVIEW-FULLCD-V1",
-    "requires_shipping": false
-   }
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440750821433"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440750854201"
+    }
   ]
- },
- "room_schedule": [
-  {
-   "number": "188",
-   "name": "Vaulted Open-Concept Living Room, Chef's Kitchen w/ Waterfall Island & Wet Bar",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 610.5,
-   "approx_clear_dims_ft": "39.0' x 19.4'"
-  },
-  {
-   "number": "190",
-   "name": "Vaulted Upper Bonus Loft / Game Room / Conditioned Flex Storage (w/ Glass Elevator Landing)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 1062.1,
-   "approx_clear_dims_ft": "39.0' x 27.3'"
-  },
-  {
-   "number": "184",
-   "name": "Primary Bedroom Suite",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 163.4,
-   "approx_clear_dims_ft": "12.9' x 12.7'"
-  },
-  {
-   "number": "193",
-   "name": "Primary En-Suite Spa Bathroom (Vanity & Water Closet)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 43.1,
-   "approx_clear_dims_ft": "5.7' x 7.6'"
-  },
-  {
-   "number": "194",
-   "name": "Primary Walk-In Custom Tile Shower",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 17.2,
-   "approx_clear_dims_ft": "3.6' x 4.7'"
-  },
-  {
-   "number": "189",
-   "name": "Primary Bath Linen Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 8.5,
-   "approx_clear_dims_ft": "3.5' x 2.5'"
-  },
-  {
-   "number": "183",
-   "name": "Primary Walk-In Wardrobe Closet (Double Pocket Doors)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 35.9,
-   "approx_clear_dims_ft": "12.9' x 2.8'"
-  },
-  {
-   "number": "187",
-   "name": "Bedroom 2 Suite",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 117.5,
-   "approx_clear_dims_ft": "10.5' x 11.2'"
-  },
-  {
-   "number": "191",
-   "name": "Bedroom 2 Wardrobe Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 14.5,
-   "approx_clear_dims_ft": "2.0' x 7.3'"
-  },
-  {
-   "number": "195",
-   "name": "Guest Full Bathroom 2 (Vanity & Water Closet)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 42.4,
-   "approx_clear_dims_ft": "5.4' x 7.9'"
-  },
-  {
-   "number": "186",
-   "name": "Guest Bath 2 Walk-In Tile Shower",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 16.8,
-   "approx_clear_dims_ft": "5.3' x 3.2'"
-  },
-  {
-   "number": "185",
-   "name": "Utility & Full Laundry Breezeway (Washer/Dryer & Built-Ins)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 76.7,
-   "approx_clear_dims_ft": "6.8' x 11.2'"
-  },
-  {
-   "number": "196",
-   "name": "Upper Gallery Linen Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 2.0",
-   "area_sqft": 7.2,
-   "approx_clear_dims_ft": "2.0' x 3.6'"
-  },
-  {
-   "number": "201",
-   "name": "Level 1 Shop Half Bathroom",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 29.5,
-   "approx_clear_dims_ft": "4.0' x 7.4'"
-  },
-  {
-   "number": "200",
-   "name": "Enclosed 3-Run Stairwell Core",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 42.3,
-   "approx_clear_dims_ft": "4.0' x 10.5'"
-  },
-  {
-   "number": "180",
-   "name": "4-Way Drive-Through RV & Auto Toy-Barn Shop (14'-3\" Clear Truss Height, Vehicle Lift Bay & Savaria Glass Elevator)",
-   "zone_type": "enclosed_garage_shop",
-   "level": "Level 1.0",
-   "area_sqft": 2215.3,
-   "approx_clear_dims_ft": "39.0' x 59.0'"
-  },
-  {
-   "number": "199",
-   "name": "Covered Second-Story Crestview Balcony (Beneath Gambrel Roof Overhang)",
-   "zone_type": "covered_balcony",
-   "level": "Level 2.0",
-   "area_sqft": 404.0,
-   "approx_clear_dims_ft": "39.9' x 10.1'"
-  },
-  {
-   "number": "P-1",
-   "name": "Wraparound Covered Ground-Level Porches (Twin 14'x70' East/West Lean-To Wings + 40'x10' Front Porch)",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 2516.0,
-   "approx_clear_dims_ft": "68.3' x 73.7' wraparound"
-  }
- ],
- "plan_zone_labels": [
-  "Level 1: 39'x59' (2,420 SF) 4-Way Drive-Through RV & Auto Toy-Barn Shop (14'-3\" Clear Truss Height & Lift Bay)",
-  "Level 1 & 2: Savaria Panoramic Glass Residential Elevator + Enclosed 3-Run Staircase & Shop Half Bath",
-  "Level 2 South: Vaulted Living Room, Chef's Kitchen w/ Waterfall Island & Built-In Beverage Bar (39'x19')",
-  "Level 2 South: 40'x10' (404 SF) Covered Second-Story Crestview Balcony Beneath Gambrel Overhang",
-  "Level 2 West: Primary Suite (13'x13'), Walk-In Tile Shower Spa Bath & Double-Pocket Walk-In Closet",
-  "Level 2 East/Center: Bedroom 2 Suite (10.5'x11'), Guest Full Bath 2 (8'x8') & Full Laundry/Utility Breezeway (7'x11')",
-  "Level 2 North: 39'x27' (1,062 SF) Vaulted Upper Bonus Loft / Game Room / Flex Storage",
-  "Level 1 Exterior: 2,516 SF Wraparound Covered Porches (Twin 14'x70' Lean-To Wings + 40'x10' Front Porch)"
- ],
- "media_assets": {
-  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_FullHouse_Marketing_Enscape_v1.mp4",
-  "raw_walkthrough_money_shots_v1_wide": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_01_Exterior_Front_SouthEast_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_02_Exterior_Front_South_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_03_Exterior_Front_SouthWest_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_04_Exterior_Rear_NorthWest_RV_Bay_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_05_Exterior_Rear_NorthEast_Hayloft_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_06_Drive_Through_Toy_Barn_Shop.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_07_Panoramic_Glass_Elevator_and_Stair.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_08_Vaulted_Upper_Game_Room_Loft.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_09_Upper_Loft_Glass_Elevator_Landing.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_10_Vaulted_Living_Room_Lounge.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_11_Chefs_Kitchen_Waterfall_Island.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_12_Covered_Upper_Crestview_Balcony.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_13_West_Kitchen_Dining_and_Wet_Bar.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/bases/Crestview_Base_14_Primary_Bedroom_and_Spa_Suite.png"
-  ],
-  "enhanced_standalone_money_shots": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_01_Exterior_Front_SouthEast_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_02_Exterior_Front_South_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_03_Exterior_Front_SouthWest_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_04_Exterior_Rear_NorthWest_RV_Bay_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_05_Exterior_Rear_NorthEast_Hayloft_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_06_Drive_Through_Toy_Barn_Shop.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_07_Panoramic_Glass_Elevator_and_Stair.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_08_Vaulted_Upper_Game_Room_Loft.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_09_Upper_Loft_Glass_Elevator_Landing.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_10_Vaulted_Living_Room_Lounge.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_11_Chefs_Kitchen_Waterfall_Island.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_12_Covered_Upper_Crestview_Balcony.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_13_West_Kitchen_Dining_and_Wet_Bar.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Enhanced_14_Primary_Bedroom_and_Spa_Suite.png"
-  ],
-  "floorplans": [
-   {
-    "level": "Level 1",
-    "living_sqft": 98,
-    "shop_sqft": 2420,
-    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Floor_Plan_Level_1.png"
-   },
-   {
-    "level": "Level 2",
-    "living_sqft": 2518,
-    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_Floor_Plan_Level_2.png"
-   }
-  ]
- },
- "filter_style": "rustic"
 }

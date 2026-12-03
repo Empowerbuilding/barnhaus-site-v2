@@ -463,5 +463,13 @@
       }
     ]
   },
-  "filter_style": "farmhouse"
+  "filter_style": "farmhouse",
+  "shopify_handle": "the-spring-creek-modern-farmhouse-3-bedroom-3-bath-2639-sf-design-build-blueprints",
+  "variants": [
+    {
+      "title": "Default Title",
+      "price": "1600.00",
+      "vid": "45071137177657"
+    }
+  ]
 }

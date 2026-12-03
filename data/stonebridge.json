@@ -432,5 +432,18 @@
       }
     ]
   },
-  "filter_style": "rustic"
+  "filter_style": "rustic",
+  "shopify_handle": "the-stonebridge-barndominium-plan",
+  "variants": [
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440802103353"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440802136121"
+    }
+  ]
 }

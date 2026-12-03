@@ -1,351 +1,364 @@
 {
- "schema_version": "barnhaus.catalog_shopify_data.v1",
- "plan_name": "Bedrock",
- "slug": "bedrock",
- "plan_code": "BH-BED-2163",
- "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Bedrock\\Bedrock.rvt",
- "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Bedrock\\Bedrock - Marketing Test.rvt",
- "stories": 1,
- "sqft_breakdown": {
-  "living_sqft_total": 2163,
-  "level1_living_sqft": 2163,
-  "level2_living_sqft": 0,
-  "porch_and_portecochere_sqft": 682,
-  "garage_enclosed_sqft": 1160,
-  "total_under_roof_sqft": 4005
- },
- "program_counts": {
-  "bedrooms": 2,
-  "bedrooms_note": "1 Primary Suite + 1 Dedicated Office / Study",
-  "full_bathrooms": 2,
-  "half_bathrooms": 0,
-  "bathrooms_display": "2",
-  "window_count": 18,
-  "door_count": 19,
-  "lighting_fixture_count": 66,
-  "casework_element_count": 69,
-  "plumbing_fixture_count": 10
- },
- "envelope_dimensions": {
-  "overall_footprint_display": "111'-1\" x 87'-2\"",
-  "overall_width_ft": 111.08,
-  "overall_depth_ft": 87.14,
-  "ridge_height_display": "18'-5\"",
-  "ridge_height_ft": 18.43,
-  "levels": [
-   {
-    "id": 722610,
-    "name": "Level 1.0",
-    "elevation": 0.0
-   },
-   {
-    "id": 723660,
-    "name": "Level 2.0",
-    "elevation": 10.0
-   },
-   {
-    "id": 724245,
-    "name": "Level 3.00",
-    "elevation": 22.0
-   }
-  ]
- },
- "architectural_features": {
-  "structural_system": "Barnhaus Hybrid Structural Steel + Mono-Slope Standing-Seam Roofs",
-  "wrap_around_porches": false,
-  "covered_front_portico_and_rear_patio": true,
-  "oversized_two_car_garage": true,
-  "vaulted_great_room_with_builtin_media_wall": true,
-  "waterfall_kitchen_island": true,
-  "walk_in_pantry": true,
-  "dedicated_home_office": true,
-  "boutique_primary_closet_with_island_and_laundry": true,
-  "freestanding_soaking_tub_and_walk_in_showers": true
- },
- "shopify_tags": [
-  "1 Bedroom + Study",
-  "2 Bedroom",
-  "2 Bath",
-  "Single Story",
-  "Modern Ranch",
-  "2 Car Garage",
-  "Covered Patio",
-  "Home Office",
-  "Waterfall Island",
-  "Barnhaus Hybrid Steel",
-  "2000-2500 Sq Ft"
- ],
- "shopify_metafields": [
-  {
-   "namespace": "barnhaus",
-   "key": "living_sqft",
-   "value": "2163",
-   "type": "number_integer"
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "Bedrock",
+  "slug": "bedrock",
+  "plan_code": "BH-BED-2163",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Bedrock\\Bedrock.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Bedrock\\Bedrock - Marketing Test.rvt",
+  "stories": 1,
+  "sqft_breakdown": {
+    "living_sqft_total": 2163,
+    "level1_living_sqft": 2163,
+    "level2_living_sqft": 0,
+    "porch_and_portecochere_sqft": 682,
+    "garage_enclosed_sqft": 1160,
+    "total_under_roof_sqft": 4005
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level1_living_sqft",
-   "value": "2163",
-   "type": "number_integer"
+  "program_counts": {
+    "bedrooms": 2,
+    "bedrooms_note": "1 Primary Suite + 1 Dedicated Office / Study",
+    "full_bathrooms": 2,
+    "half_bathrooms": 0,
+    "bathrooms_display": "2",
+    "window_count": 18,
+    "door_count": 19,
+    "lighting_fixture_count": 66,
+    "casework_element_count": 69,
+    "plumbing_fixture_count": 10
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level2_living_sqft",
-   "value": "0",
-   "type": "number_integer"
+  "envelope_dimensions": {
+    "overall_footprint_display": "111'-1\" x 87'-2\"",
+    "overall_width_ft": 111.08,
+    "overall_depth_ft": 87.14,
+    "ridge_height_display": "18'-5\"",
+    "ridge_height_ft": 18.43,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 10.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 22.0
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "porch_carport_sqft",
-   "value": "682",
-   "type": "number_integer"
+  "architectural_features": {
+    "structural_system": "Barnhaus Hybrid Structural Steel + Mono-Slope Standing-Seam Roofs",
+    "wrap_around_porches": false,
+    "covered_front_portico_and_rear_patio": true,
+    "oversized_two_car_garage": true,
+    "vaulted_great_room_with_builtin_media_wall": true,
+    "waterfall_kitchen_island": true,
+    "walk_in_pantry": true,
+    "dedicated_home_office": true,
+    "boutique_primary_closet_with_island_and_laundry": true,
+    "freestanding_soaking_tub_and_walk_in_showers": true
   },
-  {
-   "namespace": "barnhaus",
-   "key": "garage_sqft",
-   "value": "1160",
-   "type": "number_integer"
+  "shopify_tags": [
+    "1 Bedroom + Study",
+    "2 Bedroom",
+    "2 Bath",
+    "Single Story",
+    "Modern Ranch",
+    "2 Car Garage",
+    "Covered Patio",
+    "Home Office",
+    "Waterfall Island",
+    "Barnhaus Hybrid Steel",
+    "2000-2500 Sq Ft"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "2163",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "2163",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "0",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "682",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "1160",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "4005",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "2",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "2",
+      "type": "number_decimal"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "111'-1\" x 87'-2\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "18'-5\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 6489.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-BEDROCK-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "6489.00",
+        "sku": "BH-BEDROCK-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "total_under_roof_sqft",
-   "value": "4005",
-   "type": "number_integer"
+  "room_schedule": [
+    {
+      "id": 3837104,
+      "number": "273",
+      "name": "Garage",
+      "level": "Level 1.0",
+      "area_sqft": 1159.5,
+      "approx_clear_dims_ft": "39.4' x 29.4'"
+    },
+    {
+      "id": 3837455,
+      "number": "279",
+      "name": "Living Room",
+      "level": "Level 1.0",
+      "area_sqft": 703.4,
+      "approx_clear_dims_ft": "33.5' x 21.0'"
+    },
+    {
+      "id": 3838148,
+      "number": "281",
+      "name": "Patio Cover",
+      "level": "Level 1.0",
+      "area_sqft": 528.4,
+      "approx_clear_dims_ft": "34.7' x 15.3'"
+    },
+    {
+      "id": 3837043,
+      "number": "270",
+      "name": "M. Closet",
+      "level": "Level 1.0",
+      "area_sqft": 245.4,
+      "approx_clear_dims_ft": "15.4' x 15.9'"
+    },
+    {
+      "id": 3837453,
+      "number": "278",
+      "name": "Kitchen",
+      "level": "Level 1.0",
+      "area_sqft": 239.6,
+      "approx_clear_dims_ft": "20.9' x 11.5'"
+    },
+    {
+      "id": 3837451,
+      "number": "277",
+      "name": "Dining Room",
+      "level": "Level 1.0",
+      "area_sqft": 224.2,
+      "approx_clear_dims_ft": "21.0' x 10.7'"
+    },
+    {
+      "id": 3837047,
+      "number": "272",
+      "name": "Master Bedroom",
+      "level": "Level 1.0",
+      "area_sqft": 214.6,
+      "approx_clear_dims_ft": "15.4' x 13.9'"
+    },
+    {
+      "id": 3837909,
+      "number": "280",
+      "name": "Patio Cover",
+      "level": "Level 1.0",
+      "area_sqft": 154.1,
+      "approx_clear_dims_ft": "10.8' x 15.2'"
+    },
+    {
+      "id": 4091774,
+      "number": "283",
+      "name": "Primary Bathroom",
+      "level": "Level 1.0",
+      "area_sqft": 131.2,
+      "approx_clear_dims_ft": "15.4' x 9.9'"
+    },
+    {
+      "id": 3837039,
+      "number": "268",
+      "name": "Office",
+      "level": "Level 1.0",
+      "area_sqft": 97.7,
+      "approx_clear_dims_ft": "9.9' x 9.9'"
+    },
+    {
+      "id": 3837037,
+      "number": "267",
+      "name": "Bathroom",
+      "level": "Level 1.0",
+      "area_sqft": 63.2,
+      "approx_clear_dims_ft": "9.9' x 6.4'"
+    },
+    {
+      "id": 3837108,
+      "number": "275",
+      "name": "Hallway",
+      "level": "Level 1.0",
+      "area_sqft": 60.7,
+      "approx_clear_dims_ft": "15.4' x 3.9'"
+    },
+    {
+      "id": 3837449,
+      "number": "276",
+      "name": "Gallery Hallway",
+      "level": "Level 1.0",
+      "area_sqft": 58.1,
+      "approx_clear_dims_ft": "14.8' x 3.9'"
+    },
+    {
+      "id": 3837041,
+      "number": "269",
+      "name": "Pantry",
+      "level": "Level 1.0",
+      "area_sqft": 44.5,
+      "approx_clear_dims_ft": "4.5' x 9.9'"
+    },
+    {
+      "id": 3837106,
+      "number": "274",
+      "name": "Foyer",
+      "level": "Level 1.0",
+      "area_sqft": 36.2,
+      "approx_clear_dims_ft": "9.8' x 3.7'"
+    },
+    {
+      "id": 3837035,
+      "number": "266",
+      "name": "Shelving",
+      "level": "Level 1.0",
+      "area_sqft": 28.9,
+      "approx_clear_dims_ft": "4.5' x 6.4'"
+    },
+    {
+      "id": 3837045,
+      "number": "271",
+      "name": "Primary WC",
+      "level": "Level 1.0",
+      "area_sqft": 15.4,
+      "approx_clear_dims_ft": "2.9' x 5.3'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Living Room",
+    "M. Closet",
+    "Kitchen",
+    "Dining Room",
+    "Master Bedroom",
+    "Room",
+    "Office",
+    "Bathroom",
+    "Hallway",
+    "Room",
+    "Pantry",
+    "Foyer",
+    "Shelving",
+    "M. Bathroom"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_01_FullExterior.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_02_RearPorch.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_03_GreatRoom_Kitchen.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_04_Pantry_Dining.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_05_PrimarySuite_BathShower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_06_PrimarySuite_Bedroom.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_01_Exterior_Front.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_02_GreatRoom.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_03_Kitchen.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_04_Rear_Porch.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_05_Dining_Gallery.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_06_Master_Closet_Laundry.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_07_Primary_Bathroom_Vanity.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_08_Primary_Bathroom_Tub_Shower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_09_Primary_Bedroom.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_10_Entry_Portico.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 2163,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_FloorPlan_Level1.png"
+      }
+    ],
+    "enhanced_count": 10
   },
-  {
-   "namespace": "barnhaus",
-   "key": "bedrooms",
-   "value": "2",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "bathrooms",
-   "value": "2",
-   "type": "number_decimal"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "footprint",
-   "value": "111'-1\" x 87'-2\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "ridge_height",
-   "value": "18'-5\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "hero_video_reel_url",
-   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_FullHouse_Marketing_Enscape_v1.mp4",
-   "type": "url"
-  }
- ],
- "pricing_inputs": {
-  "study_set_pdf_usd": 2500.0,
-  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-  "full_engineered_steel_cd_total_usd": 6489.0,
+  "filter_style": "modern",
+  "shopify_handle": "the-bedrock-barndominium-plan",
   "variants": [
-   {
-    "option1": "Architectural Study Set (PDF)",
-    "price": "2500.00",
-    "sku": "BH-BEDROCK-STUDY-V1",
-    "requires_shipping": false
-   },
-   {
-    "option1": "Full Engineered Steel CD Package",
-    "price": "6489.00",
-    "sku": "BH-BEDROCK-FULLCD-V1",
-    "requires_shipping": false
-   }
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440718905401"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440718938169"
+    }
   ]
- },
- "room_schedule": [
-  {
-   "id": 3837104,
-   "number": "273",
-   "name": "Garage",
-   "level": "Level 1.0",
-   "area_sqft": 1159.5,
-   "approx_clear_dims_ft": "39.4' x 29.4'"
-  },
-  {
-   "id": 3837455,
-   "number": "279",
-   "name": "Living Room",
-   "level": "Level 1.0",
-   "area_sqft": 703.4,
-   "approx_clear_dims_ft": "33.5' x 21.0'"
-  },
-  {
-   "id": 3838148,
-   "number": "281",
-   "name": "Patio Cover",
-   "level": "Level 1.0",
-   "area_sqft": 528.4,
-   "approx_clear_dims_ft": "34.7' x 15.3'"
-  },
-  {
-   "id": 3837043,
-   "number": "270",
-   "name": "M. Closet",
-   "level": "Level 1.0",
-   "area_sqft": 245.4,
-   "approx_clear_dims_ft": "15.4' x 15.9'"
-  },
-  {
-   "id": 3837453,
-   "number": "278",
-   "name": "Kitchen",
-   "level": "Level 1.0",
-   "area_sqft": 239.6,
-   "approx_clear_dims_ft": "20.9' x 11.5'"
-  },
-  {
-   "id": 3837451,
-   "number": "277",
-   "name": "Dining Room",
-   "level": "Level 1.0",
-   "area_sqft": 224.2,
-   "approx_clear_dims_ft": "21.0' x 10.7'"
-  },
-  {
-   "id": 3837047,
-   "number": "272",
-   "name": "Master Bedroom",
-   "level": "Level 1.0",
-   "area_sqft": 214.6,
-   "approx_clear_dims_ft": "15.4' x 13.9'"
-  },
-  {
-   "id": 3837909,
-   "number": "280",
-   "name": "Patio Cover",
-   "level": "Level 1.0",
-   "area_sqft": 154.1,
-   "approx_clear_dims_ft": "10.8' x 15.2'"
-  },
-  {
-   "id": 4091774,
-   "number": "283",
-   "name": "Primary Bathroom",
-   "level": "Level 1.0",
-   "area_sqft": 131.2,
-   "approx_clear_dims_ft": "15.4' x 9.9'"
-  },
-  {
-   "id": 3837039,
-   "number": "268",
-   "name": "Office",
-   "level": "Level 1.0",
-   "area_sqft": 97.7,
-   "approx_clear_dims_ft": "9.9' x 9.9'"
-  },
-  {
-   "id": 3837037,
-   "number": "267",
-   "name": "Bathroom",
-   "level": "Level 1.0",
-   "area_sqft": 63.2,
-   "approx_clear_dims_ft": "9.9' x 6.4'"
-  },
-  {
-   "id": 3837108,
-   "number": "275",
-   "name": "Hallway",
-   "level": "Level 1.0",
-   "area_sqft": 60.7,
-   "approx_clear_dims_ft": "15.4' x 3.9'"
-  },
-  {
-   "id": 3837449,
-   "number": "276",
-   "name": "Gallery Hallway",
-   "level": "Level 1.0",
-   "area_sqft": 58.1,
-   "approx_clear_dims_ft": "14.8' x 3.9'"
-  },
-  {
-   "id": 3837041,
-   "number": "269",
-   "name": "Pantry",
-   "level": "Level 1.0",
-   "area_sqft": 44.5,
-   "approx_clear_dims_ft": "4.5' x 9.9'"
-  },
-  {
-   "id": 3837106,
-   "number": "274",
-   "name": "Foyer",
-   "level": "Level 1.0",
-   "area_sqft": 36.2,
-   "approx_clear_dims_ft": "9.8' x 3.7'"
-  },
-  {
-   "id": 3837035,
-   "number": "266",
-   "name": "Shelving",
-   "level": "Level 1.0",
-   "area_sqft": 28.9,
-   "approx_clear_dims_ft": "4.5' x 6.4'"
-  },
-  {
-   "id": 3837045,
-   "number": "271",
-   "name": "Primary WC",
-   "level": "Level 1.0",
-   "area_sqft": 15.4,
-   "approx_clear_dims_ft": "2.9' x 5.3'"
-  }
- ],
- "plan_zone_labels": [
-  "Living Room",
-  "M. Closet",
-  "Kitchen",
-  "Dining Room",
-  "Master Bedroom",
-  "Room",
-  "Office",
-  "Bathroom",
-  "Hallway",
-  "Room",
-  "Pantry",
-  "Foyer",
-  "Shelving",
-  "M. Bathroom"
- ],
- "media_assets": {
-  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_FullHouse_Marketing_Enscape_v1.mp4",
-  "raw_walkthrough_money_shots_v1_wide": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_01_FullExterior.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_02_RearPorch.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_03_GreatRoom_Kitchen.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_04_Pantry_Dining.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_05_PrimarySuite_BathShower.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_06_PrimarySuite_Bedroom.png"
-  ],
-  "enhanced_standalone_money_shots": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_01_Exterior_Front.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_02_GreatRoom.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_03_Kitchen.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_04_Rear_Porch.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_05_Dining_Gallery.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_06_Master_Closet_Laundry.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_07_Primary_Bathroom_Vanity.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_08_Primary_Bathroom_Tub_Shower.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_09_Primary_Bedroom.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_Enhanced_10_Entry_Portico.png"
-  ],
-  "floorplans": [
-   {
-    "level": "Level 1",
-    "living_sqft": 2163,
-    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_FloorPlan_Level1.png"
-   }
-  ],
-  "enhanced_count": 10
- },
- "filter_style": "modern"
 }

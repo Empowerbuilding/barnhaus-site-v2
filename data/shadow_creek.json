@@ -1,376 +1,389 @@
 {
- "schema_version": "barnhaus.catalog_shopify_data.v1",
- "plan_name": "Shadow Creek",
- "slug": "shadow_creek",
- "plan_code": "BH-SHC-3208",
- "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Shadow Creek\\Shadow Creek.rvt",
- "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Shadow Creek\\Shadow Creek - Marketing Test.rvt",
- "stories": 1,
- "archetype": "Modern Butterfly-Pavilion Multi-Wing Hillside Barndominium w/ Private West-Wing 1-Bed Guest ADU (Living/Kitchenette/Bath), Sunken Vaulted Great Room w/ Cove-Lit Stone Fireplace, 180-Degree Soapstone Waterfall Kitchen, Primary Spa Suite w/ Cedar Sauna, Vaulted Screened Porch, 126-Foot Panoramic Wraparound Hot-Tub Deck, Walkout Lower Level & Angled 39'x25' 3-Car Garage",
- "sqft_breakdown": {
-  "living_sqft_total": 3208,
-  "level1_living_sqft": 2882,
-  "level2_living_sqft": 0,
-  "lower_level_walkout_sqft": 326,
-  "net_interior_room_sum_sqft": 2464,
-  "garage_enclosed_sqft": 968,
-  "total_enclosed_sqft": 4176,
-  "porch_and_deck_sqft": 2569,
-  "covered_porch_sqft": 375,
-  "front_covered_entry_patio_sqft": 120,
-  "rear_vaulted_screened_porch_sqft": 255,
-  "rear_elevated_wraparound_deck_sqft": 2194,
-  "ground_footprint_under_roof_sqft": 4551,
-  "total_under_roof_sqft": 4551
- },
- "program_counts": {
-  "bedrooms": 4,
-  "bedrooms_note": "4 Bedrooms (16'x26' Vaulted Primary King Suite w/ Cedar Sauna Spa Bath + 12'x12' East Bed 2 + 12'x12' East Bed 3 / Office + Private West-Wing Guest ADU 12'x13' Bed 1 w/ Living & Kitchenette)",
-  "full_bathrooms": 3,
-  "half_bathrooms": 0,
-  "bathrooms_display": "3 Full Bathrooms (Primary Spa En-Suite w/ Dual Backlit Floating Vanities, Walk-In Rain Shower, Private Cedar Sauna & WC + East Full Bath 2 w/ Tub/Shower + West-Wing Guest ADU En-Suite Full Bath 1 w/ Walk-In Shower)",
-  "garage_bays": 3,
-  "garage_bays_note": "968 SF (39'-0\" x 25'-0\") Angled Southeast 3-Car Enclosed Garage w/ Frosted-Glass Skyline Flush Overhead Doors, 50A EV Chargers & Utility Sink",
-  "window_count": 40,
-  "door_count": 37,
-  "lighting_fixture_count": 226,
-  "casework_element_count": 75,
-  "plumbing_fixture_count": 21
- },
- "envelope_dimensions": {
-  "overall_footprint_display": "148'-4\" x 69'-5\"",
-  "overall_footprint_with_eaves_note": "136'-9\" x 60'-5\" structural wall envelope across angled ADU & garage wings; 148'-4\" x 69'-5\" overall span including 126'x33' wraparound deck & roof overhangs",
-  "overall_width_ft": 148.32,
-  "overall_depth_ft": 69.43,
-  "ridge_height_display": "26'-1\"",
-  "ridge_height_ft": 26.07,
-  "levels": [
-   {
-    "id": 722610,
-    "name": "Level 1.0",
-    "elevation": 0.0
-   },
-   {
-    "id": 723660,
-    "name": "Level 2.0",
-    "elevation": 10.0
-   },
-   {
-    "id": 724245,
-    "name": "Level 3.00",
-    "elevation": 22.0
-   }
-  ]
- },
- "architectural_features": {
-  "structural_system": "Barnhaus Engineered Hybrid Steel & Timber Framing + Matte-Charcoal Vertical Board-and-Batten Siding, Warm Stained Horizontal Cedar Pavilion Planks, Cool Slate-Grey Dry-Stack Ledgestone Entry Gable, Charcoal Standing-Seam Butterfly & Gable Metal Roofs & Steel-Post Wraparound Deck w/ Cable Railings",
-  "soaring_cedar_and_glass_butterfly_great_room_pavilion_with_sunken_lounge_pit": true,
-  "monumental_cove_lit_black_stone_fireplace_with_fluted_walnut_panels": true,
-  "chefs_180_degree_soapstone_waterfall_island_kitchen_with_backlit_floating_shelves": true,
-  "primary_king_suite_with_raised_platform_spa_bath_and_private_cedar_sauna": true,
-  "private_west_wing_guest_adu_casita_with_living_kitchenette_bedroom_and_bath": true,
-  "panoramic_126ft_elevated_wraparound_deck_with_recessed_hottub_and_screened_porch": true
- },
- "shopify_tags": [
-  "Single Story Main + Walkout Lower",
-  "Modern Butterfly Barndominium",
-  "Private Guest ADU",
-  "4 Bedrooms",
-  "3 Bathrooms",
-  "Angled 3-Car Garage",
-  "Sunken Great Room",
-  "Cedar Sauna",
-  "Screened Porch",
-  "Wraparound Hot Tub Deck",
-  "3000-3500 Sq Ft Living"
- ],
- "shopify_metafields": [
-  {
-   "namespace": "barnhaus",
-   "key": "living_sqft",
-   "value": "3208",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "level1_living_sqft",
-   "value": "2882",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "level2_living_sqft",
-   "value": "326",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "porch_carport_sqft",
-   "value": "2569",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "garage_sqft",
-   "value": "968",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "total_under_roof_sqft",
-   "value": "4551",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "bedrooms",
-   "value": "4",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "bathrooms",
-   "value": "3",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "footprint",
-   "value": "148'-4\" x 69'-5\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "ridge_height",
-   "value": "26'-1\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "hero_video_reel_url",
-   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_FullHouse_Marketing_Enscape_v1.mp4",
-   "type": "url"
-  }
- ],
- "pricing_inputs": {
-  "study_set_pdf_usd": 2500.0,
-  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-  "full_engineered_steel_cd_total_usd": 9624.0,
-  "variants": [
-   {
-    "option1": "Architectural Study Set (PDF)",
-    "price": "2500.00",
-    "sku": "BH-SHADOWCREEK-STUDY-V1",
-    "requires_shipping": false
-   },
-   {
-    "option1": "Full Engineered Steel CD Package",
-    "price": "9624.00",
-    "sku": "BH-SHADOWCREEK-FULLCD-V1",
-    "requires_shipping": false
-   }
-  ]
- },
- "room_schedule": [
-  {
-   "number": "310",
-   "name": "Vaulted Sunken Great Room w/ Monumental Cove-Lit Stone Fireplace & 180-Degree Soapstone Waterfall Island Chef's Kitchen",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 867.0,
-   "approx_clear_dims_ft": "39.0' x 29.0'"
-  },
-  {
-   "number": "319",
-   "name": "Walk-In Butler's Pantry & Coat Alcove w/ Custom Backlit Shelving",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 40.9,
-   "approx_clear_dims_ft": "7.3' x 6.5'"
-  },
-  {
-   "number": "314",
-   "name": "Mudroom & Laundry Suite w/ Washer/Dryer, Built-In Lockers & Bench",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 46.5,
-   "approx_clear_dims_ft": "8.0' x 6.0'"
-  },
-  {
-   "number": "307",
-   "name": "Vaulted Primary King Bedroom Suite w/ Raised Platform & 12-Foot Glass Sliders to Hot Tub Deck",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 305.8,
-   "approx_clear_dims_ft": "16.0' x 26.0'"
-  },
-  {
-   "number": "320",
-   "name": "Primary His-and-Hers Walk-In Closet w/ Custom Built-In Organizers",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 72.1,
-   "approx_clear_dims_ft": "11.0' x 9.0'"
-  },
-  {
-   "number": "317",
-   "name": "Primary Spa En-Suite Bathroom w/ Dual Backlit Floating Vanities, Glass Walk-In Rain Shower & Private WC",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 145.8,
-   "approx_clear_dims_ft": "13.0' x 12.0'"
-  },
-  {
-   "number": "316",
-   "name": "Primary En-Suite Private Cedar Sauna",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 24.2,
-   "approx_clear_dims_ft": "6.5' x 4.0'"
-  },
-  {
-   "number": "309",
-   "name": "East Wing Bedroom 3 / Dedicated Home Office w/ Closet 3 & Built-In File Niche",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 134.7,
-   "approx_clear_dims_ft": "12.0' x 12.0' + Closet"
-  },
-  {
-   "number": "312",
-   "name": "East Wing Full Bathroom 2 w/ Vanity Vestibule & Tub/Shower",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 58.5,
-   "approx_clear_dims_ft": "6.0' x 9.5' + Vestibule"
-  },
-  {
-   "number": "308",
-   "name": "East Wing Bedroom 2 Suite w/ Walk-In Closet 2 & East Gallery Hall",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 257.0,
-   "approx_clear_dims_ft": "12.0' x 12.0' + 8'x4' Closet + Hall"
-  },
-  {
-   "number": "324",
-   "name": "Private West-Wing Guest ADU Living Lounge, Media Wall, Kitchenette & Breezeway Entry",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 295.9,
-   "approx_clear_dims_ft": "17.0' x 14.0' + Entry"
-  },
-  {
-   "number": "306",
-   "name": "Private West-Wing Guest ADU Bedroom 1 w/ Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 173.2,
-   "approx_clear_dims_ft": "12.0' x 13.0' + 6'x4' Closet"
-  },
-  {
-   "number": "318",
-   "name": "Private West-Wing Guest ADU En-Suite Full Bathroom 1 w/ Glass Walk-In Shower",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1",
-   "area_sqft": 42.5,
-   "approx_clear_dims_ft": "5.0' x 8.5'"
-  },
-  {
-   "number": "001",
-   "name": "Walkout Lower-Level Recreation & Mechanical Room via Foyer Stair",
-   "zone_type": "conditioned_interior",
-   "level": "Walkout Lower Level",
-   "area_sqft": 325.8,
-   "approx_clear_dims_ft": "21.2' x 15.4'"
-  },
-  {
-   "number": "311",
-   "name": "Angled Southeast 3-Car Enclosed Garage w/ Frosted-Glass Overhead Doors, EV Chargers & Utility Sink",
-   "zone_type": "enclosed_garage",
-   "level": "Level 1",
-   "area_sqft": 968.4,
-   "approx_clear_dims_ft": "39.0' x 25.0'"
-  },
-  {
-   "number": "330",
-   "name": "Vaulted Cedar Screened Outdoor Living Porch",
-   "zone_type": "covered_porch",
-   "level": "Level 1",
-   "area_sqft": 254.8,
-   "approx_clear_dims_ft": "26.9' x 12.0'"
-  },
-  {
-   "number": "332",
-   "name": "Covered Front Slate-Stone Pivot Entry Patio",
-   "zone_type": "covered_porch",
-   "level": "Level 1",
-   "area_sqft": 120.0,
-   "approx_clear_dims_ft": "20.0' x 6.0'"
-  },
-  {
-   "number": "326",
-   "name": "Elevated Panoramic Wraparound Redwood/Trex Deck w/ Recessed Hot Tub Spa & Cable Railings",
-   "zone_type": "open_deck",
-   "level": "Level 1",
-   "area_sqft": 2193.8,
-   "approx_clear_dims_ft": "126.0' x 33.0'"
-  }
- ],
- "plan_zone_labels": [
-  "Central Butterfly Social Pavilion: Covered Slate-Stone Pivot Entry Patio, 39'x29' (867 SF) Vaulted Sunken Great Room w/ Cove-Lit Black Stone Fireplace & 180-Degree Soapstone Waterfall Kitchen + Walk-In Pantry + Walkout Lower-Level Stair",
-  "West Primary Sanctuary & Private Guest ADU Wing: 16'x26' Vaulted Primary Bedroom Platform, 11'x9' Walk-In Closet, Spa En-Suite w/ Private Cedar Sauna + Private Angled ADU Suite (17'x14' Living/Media/Kitchenette, 12'x13' Bed 1 & En-Suite Bath 1)",
-  "East Bedroom & Angled 3-Car Garage Wing: 8'x6' Locker Mudroom & Laundry, 12'x12' Bed 3 / Office, Full Bath 2, 12'x12' Bed 2 Suite & 39'x25' (968 SF) Angled 3-Car Garage w/ Frosted-Glass Doors & EV Chargers",
-  "Panoramic North Outdoor Living Terrace: 255 SF Vaulted Cedar Screened Porch & 126'x33' (2,194 SF) Elevated Wraparound Deck w/ Recessed Hot Tub Spa & Dual Exterior Stairs"
- ],
- "media_assets": {
-  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_FullHouse_Marketing_Enscape_v1.mp4",
-  "raw_walkthrough_money_shots_v1_wide": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_01_South_Front_Elevation_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_02_Southeast_Garage_MotorCourt_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_03_Southwest_ADU_and_Primary_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_04_North_Rear_Butterfly_Pavilion_and_Deck_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_05_Northwest_Deck_HotTub_and_ADU_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_06_Northeast_Screened_Porch_and_East_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_07_Front_Stacked_Stone_Pivot_Entry_Through_Vista.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_08_Entry_Portal_Sunken_Great_Room_and_Canyon_Reveal.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_09_Grand_Open_Concept_Great_Room_and_Waterfall_Kitchen.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_10_Monumental_Cove_Lit_Stone_Fireplace_and_Sunken_Lounge.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_11_Chefs_Waterfall_Island_Range_Wall_and_Backlit_Shelves.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_12_Kitchen_180_Waterfall_Island_and_View_Sink.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_13_Vaulted_Primary_Bedroom_Platform_and_HotTub_Deck_Vista.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_14_Primary_Spa_Bath_Floating_Vanity_and_WalkIn_Shower.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_15_Vaulted_Cedar_Screened_Porch_and_Panoramic_Deck.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_16_Private_West_Wing_ADU_Living_Lounge_and_Bedroom_Suite.png"
-  ],
-  "enhanced_standalone_money_shots": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_01_South_Front_Elevation_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_02_Southeast_Garage_MotorCourt_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_03_Southwest_ADU_and_Primary_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_04_North_Rear_Butterfly_Pavilion_and_Deck_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_05_Northwest_Deck_HotTub_and_ADU_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_06_Northeast_Screened_Porch_and_East_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_07_Front_Stacked_Stone_Pivot_Entry_Through_Vista.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_08_Entry_Portal_Sunken_Great_Room_and_Canyon_Reveal.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_09_Grand_Open_Concept_Great_Room_and_Waterfall_Kitchen.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_10_Monumental_Cove_Lit_Stone_Fireplace_and_Sunken_Lounge.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_11_Chefs_Waterfall_Island_Range_Wall_and_Backlit_Shelves.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_12_Kitchen_180_Waterfall_Island_and_View_Sink.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_13_Vaulted_Primary_Bedroom_Platform_and_HotTub_Deck_Vista.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_14_Primary_Spa_Bath_Floating_Vanity_and_WalkIn_Shower.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_15_Vaulted_Cedar_Screened_Porch_and_Panoramic_Deck.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_16_Private_West_Wing_ADU_Living_Lounge_and_Bedroom_Suite.png"
-  ],
-  "floorplans": [
-   {
-    "level": "Level 1",
-    "living_sqft": 2882,
-    "lower_level_sqft": 326,
-    "garage_sqft": 968,
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "Shadow Creek",
+  "slug": "shadow_creek",
+  "plan_code": "BH-SHC-3208",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Shadow Creek\\Shadow Creek.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Shadow Creek\\Shadow Creek - Marketing Test.rvt",
+  "stories": 1,
+  "archetype": "Modern Butterfly-Pavilion Multi-Wing Hillside Barndominium w/ Private West-Wing 1-Bed Guest ADU (Living/Kitchenette/Bath), Sunken Vaulted Great Room w/ Cove-Lit Stone Fireplace, 180-Degree Soapstone Waterfall Kitchen, Primary Spa Suite w/ Cedar Sauna, Vaulted Screened Porch, 126-Foot Panoramic Wraparound Hot-Tub Deck, Walkout Lower Level & Angled 39'x25' 3-Car Garage",
+  "sqft_breakdown": {
+    "living_sqft_total": 3208,
+    "level1_living_sqft": 2882,
+    "level2_living_sqft": 0,
+    "lower_level_walkout_sqft": 326,
+    "net_interior_room_sum_sqft": 2464,
+    "garage_enclosed_sqft": 968,
+    "total_enclosed_sqft": 4176,
     "porch_and_deck_sqft": 2569,
-    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Floor_Plan_Level_1.png"
-   }
+    "covered_porch_sqft": 375,
+    "front_covered_entry_patio_sqft": 120,
+    "rear_vaulted_screened_porch_sqft": 255,
+    "rear_elevated_wraparound_deck_sqft": 2194,
+    "ground_footprint_under_roof_sqft": 4551,
+    "total_under_roof_sqft": 4551
+  },
+  "program_counts": {
+    "bedrooms": 4,
+    "bedrooms_note": "4 Bedrooms (16'x26' Vaulted Primary King Suite w/ Cedar Sauna Spa Bath + 12'x12' East Bed 2 + 12'x12' East Bed 3 / Office + Private West-Wing Guest ADU 12'x13' Bed 1 w/ Living & Kitchenette)",
+    "full_bathrooms": 3,
+    "half_bathrooms": 0,
+    "bathrooms_display": "3 Full Bathrooms (Primary Spa En-Suite w/ Dual Backlit Floating Vanities, Walk-In Rain Shower, Private Cedar Sauna & WC + East Full Bath 2 w/ Tub/Shower + West-Wing Guest ADU En-Suite Full Bath 1 w/ Walk-In Shower)",
+    "garage_bays": 3,
+    "garage_bays_note": "968 SF (39'-0\" x 25'-0\") Angled Southeast 3-Car Enclosed Garage w/ Frosted-Glass Skyline Flush Overhead Doors, 50A EV Chargers & Utility Sink",
+    "window_count": 40,
+    "door_count": 37,
+    "lighting_fixture_count": 226,
+    "casework_element_count": 75,
+    "plumbing_fixture_count": 21
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "148'-4\" x 69'-5\"",
+    "overall_footprint_with_eaves_note": "136'-9\" x 60'-5\" structural wall envelope across angled ADU & garage wings; 148'-4\" x 69'-5\" overall span including 126'x33' wraparound deck & roof overhangs",
+    "overall_width_ft": 148.32,
+    "overall_depth_ft": 69.43,
+    "ridge_height_display": "26'-1\"",
+    "ridge_height_ft": 26.07,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 10.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 22.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Hybrid Steel & Timber Framing + Matte-Charcoal Vertical Board-and-Batten Siding, Warm Stained Horizontal Cedar Pavilion Planks, Cool Slate-Grey Dry-Stack Ledgestone Entry Gable, Charcoal Standing-Seam Butterfly & Gable Metal Roofs & Steel-Post Wraparound Deck w/ Cable Railings",
+    "soaring_cedar_and_glass_butterfly_great_room_pavilion_with_sunken_lounge_pit": true,
+    "monumental_cove_lit_black_stone_fireplace_with_fluted_walnut_panels": true,
+    "chefs_180_degree_soapstone_waterfall_island_kitchen_with_backlit_floating_shelves": true,
+    "primary_king_suite_with_raised_platform_spa_bath_and_private_cedar_sauna": true,
+    "private_west_wing_guest_adu_casita_with_living_kitchenette_bedroom_and_bath": true,
+    "panoramic_126ft_elevated_wraparound_deck_with_recessed_hottub_and_screened_porch": true
+  },
+  "shopify_tags": [
+    "Single Story Main + Walkout Lower",
+    "Modern Butterfly Barndominium",
+    "Private Guest ADU",
+    "4 Bedrooms",
+    "3 Bathrooms",
+    "Angled 3-Car Garage",
+    "Sunken Great Room",
+    "Cedar Sauna",
+    "Screened Porch",
+    "Wraparound Hot Tub Deck",
+    "3000-3500 Sq Ft Living"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "3208",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "2882",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "326",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "2569",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "968",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "4551",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "4",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "3",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "148'-4\" x 69'-5\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "26'-1\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 9624.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-SHADOWCREEK-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "9624.00",
+        "sku": "BH-SHADOWCREEK-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "number": "310",
+      "name": "Vaulted Sunken Great Room w/ Monumental Cove-Lit Stone Fireplace & 180-Degree Soapstone Waterfall Island Chef's Kitchen",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 867.0,
+      "approx_clear_dims_ft": "39.0' x 29.0'"
+    },
+    {
+      "number": "319",
+      "name": "Walk-In Butler's Pantry & Coat Alcove w/ Custom Backlit Shelving",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 40.9,
+      "approx_clear_dims_ft": "7.3' x 6.5'"
+    },
+    {
+      "number": "314",
+      "name": "Mudroom & Laundry Suite w/ Washer/Dryer, Built-In Lockers & Bench",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 46.5,
+      "approx_clear_dims_ft": "8.0' x 6.0'"
+    },
+    {
+      "number": "307",
+      "name": "Vaulted Primary King Bedroom Suite w/ Raised Platform & 12-Foot Glass Sliders to Hot Tub Deck",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 305.8,
+      "approx_clear_dims_ft": "16.0' x 26.0'"
+    },
+    {
+      "number": "320",
+      "name": "Primary His-and-Hers Walk-In Closet w/ Custom Built-In Organizers",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 72.1,
+      "approx_clear_dims_ft": "11.0' x 9.0'"
+    },
+    {
+      "number": "317",
+      "name": "Primary Spa En-Suite Bathroom w/ Dual Backlit Floating Vanities, Glass Walk-In Rain Shower & Private WC",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 145.8,
+      "approx_clear_dims_ft": "13.0' x 12.0'"
+    },
+    {
+      "number": "316",
+      "name": "Primary En-Suite Private Cedar Sauna",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 24.2,
+      "approx_clear_dims_ft": "6.5' x 4.0'"
+    },
+    {
+      "number": "309",
+      "name": "East Wing Bedroom 3 / Dedicated Home Office w/ Closet 3 & Built-In File Niche",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 134.7,
+      "approx_clear_dims_ft": "12.0' x 12.0' + Closet"
+    },
+    {
+      "number": "312",
+      "name": "East Wing Full Bathroom 2 w/ Vanity Vestibule & Tub/Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 58.5,
+      "approx_clear_dims_ft": "6.0' x 9.5' + Vestibule"
+    },
+    {
+      "number": "308",
+      "name": "East Wing Bedroom 2 Suite w/ Walk-In Closet 2 & East Gallery Hall",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 257.0,
+      "approx_clear_dims_ft": "12.0' x 12.0' + 8'x4' Closet + Hall"
+    },
+    {
+      "number": "324",
+      "name": "Private West-Wing Guest ADU Living Lounge, Media Wall, Kitchenette & Breezeway Entry",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 295.9,
+      "approx_clear_dims_ft": "17.0' x 14.0' + Entry"
+    },
+    {
+      "number": "306",
+      "name": "Private West-Wing Guest ADU Bedroom 1 w/ Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 173.2,
+      "approx_clear_dims_ft": "12.0' x 13.0' + 6'x4' Closet"
+    },
+    {
+      "number": "318",
+      "name": "Private West-Wing Guest ADU En-Suite Full Bathroom 1 w/ Glass Walk-In Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1",
+      "area_sqft": 42.5,
+      "approx_clear_dims_ft": "5.0' x 8.5'"
+    },
+    {
+      "number": "001",
+      "name": "Walkout Lower-Level Recreation & Mechanical Room via Foyer Stair",
+      "zone_type": "conditioned_interior",
+      "level": "Walkout Lower Level",
+      "area_sqft": 325.8,
+      "approx_clear_dims_ft": "21.2' x 15.4'"
+    },
+    {
+      "number": "311",
+      "name": "Angled Southeast 3-Car Enclosed Garage w/ Frosted-Glass Overhead Doors, EV Chargers & Utility Sink",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1",
+      "area_sqft": 968.4,
+      "approx_clear_dims_ft": "39.0' x 25.0'"
+    },
+    {
+      "number": "330",
+      "name": "Vaulted Cedar Screened Outdoor Living Porch",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 254.8,
+      "approx_clear_dims_ft": "26.9' x 12.0'"
+    },
+    {
+      "number": "332",
+      "name": "Covered Front Slate-Stone Pivot Entry Patio",
+      "zone_type": "covered_porch",
+      "level": "Level 1",
+      "area_sqft": 120.0,
+      "approx_clear_dims_ft": "20.0' x 6.0'"
+    },
+    {
+      "number": "326",
+      "name": "Elevated Panoramic Wraparound Redwood/Trex Deck w/ Recessed Hot Tub Spa & Cable Railings",
+      "zone_type": "open_deck",
+      "level": "Level 1",
+      "area_sqft": 2193.8,
+      "approx_clear_dims_ft": "126.0' x 33.0'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Central Butterfly Social Pavilion: Covered Slate-Stone Pivot Entry Patio, 39'x29' (867 SF) Vaulted Sunken Great Room w/ Cove-Lit Black Stone Fireplace & 180-Degree Soapstone Waterfall Kitchen + Walk-In Pantry + Walkout Lower-Level Stair",
+    "West Primary Sanctuary & Private Guest ADU Wing: 16'x26' Vaulted Primary Bedroom Platform, 11'x9' Walk-In Closet, Spa En-Suite w/ Private Cedar Sauna + Private Angled ADU Suite (17'x14' Living/Media/Kitchenette, 12'x13' Bed 1 & En-Suite Bath 1)",
+    "East Bedroom & Angled 3-Car Garage Wing: 8'x6' Locker Mudroom & Laundry, 12'x12' Bed 3 / Office, Full Bath 2, 12'x12' Bed 2 Suite & 39'x25' (968 SF) Angled 3-Car Garage w/ Frosted-Glass Doors & EV Chargers",
+    "Panoramic North Outdoor Living Terrace: 255 SF Vaulted Cedar Screened Porch & 126'x33' (2,194 SF) Elevated Wraparound Deck w/ Recessed Hot Tub Spa & Dual Exterior Stairs"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_01_South_Front_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_02_Southeast_Garage_MotorCourt_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_03_Southwest_ADU_and_Primary_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_04_North_Rear_Butterfly_Pavilion_and_Deck_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_05_Northwest_Deck_HotTub_and_ADU_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_06_Northeast_Screened_Porch_and_East_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_07_Front_Stacked_Stone_Pivot_Entry_Through_Vista.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_08_Entry_Portal_Sunken_Great_Room_and_Canyon_Reveal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_09_Grand_Open_Concept_Great_Room_and_Waterfall_Kitchen.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_10_Monumental_Cove_Lit_Stone_Fireplace_and_Sunken_Lounge.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_11_Chefs_Waterfall_Island_Range_Wall_and_Backlit_Shelves.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_12_Kitchen_180_Waterfall_Island_and_View_Sink.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_13_Vaulted_Primary_Bedroom_Platform_and_HotTub_Deck_Vista.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_14_Primary_Spa_Bath_Floating_Vanity_and_WalkIn_Shower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_15_Vaulted_Cedar_Screened_Porch_and_Panoramic_Deck.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/bases/Shadow_Creek_Base_16_Private_West_Wing_ADU_Living_Lounge_and_Bedroom_Suite.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_01_South_Front_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_02_Southeast_Garage_MotorCourt_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_03_Southwest_ADU_and_Primary_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_04_North_Rear_Butterfly_Pavilion_and_Deck_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_05_Northwest_Deck_HotTub_and_ADU_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_06_Northeast_Screened_Porch_and_East_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_07_Front_Stacked_Stone_Pivot_Entry_Through_Vista.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_08_Entry_Portal_Sunken_Great_Room_and_Canyon_Reveal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_09_Grand_Open_Concept_Great_Room_and_Waterfall_Kitchen.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_10_Monumental_Cove_Lit_Stone_Fireplace_and_Sunken_Lounge.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_11_Chefs_Waterfall_Island_Range_Wall_and_Backlit_Shelves.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_12_Kitchen_180_Waterfall_Island_and_View_Sink.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_13_Vaulted_Primary_Bedroom_Platform_and_HotTub_Deck_Vista.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_14_Primary_Spa_Bath_Floating_Vanity_and_WalkIn_Shower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_15_Vaulted_Cedar_Screened_Porch_and_Panoramic_Deck.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Enhanced_16_Private_West_Wing_ADU_Living_Lounge_and_Bedroom_Suite.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 2882,
+        "lower_level_sqft": 326,
+        "garage_sqft": 968,
+        "porch_and_deck_sqft": 2569,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/shadow_creek/Shadow_Creek_Floor_Plan_Level_1.png"
+      }
+    ]
+  },
+  "filter_style": "contemporary",
+  "shopify_handle": "the-shadow-creek-barndominium-plan",
+  "variants": [
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440795254841"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440795287609"
+    }
   ]
- },
- "filter_style": "contemporary"
 }

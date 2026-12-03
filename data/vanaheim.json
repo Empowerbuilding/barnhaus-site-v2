@@ -268,7 +268,7 @@
     },
     {
       "number": "296",
-      "name": "Vaulted Bedroom Suite 3 \u2014 Custom Built-In Bunk Suite",
+      "name": "Vaulted Bedroom Suite 3 — Custom Built-In Bunk Suite",
       "zone_type": "conditioned_interior",
       "level": "Level 1.0",
       "area_sqft": 249.7,
@@ -390,5 +390,18 @@
       }
     ]
   },
-  "filter_style": "contemporary"
+  "filter_style": "contemporary",
+  "shopify_handle": "the-vanaheim-barndominium-plan",
+  "variants": [
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440811311161"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440811343929"
+    }
+  ]
 }

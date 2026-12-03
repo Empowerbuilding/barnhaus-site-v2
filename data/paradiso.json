@@ -1,463 +1,476 @@
 {
- "schema_version": "barnhaus.catalog_shopify_data.v1",
- "plan_name": "Paradiso",
- "slug": "paradiso",
- "plan_code": "BH-PAR-3371",
- "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Paradiso\\Paradiso.rvt",
- "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Paradiso\\Paradiso - Marketing Test.rvt",
- "stories": 1,
- "archetype": "Single-Story Texas Hill Country Modern Stucco & Cut-Limestone Estate w/ 15-Foot Limestone Entry Portico, West Clerestory Tower, Curved Double-Island Chef's Kitchen, Stepped-Ceiling Stone-Fireplace Great Room, 3 En-Suite Bedrooms + Dedicated Study + Rear Media Lounge, 3.5 Baths, Elevated Heavy-Timber Outdoor Kitchen Patio & Side-Entry 3-Car Garage w/ Dog Wash",
- "sqft_breakdown": {
-  "living_sqft_total": 3371,
-  "level1_living_sqft": 3371,
-  "level2_living_sqft": 0,
-  "net_interior_room_sum_sqft": 2962,
-  "garage_enclosed_sqft": 938,
-  "total_enclosed_sqft": 4309,
-  "porch_and_deck_sqft": 639,
-  "front_covered_porch_sqft": 60,
-  "rear_covered_outdoor_kitchen_porch_sqft": 579,
-  "covered_carport_sqft": 0,
-  "ground_footprint_under_roof_sqft": 4948,
-  "total_under_roof_sqft": 4948
- },
- "program_counts": {
-  "bedrooms": 3,
-  "bedrooms_note": "3 En-Suite Bedrooms + Dedicated 11'x10' Front Study + Dedicated 15'x17' Rear Media Lounge (15'x15' Primary Suite w/ Dual His & Hers Walk-In Closets & 13'x19' Spa Bath + 11'x14' En-Suite Bed 2 + 13'x12' En-Suite Bed 3 + 11'x10' Study + 15'x17' Media Room)",
-  "full_bathrooms": 3,
-  "half_bathrooms": 1,
-  "bathrooms_display": "3.5 Bathrooms (Primary Spa Bath w/ Split Vanities, Makeup Counter, Freestanding Tub, Walk-In Rain Shower & Private WC + Bed 2 En-Suite Full Bath + Bed 3 En-Suite Full Bath + Guest Powder Bath)",
-  "garage_bays": 3,
-  "garage_bays_note": "938 SF Gross / 829 SF Clear (23'x35') Side-Entry 3-Car Garage w/ Built-In Dog Wash & Grooming Station & Dual 120V RV Outlets",
-  "window_count": 37,
-  "door_count": 36,
-  "lighting_fixture_count": 251,
-  "casework_element_count": 103,
-  "plumbing_fixture_count": 25
- },
- "envelope_dimensions": {
-  "overall_footprint_display": "90'-3\" x 93'-0\"",
-  "overall_footprint_with_eaves_note": "90'-3\" x 93'-0\" structural wall & limestone masonry envelope (91'-8\" x 94'-7\" overall standing-seam hipped roof & rear patio stair envelope)",
-  "overall_width_ft": 90.27,
-  "overall_depth_ft": 93.0,
-  "ridge_height_display": "20'-0\"",
-  "ridge_height_ft": 20.04,
-  "levels": [
-   {
-    "id": 722610,
-    "name": "Level 1.0",
-    "elevation": 0.0
-   }
-  ]
- },
- "architectural_features": {
-  "structural_system": "Barnhaus Engineered Framing + Smooth Warm Light-Gray Architectural Stucco Upper Walls, Natural Cream-Buff Cut Texas Hill Country Limestone 4-ft Wainscot, 15-ft Entry Portico & West Clerestory Tower, Exposed Dark Espresso Heavy-Timber Rear Patio King-Post Truss & Matte Charcoal-Black Standing-Seam Hip Metal Roof",
-  "curved_double_island_chefs_kitchen_with_walk_in_pantry": true,
-  "stepped_ceiling_great_room_with_limestone_fireplace_and_illuminated_built_ins": true,
-  "private_primary_wing_with_dual_his_and_hers_walk_in_closets_and_spa_bath": true,
-  "three_all_ensuite_bedrooms_plus_dedicated_front_study_and_rear_media_lounge": true,
-  "side_entry_3_car_garage_with_dog_wash_grooming_station_and_mudroom_lockers": true,
-  "elevated_34x21_vaulted_timber_covered_rear_patio_with_outdoor_kitchen_and_firepit": true
- },
- "shopify_tags": [
-  "Single Story",
-  "Texas Hill Country",
-  "Modern Estate",
-  "Stucco and Limestone",
-  "3 Bedrooms",
-  "All En-Suite Bedrooms",
-  "Home Office",
-  "Media Room",
-  "3.5 Bathrooms",
-  "3 Car Garage",
-  "Side Entry Garage",
-  "Double Island Kitchen",
-  "Outdoor Kitchen",
-  "Dog Wash",
-  "3000+ Sq Ft Living"
- ],
- "shopify_metafields": [
-  {
-   "namespace": "barnhaus",
-   "key": "living_sqft",
-   "value": "3371",
-   "type": "number_integer"
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "Paradiso",
+  "slug": "paradiso",
+  "plan_code": "BH-PAR-3371",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Paradiso\\Paradiso.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Paradiso\\Paradiso - Marketing Test.rvt",
+  "stories": 1,
+  "archetype": "Single-Story Texas Hill Country Modern Stucco & Cut-Limestone Estate w/ 15-Foot Limestone Entry Portico, West Clerestory Tower, Curved Double-Island Chef's Kitchen, Stepped-Ceiling Stone-Fireplace Great Room, 3 En-Suite Bedrooms + Dedicated Study + Rear Media Lounge, 3.5 Baths, Elevated Heavy-Timber Outdoor Kitchen Patio & Side-Entry 3-Car Garage w/ Dog Wash",
+  "sqft_breakdown": {
+    "living_sqft_total": 3371,
+    "level1_living_sqft": 3371,
+    "level2_living_sqft": 0,
+    "net_interior_room_sum_sqft": 2962,
+    "garage_enclosed_sqft": 938,
+    "total_enclosed_sqft": 4309,
+    "porch_and_deck_sqft": 639,
+    "front_covered_porch_sqft": 60,
+    "rear_covered_outdoor_kitchen_porch_sqft": 579,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 4948,
+    "total_under_roof_sqft": 4948
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level1_living_sqft",
-   "value": "3371",
-   "type": "number_integer"
+  "program_counts": {
+    "bedrooms": 3,
+    "bedrooms_note": "3 En-Suite Bedrooms + Dedicated 11'x10' Front Study + Dedicated 15'x17' Rear Media Lounge (15'x15' Primary Suite w/ Dual His & Hers Walk-In Closets & 13'x19' Spa Bath + 11'x14' En-Suite Bed 2 + 13'x12' En-Suite Bed 3 + 11'x10' Study + 15'x17' Media Room)",
+    "full_bathrooms": 3,
+    "half_bathrooms": 1,
+    "bathrooms_display": "3.5 Bathrooms (Primary Spa Bath w/ Split Vanities, Makeup Counter, Freestanding Tub, Walk-In Rain Shower & Private WC + Bed 2 En-Suite Full Bath + Bed 3 En-Suite Full Bath + Guest Powder Bath)",
+    "garage_bays": 3,
+    "garage_bays_note": "938 SF Gross / 829 SF Clear (23'x35') Side-Entry 3-Car Garage w/ Built-In Dog Wash & Grooming Station & Dual 120V RV Outlets",
+    "window_count": 37,
+    "door_count": 36,
+    "lighting_fixture_count": 251,
+    "casework_element_count": 103,
+    "plumbing_fixture_count": 25
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level2_living_sqft",
-   "value": "0",
-   "type": "number_integer"
+  "envelope_dimensions": {
+    "overall_footprint_display": "90'-3\" x 93'-0\"",
+    "overall_footprint_with_eaves_note": "90'-3\" x 93'-0\" structural wall & limestone masonry envelope (91'-8\" x 94'-7\" overall standing-seam hipped roof & rear patio stair envelope)",
+    "overall_width_ft": 90.27,
+    "overall_depth_ft": 93.0,
+    "ridge_height_display": "20'-0\"",
+    "ridge_height_ft": 20.04,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "porch_carport_sqft",
-   "value": "639",
-   "type": "number_integer"
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Framing + Smooth Warm Light-Gray Architectural Stucco Upper Walls, Natural Cream-Buff Cut Texas Hill Country Limestone 4-ft Wainscot, 15-ft Entry Portico & West Clerestory Tower, Exposed Dark Espresso Heavy-Timber Rear Patio King-Post Truss & Matte Charcoal-Black Standing-Seam Hip Metal Roof",
+    "curved_double_island_chefs_kitchen_with_walk_in_pantry": true,
+    "stepped_ceiling_great_room_with_limestone_fireplace_and_illuminated_built_ins": true,
+    "private_primary_wing_with_dual_his_and_hers_walk_in_closets_and_spa_bath": true,
+    "three_all_ensuite_bedrooms_plus_dedicated_front_study_and_rear_media_lounge": true,
+    "side_entry_3_car_garage_with_dog_wash_grooming_station_and_mudroom_lockers": true,
+    "elevated_34x21_vaulted_timber_covered_rear_patio_with_outdoor_kitchen_and_firepit": true
   },
-  {
-   "namespace": "barnhaus",
-   "key": "garage_sqft",
-   "value": "938",
-   "type": "number_integer"
+  "shopify_tags": [
+    "Single Story",
+    "Texas Hill Country",
+    "Modern Estate",
+    "Stucco and Limestone",
+    "3 Bedrooms",
+    "All En-Suite Bedrooms",
+    "Home Office",
+    "Media Room",
+    "3.5 Bathrooms",
+    "3 Car Garage",
+    "Side Entry Garage",
+    "Double Island Kitchen",
+    "Outdoor Kitchen",
+    "Dog Wash",
+    "3000+ Sq Ft Living"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "3371",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "3371",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "0",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "639",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "938",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "4948",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "3",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "3.5",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "90'-3\" x 93'-0\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "20'-0\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 10113.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-PARADISO-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "10113.00",
+        "sku": "BH-PARADISO-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "total_under_roof_sqft",
-   "value": "4948",
-   "type": "number_integer"
+  "room_schedule": [
+    {
+      "number": "280",
+      "name": "12-Foot Double-Glass Entry Foyer",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 73.7,
+      "approx_clear_dims_ft": "11.1' x 6.6'"
+    },
+    {
+      "number": "278",
+      "name": "Dedicated Front Home Office / Study w/ Double Doors",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 110.8,
+      "approx_clear_dims_ft": "10.9' x 10.2'"
+    },
+    {
+      "number": "281",
+      "name": "Open-Concept Living Room (Stepped 11'-8\" Ceiling & Stone Fireplace), Curved Double-Island Chef's Kitchen & Dining Room",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 936.0,
+      "approx_clear_dims_ft": "33.7' x 36.3'"
+    },
+    {
+      "number": "284",
+      "name": "Dedicated Rear Media & Theater Lounge w/ Patio Access",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 260.8,
+      "approx_clear_dims_ft": "15.0' x 17.4'"
+    },
+    {
+      "number": "283",
+      "name": "East Media & Guest Suite Gallery Hall",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 58.1,
+      "approx_clear_dims_ft": "14.8' x 3.9'"
+    },
+    {
+      "number": "288",
+      "name": "Guest Powder Bathroom (1/2 Bath)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 32.2,
+      "approx_clear_dims_ft": "5.1' x 6.3'"
+    },
+    {
+      "number": "285",
+      "name": "Walk-In Chef's Pantry w/ Custom Shelving",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 84.7,
+      "approx_clear_dims_ft": "9.3' x 12.2'"
+    },
+    {
+      "number": "286",
+      "name": "Mudroom Gallery w/ Built-In Lockers, Tall Storage & Buffet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 98.8,
+      "approx_clear_dims_ft": "5.3' x 18.9'"
+    },
+    {
+      "number": "296",
+      "name": "Garage Entry Vestibule & Mud Hall",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 43.3,
+      "approx_clear_dims_ft": "4.7' x 9.2'"
+    },
+    {
+      "number": "291",
+      "name": "Utility & Laundry Room w/ Sink & Built-In Cabinetry",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 73.3,
+      "approx_clear_dims_ft": "8.7' x 9.2'"
+    },
+    {
+      "number": "300",
+      "name": "East Hall Linen Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 5.3,
+      "approx_clear_dims_ft": "3.3' x 1.6'"
+    },
+    {
+      "number": "282",
+      "name": "Private Primary Suite Entry Vestibule",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 33.4,
+      "approx_clear_dims_ft": "4.0' x 8.4'"
+    },
+    {
+      "number": "272",
+      "name": "Primary King Bedroom Suite w/ Stepped 10'-10\" Ceiling",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 236.1,
+      "approx_clear_dims_ft": "15.3' x 15.5'"
+    },
+    {
+      "number": "292",
+      "name": "Primary En-Suite Spa Bathroom (Split Vanities, Makeup Counter, Freestanding Tub & Frameless Walk-In Shower w/ Bench)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 196.4,
+      "approx_clear_dims_ft": "13.5' x 18.8'"
+    },
+    {
+      "number": "293",
+      "name": "Primary Bath Private Water Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 20.4,
+      "approx_clear_dims_ft": "3.6' x 5.6'"
+    },
+    {
+      "number": "295",
+      "name": "Primary Bath Linen Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 4.7,
+      "approx_clear_dims_ft": "1.7' x 2.8'"
+    },
+    {
+      "number": "274",
+      "name": "Primary His Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 81.0,
+      "approx_clear_dims_ft": "13.5' x 6.0'"
+    },
+    {
+      "number": "273",
+      "name": "Primary Hers Boutique Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 128.2,
+      "approx_clear_dims_ft": "10.9' x 12.3'"
+    },
+    {
+      "number": "279",
+      "name": "Primary Closet Built-In Storage Alcove",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 4.8,
+      "approx_clear_dims_ft": "1.8' x 2.7'"
+    },
+    {
+      "number": "277",
+      "name": "Front En-Suite Bedroom 2",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 147.7,
+      "approx_clear_dims_ft": "10.8' x 13.7'"
+    },
+    {
+      "number": "276",
+      "name": "Bedroom 2 Walk-In Closet (WIC 2)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 20.5,
+      "approx_clear_dims_ft": "4.4' x 4.7'"
+    },
+    {
+      "number": "289",
+      "name": "En-Suite Full Bathroom 2 (Vanity & WC)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 48.4,
+      "approx_clear_dims_ft": "9.2' x 5.4'"
+    },
+    {
+      "number": "290",
+      "name": "Bathroom 2 Walk-In Tile Shower w/ Bench",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 20.8,
+      "approx_clear_dims_ft": "4.3' x 4.8'"
+    },
+    {
+      "number": "271",
+      "name": "East En-Suite Bedroom 3",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 156.4,
+      "approx_clear_dims_ft": "12.8' x 12.2'"
+    },
+    {
+      "number": "275",
+      "name": "Bedroom 3 Walk-In Closet (WIC 3)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 28.9,
+      "approx_clear_dims_ft": "4.6' x 6.3'"
+    },
+    {
+      "number": "287",
+      "name": "En-Suite Full Bathroom 3 (Vanity & WC)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 35.2,
+      "approx_clear_dims_ft": "7.9' x 6.3'"
+    },
+    {
+      "number": "301",
+      "name": "Bathroom 3 Walk-In Tile Shower w/ Bench",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 22.3,
+      "approx_clear_dims_ft": "4.0' x 5.8'"
+    },
+    {
+      "number": "297",
+      "name": "Side-Entry 3-Car Garage w/ Dog Wash & Grooming Station & Dual RV Outlets",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1.0",
+      "area_sqft": 829.4,
+      "approx_clear_dims_ft": "23.4' x 35.3'"
+    },
+    {
+      "number": "299",
+      "name": "15-Foot Cut-Limestone Front Entry Portico Porch",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 60.0,
+      "approx_clear_dims_ft": "8.9' x 5.5'"
+    },
+    {
+      "number": "298",
+      "name": "Elevated Vaulted Heavy-Timber Covered Rear Patio, Built-In Outdoor Kitchen, Circular Firepit & Garden Steps",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 579.0,
+      "approx_clear_dims_ft": "34.3' x 20.9'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Central Gathering Core: 12' Double-Glass Foyer, 11'x10' Front Study, 20'x24' Stepped-Ceiling Stone-Fireplace Living Room, 18'x20' Curved Double-Island Chef's Kitchen, 15'x12' Dining & 9'x12' Walk-In Pantry",
+    "Private West Primary Retreat Wing: 15'x15' Primary Suite w/ Stepped 10'-10\" Ceiling, Dual Walk-In Closets (13'x6' His + 11'x12' Hers) & 13'x19' Spa Bath (Split Vanities, Makeup Counter, Soaking Tub & Rain Shower)",
+    "East Guest, Media & Mudroom Wing: 15'x17' Rear Media Lounge, 11'x14' En-Suite Bed 2, 13'x12' En-Suite Bed 3, Guest Powder Bath, 5'x19' Locker Mudroom & 9'x9' Laundry/Utility",
+    "Side-Entry Garage & Elevated Outdoor Living: 23'x35' (938 SF) 3-Car Garage w/ Dog Wash & Grooming + 15' Front Limestone Portico + 34'x21' (579 SF) Heavy-Timber Covered Rear Patio w/ Outdoor Kitchen & Firepit"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_01_Exterior_SouthWest_MotorCourt_Limestone_Tower_and_3Car_Garage_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_02_Exterior_South_Front_Limestone_Portico_and_Tower_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_03_Exterior_SouthEast_Garage_Wing_and_Stone_Alcove_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_04_Exterior_East_Stucco_and_Limestone_Bedroom_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_05_Exterior_NorthWest_Rear_Timber_Truss_Patio_and_Primary_Wing_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_06_Exterior_North_Rear_Timber_Gable_Patio_and_Outdoor_Kitchen_Overlook_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_07_Front_Limestone_Portico_Tower_and_Double_Glass_Entry_Approach.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_08_Vaulted_Foyer_and_Craftsman_Cased_Opening_to_Great_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_09_Stepped_Vault_Living_Room_Stone_Fireplace_and_Built_Ins.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_10_Curved_Double_Island_Chefs_Kitchen_Panorama.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_11_Chefs_Kitchen_Curved_Bar_Island_and_Rangetop_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_12_Formal_Dining_and_Rear_Patio_Multi_Slide_Glass_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_13_Primary_King_Bedroom_Suite_Retreat.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_14_Primary_Spa_Bath_Freestanding_Tub_and_Walk_In_Shower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_15_Primary_Spa_Bath_Custom_Vanities_and_Dressing_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_16_Elevated_Rear_Timber_Patio_Outdoor_Kitchen_and_Firepit.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_01_Exterior_SouthWest_MotorCourt_Limestone_Tower_and_3Car_Garage_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_02_Exterior_South_Front_Limestone_Portico_and_Tower_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_03_Exterior_SouthEast_Garage_Wing_and_Stone_Alcove_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_04_Exterior_East_Stucco_and_Limestone_Bedroom_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_05_Exterior_NorthWest_Rear_Timber_Truss_Patio_and_Primary_Wing_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_06_Exterior_North_Rear_Timber_Gable_Patio_and_Outdoor_Kitchen_Overlook_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_07_Front_Limestone_Portico_Tower_and_Double_Glass_Entry_Approach.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_08_Vaulted_Foyer_and_Craftsman_Cased_Opening_to_Great_Room.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_09_Stepped_Vault_Living_Room_Stone_Fireplace_and_Built_Ins.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_10_Curved_Double_Island_Chefs_Kitchen_Panorama.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_11_Chefs_Kitchen_Curved_Bar_Island_and_Rangetop_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_12_Formal_Dining_and_Rear_Patio_Multi_Slide_Glass_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_13_Primary_King_Bedroom_Suite_Retreat.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_14_Primary_Spa_Bath_Freestanding_Tub_and_Walk_In_Shower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_15_Primary_Spa_Bath_Custom_Vanities_and_Dressing_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_16_Elevated_Rear_Timber_Patio_Outdoor_Kitchen_and_Firepit.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 3371,
+        "garage_sqft": 938,
+        "porch_sqft": 639,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Floor_Plan_Level_1.png"
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "bedrooms",
-   "value": "3",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "bathrooms",
-   "value": "3.5",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "footprint",
-   "value": "90'-3\" x 93'-0\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "ridge_height",
-   "value": "20'-0\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "hero_video_reel_url",
-   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_FullHouse_Marketing_Enscape_v1.mp4",
-   "type": "url"
-  }
- ],
- "pricing_inputs": {
-  "study_set_pdf_usd": 2500.0,
-  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-  "full_engineered_steel_cd_total_usd": 10113.0,
+  "filter_style": "hill_country",
+  "shopify_handle": "the-paradiso-barndominium-plan",
   "variants": [
-   {
-    "option1": "Architectural Study Set (PDF)",
-    "price": "2500.00",
-    "sku": "BH-PARADISO-STUDY-V1",
-    "requires_shipping": false
-   },
-   {
-    "option1": "Full Engineered Steel CD Package",
-    "price": "10113.00",
-    "sku": "BH-PARADISO-FULLCD-V1",
-    "requires_shipping": false
-   }
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440792731705"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440792764473"
+    }
   ]
- },
- "room_schedule": [
-  {
-   "number": "280",
-   "name": "12-Foot Double-Glass Entry Foyer",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 73.7,
-   "approx_clear_dims_ft": "11.1' x 6.6'"
-  },
-  {
-   "number": "278",
-   "name": "Dedicated Front Home Office / Study w/ Double Doors",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 110.8,
-   "approx_clear_dims_ft": "10.9' x 10.2'"
-  },
-  {
-   "number": "281",
-   "name": "Open-Concept Living Room (Stepped 11'-8\" Ceiling & Stone Fireplace), Curved Double-Island Chef's Kitchen & Dining Room",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 936.0,
-   "approx_clear_dims_ft": "33.7' x 36.3'"
-  },
-  {
-   "number": "284",
-   "name": "Dedicated Rear Media & Theater Lounge w/ Patio Access",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 260.8,
-   "approx_clear_dims_ft": "15.0' x 17.4'"
-  },
-  {
-   "number": "283",
-   "name": "East Media & Guest Suite Gallery Hall",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 58.1,
-   "approx_clear_dims_ft": "14.8' x 3.9'"
-  },
-  {
-   "number": "288",
-   "name": "Guest Powder Bathroom (1/2 Bath)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 32.2,
-   "approx_clear_dims_ft": "5.1' x 6.3'"
-  },
-  {
-   "number": "285",
-   "name": "Walk-In Chef's Pantry w/ Custom Shelving",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 84.7,
-   "approx_clear_dims_ft": "9.3' x 12.2'"
-  },
-  {
-   "number": "286",
-   "name": "Mudroom Gallery w/ Built-In Lockers, Tall Storage & Buffet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 98.8,
-   "approx_clear_dims_ft": "5.3' x 18.9'"
-  },
-  {
-   "number": "296",
-   "name": "Garage Entry Vestibule & Mud Hall",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 43.3,
-   "approx_clear_dims_ft": "4.7' x 9.2'"
-  },
-  {
-   "number": "291",
-   "name": "Utility & Laundry Room w/ Sink & Built-In Cabinetry",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 73.3,
-   "approx_clear_dims_ft": "8.7' x 9.2'"
-  },
-  {
-   "number": "300",
-   "name": "East Hall Linen Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 5.3,
-   "approx_clear_dims_ft": "3.3' x 1.6'"
-  },
-  {
-   "number": "282",
-   "name": "Private Primary Suite Entry Vestibule",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 33.4,
-   "approx_clear_dims_ft": "4.0' x 8.4'"
-  },
-  {
-   "number": "272",
-   "name": "Primary King Bedroom Suite w/ Stepped 10'-10\" Ceiling",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 236.1,
-   "approx_clear_dims_ft": "15.3' x 15.5'"
-  },
-  {
-   "number": "292",
-   "name": "Primary En-Suite Spa Bathroom (Split Vanities, Makeup Counter, Freestanding Tub & Frameless Walk-In Shower w/ Bench)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 196.4,
-   "approx_clear_dims_ft": "13.5' x 18.8'"
-  },
-  {
-   "number": "293",
-   "name": "Primary Bath Private Water Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 20.4,
-   "approx_clear_dims_ft": "3.6' x 5.6'"
-  },
-  {
-   "number": "295",
-   "name": "Primary Bath Linen Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 4.7,
-   "approx_clear_dims_ft": "1.7' x 2.8'"
-  },
-  {
-   "number": "274",
-   "name": "Primary His Walk-In Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 81.0,
-   "approx_clear_dims_ft": "13.5' x 6.0'"
-  },
-  {
-   "number": "273",
-   "name": "Primary Hers Boutique Walk-In Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 128.2,
-   "approx_clear_dims_ft": "10.9' x 12.3'"
-  },
-  {
-   "number": "279",
-   "name": "Primary Closet Built-In Storage Alcove",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 4.8,
-   "approx_clear_dims_ft": "1.8' x 2.7'"
-  },
-  {
-   "number": "277",
-   "name": "Front En-Suite Bedroom 2",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 147.7,
-   "approx_clear_dims_ft": "10.8' x 13.7'"
-  },
-  {
-   "number": "276",
-   "name": "Bedroom 2 Walk-In Closet (WIC 2)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 20.5,
-   "approx_clear_dims_ft": "4.4' x 4.7'"
-  },
-  {
-   "number": "289",
-   "name": "En-Suite Full Bathroom 2 (Vanity & WC)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 48.4,
-   "approx_clear_dims_ft": "9.2' x 5.4'"
-  },
-  {
-   "number": "290",
-   "name": "Bathroom 2 Walk-In Tile Shower w/ Bench",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 20.8,
-   "approx_clear_dims_ft": "4.3' x 4.8'"
-  },
-  {
-   "number": "271",
-   "name": "East En-Suite Bedroom 3",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 156.4,
-   "approx_clear_dims_ft": "12.8' x 12.2'"
-  },
-  {
-   "number": "275",
-   "name": "Bedroom 3 Walk-In Closet (WIC 3)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 28.9,
-   "approx_clear_dims_ft": "4.6' x 6.3'"
-  },
-  {
-   "number": "287",
-   "name": "En-Suite Full Bathroom 3 (Vanity & WC)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 35.2,
-   "approx_clear_dims_ft": "7.9' x 6.3'"
-  },
-  {
-   "number": "301",
-   "name": "Bathroom 3 Walk-In Tile Shower w/ Bench",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 22.3,
-   "approx_clear_dims_ft": "4.0' x 5.8'"
-  },
-  {
-   "number": "297",
-   "name": "Side-Entry 3-Car Garage w/ Dog Wash & Grooming Station & Dual RV Outlets",
-   "zone_type": "enclosed_garage",
-   "level": "Level 1.0",
-   "area_sqft": 829.4,
-   "approx_clear_dims_ft": "23.4' x 35.3'"
-  },
-  {
-   "number": "299",
-   "name": "15-Foot Cut-Limestone Front Entry Portico Porch",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 60.0,
-   "approx_clear_dims_ft": "8.9' x 5.5'"
-  },
-  {
-   "number": "298",
-   "name": "Elevated Vaulted Heavy-Timber Covered Rear Patio, Built-In Outdoor Kitchen, Circular Firepit & Garden Steps",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 579.0,
-   "approx_clear_dims_ft": "34.3' x 20.9'"
-  }
- ],
- "plan_zone_labels": [
-  "Central Gathering Core: 12' Double-Glass Foyer, 11'x10' Front Study, 20'x24' Stepped-Ceiling Stone-Fireplace Living Room, 18'x20' Curved Double-Island Chef's Kitchen, 15'x12' Dining & 9'x12' Walk-In Pantry",
-  "Private West Primary Retreat Wing: 15'x15' Primary Suite w/ Stepped 10'-10\" Ceiling, Dual Walk-In Closets (13'x6' His + 11'x12' Hers) & 13'x19' Spa Bath (Split Vanities, Makeup Counter, Soaking Tub & Rain Shower)",
-  "East Guest, Media & Mudroom Wing: 15'x17' Rear Media Lounge, 11'x14' En-Suite Bed 2, 13'x12' En-Suite Bed 3, Guest Powder Bath, 5'x19' Locker Mudroom & 9'x9' Laundry/Utility",
-  "Side-Entry Garage & Elevated Outdoor Living: 23'x35' (938 SF) 3-Car Garage w/ Dog Wash & Grooming + 15' Front Limestone Portico + 34'x21' (579 SF) Heavy-Timber Covered Rear Patio w/ Outdoor Kitchen & Firepit"
- ],
- "media_assets": {
-  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_FullHouse_Marketing_Enscape_v1.mp4",
-  "raw_walkthrough_money_shots_v1_wide": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_01_Exterior_SouthWest_MotorCourt_Limestone_Tower_and_3Car_Garage_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_02_Exterior_South_Front_Limestone_Portico_and_Tower_Elevation_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_03_Exterior_SouthEast_Garage_Wing_and_Stone_Alcove_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_04_Exterior_East_Stucco_and_Limestone_Bedroom_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_05_Exterior_NorthWest_Rear_Timber_Truss_Patio_and_Primary_Wing_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_06_Exterior_North_Rear_Timber_Gable_Patio_and_Outdoor_Kitchen_Overlook_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_07_Front_Limestone_Portico_Tower_and_Double_Glass_Entry_Approach.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_08_Vaulted_Foyer_and_Craftsman_Cased_Opening_to_Great_Room.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_09_Stepped_Vault_Living_Room_Stone_Fireplace_and_Built_Ins.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_10_Curved_Double_Island_Chefs_Kitchen_Panorama.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_11_Chefs_Kitchen_Curved_Bar_Island_and_Rangetop_Wall.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_12_Formal_Dining_and_Rear_Patio_Multi_Slide_Glass_Wall.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_13_Primary_King_Bedroom_Suite_Retreat.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_14_Primary_Spa_Bath_Freestanding_Tub_and_Walk_In_Shower.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_15_Primary_Spa_Bath_Custom_Vanities_and_Dressing_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/bases/Paradiso_Base_16_Elevated_Rear_Timber_Patio_Outdoor_Kitchen_and_Firepit.png"
-  ],
-  "enhanced_standalone_money_shots": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_01_Exterior_SouthWest_MotorCourt_Limestone_Tower_and_3Car_Garage_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_02_Exterior_South_Front_Limestone_Portico_and_Tower_Elevation_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_03_Exterior_SouthEast_Garage_Wing_and_Stone_Alcove_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_04_Exterior_East_Stucco_and_Limestone_Bedroom_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_05_Exterior_NorthWest_Rear_Timber_Truss_Patio_and_Primary_Wing_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_06_Exterior_North_Rear_Timber_Gable_Patio_and_Outdoor_Kitchen_Overlook_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_07_Front_Limestone_Portico_Tower_and_Double_Glass_Entry_Approach.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_08_Vaulted_Foyer_and_Craftsman_Cased_Opening_to_Great_Room.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_09_Stepped_Vault_Living_Room_Stone_Fireplace_and_Built_Ins.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_10_Curved_Double_Island_Chefs_Kitchen_Panorama.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_11_Chefs_Kitchen_Curved_Bar_Island_and_Rangetop_Wall.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_12_Formal_Dining_and_Rear_Patio_Multi_Slide_Glass_Wall.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_13_Primary_King_Bedroom_Suite_Retreat.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_14_Primary_Spa_Bath_Freestanding_Tub_and_Walk_In_Shower.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_15_Primary_Spa_Bath_Custom_Vanities_and_Dressing_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Enhanced_16_Elevated_Rear_Timber_Patio_Outdoor_Kitchen_and_Firepit.png"
-  ],
-  "floorplans": [
-   {
-    "level": "Level 1",
-    "living_sqft": 3371,
-    "garage_sqft": 938,
-    "porch_sqft": 639,
-    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_Floor_Plan_Level_1.png"
-   }
-  ]
- },
- "filter_style": "hill_country"
 }

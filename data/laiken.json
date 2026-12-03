@@ -1,350 +1,363 @@
 {
- "schema_version": "barnhaus.catalog_shopify_data.v1",
- "plan_name": "Laiken",
- "slug": "laiken",
- "plan_code": "BH-LKN-3226",
- "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Laiken\\Laiken.rvt",
- "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Laiken\\Laiken - Marketing Test.rvt",
- "stories": 1,
- "archetype": "Single-Story Modern Luxury Barnhaus Vaulted Glass Pavilion & Collector Garage Estate w/ 26' Gable Curtain-Wall Great Room, Two-Sided Fireplace, 13.5' Stone Waterfall Kitchen Island, Private Home Office, Dual Laundry Suites, 3 En-Suite Bedrooms / 4 Full Baths & 44'x39' Twin-Glass Collector Garage",
- "sqft_breakdown": {
-  "living_sqft_total": 3226,
-  "level1_living_sqft": 3226,
-  "level2_living_sqft": 0,
-  "net_interior_room_sum_sqft": 2968,
-  "garage_enclosed_sqft": 1612,
-  "total_enclosed_sqft": 4838,
-  "porch_and_deck_sqft": 850,
-  "front_covered_porch_sqft": 274,
-  "rear_covered_outdoor_kitchen_porch_sqft": 576,
-  "covered_carport_sqft": 0,
-  "ground_footprint_under_roof_sqft": 5688,
-  "total_under_roof_sqft": 5688
- },
- "program_counts": {
-  "bedrooms": 3,
-  "bedrooms_note": "Split 3 En-Suite Bedrooms + Dedicated 10'x12' Private Home Office w/ Exterior French Doors (22'x17' Vaulted Master Suite + 15'x12' En-Suite Bedroom 2 + 12'x17' En-Suite Bedroom 3)",
-  "full_bathrooms": 4,
-  "half_bathrooms": 0,
-  "bathrooms_display": "4 Full Bathrooms (Master Spa Bath w/ Freestanding Tub, Dark Marble Rain Shower & Private WC + En-Suite Bath 2 + En-Suite Bath 3 + Full Guest/Office Bath 1)",
-  "garage_bays": 2,
-  "garage_bays_note": "1,612 SF Gross / 1,546 SF Clear (44'x39') Collector Garage & Workshop w/ Twin 16'Wx8'H Black-Framed Full-View Multi-Pane Glass Overhead Doors",
-  "window_count": 41,
-  "door_count": 37,
-  "lighting_fixture_count": 222,
-  "casework_element_count": 98,
-  "plumbing_fixture_count": 21
- },
- "envelope_dimensions": {
-  "overall_footprint_display": "122'-8\" x 54'-6\"",
-  "overall_footprint_with_eaves_note": "122'-8\" x 54'-6\" structural wall and steel patio column envelope (128'-4\" x 60'-2\" overall standing-seam roof overhang envelope)",
-  "overall_width_ft": 122.67,
-  "overall_depth_ft": 54.5,
-  "ridge_height_display": "26'-0\"",
-  "ridge_height_ft": 26.01,
-  "levels": [
-   {
-    "id": 722610,
-    "name": "Level 1.0",
-    "elevation": 0.0
-   }
-  ]
- },
- "architectural_features": {
-  "structural_system": "Barnhaus Engineered Structural Steel & PBR Framing + Matte Dark Charcoal Vertical Ribbed Metal Siding, Matte Charcoal Standing-Seam Roofs, Floor-to-Ceiling Black Curtain-Wall Glazing & W10x49 Steel Patio Pavilion",
-  "vaulted_26ft_central_glass_gable_pavilion_40x27_open_great_room": true,
-  "two_sided_see_through_fireplace_with_stacked_wood_walnut_built_ins": true,
-  "chefs_kitchen_13_5ft_veined_stone_waterfall_island_and_walk_in_pantry": true,
-  "private_east_owners_wing_with_spa_bath_illuminated_closet_office_and_second_laundry": true,
-  "dual_west_wing_en_suite_bedrooms_plus_12x29_mudroom_laundry_corridor": true,
-  "massive_44x39_collector_garage_with_twin_16ft_full_view_glass_doors": true
- },
- "shopify_tags": [
-  "Modern Barnhaus Pavilion",
-  "Single Story",
-  "One Story",
-  "Collector Garage",
-  "Shop House",
-  "Glass Garage Doors",
-  "3 Bedrooms",
-  "Home Office",
-  "4 Bathrooms",
-  "Dual Laundry",
-  "Two-Sided Fireplace",
-  "Waterfall Island",
-  "Black Metal Siding",
-  "3000-3500 Sq Ft Living",
-  "5500+ Sq Ft Under Roof"
- ],
- "shopify_metafields": [
-  {
-   "namespace": "barnhaus",
-   "key": "living_sqft",
-   "value": "3226",
-   "type": "number_integer"
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "Laiken",
+  "slug": "laiken",
+  "plan_code": "BH-LKN-3226",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Laiken\\Laiken.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Laiken\\Laiken - Marketing Test.rvt",
+  "stories": 1,
+  "archetype": "Single-Story Modern Luxury Barnhaus Vaulted Glass Pavilion & Collector Garage Estate w/ 26' Gable Curtain-Wall Great Room, Two-Sided Fireplace, 13.5' Stone Waterfall Kitchen Island, Private Home Office, Dual Laundry Suites, 3 En-Suite Bedrooms / 4 Full Baths & 44'x39' Twin-Glass Collector Garage",
+  "sqft_breakdown": {
+    "living_sqft_total": 3226,
+    "level1_living_sqft": 3226,
+    "level2_living_sqft": 0,
+    "net_interior_room_sum_sqft": 2968,
+    "garage_enclosed_sqft": 1612,
+    "total_enclosed_sqft": 4838,
+    "porch_and_deck_sqft": 850,
+    "front_covered_porch_sqft": 274,
+    "rear_covered_outdoor_kitchen_porch_sqft": 576,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 5688,
+    "total_under_roof_sqft": 5688
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level1_living_sqft",
-   "value": "3226",
-   "type": "number_integer"
+  "program_counts": {
+    "bedrooms": 3,
+    "bedrooms_note": "Split 3 En-Suite Bedrooms + Dedicated 10'x12' Private Home Office w/ Exterior French Doors (22'x17' Vaulted Master Suite + 15'x12' En-Suite Bedroom 2 + 12'x17' En-Suite Bedroom 3)",
+    "full_bathrooms": 4,
+    "half_bathrooms": 0,
+    "bathrooms_display": "4 Full Bathrooms (Master Spa Bath w/ Freestanding Tub, Dark Marble Rain Shower & Private WC + En-Suite Bath 2 + En-Suite Bath 3 + Full Guest/Office Bath 1)",
+    "garage_bays": 2,
+    "garage_bays_note": "1,612 SF Gross / 1,546 SF Clear (44'x39') Collector Garage & Workshop w/ Twin 16'Wx8'H Black-Framed Full-View Multi-Pane Glass Overhead Doors",
+    "window_count": 41,
+    "door_count": 37,
+    "lighting_fixture_count": 222,
+    "casework_element_count": 98,
+    "plumbing_fixture_count": 21
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level2_living_sqft",
-   "value": "0",
-   "type": "number_integer"
+  "envelope_dimensions": {
+    "overall_footprint_display": "122'-8\" x 54'-6\"",
+    "overall_footprint_with_eaves_note": "122'-8\" x 54'-6\" structural wall and steel patio column envelope (128'-4\" x 60'-2\" overall standing-seam roof overhang envelope)",
+    "overall_width_ft": 122.67,
+    "overall_depth_ft": 54.5,
+    "ridge_height_display": "26'-0\"",
+    "ridge_height_ft": 26.01,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "porch_carport_sqft",
-   "value": "850",
-   "type": "number_integer"
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Structural Steel & PBR Framing + Matte Dark Charcoal Vertical Ribbed Metal Siding, Matte Charcoal Standing-Seam Roofs, Floor-to-Ceiling Black Curtain-Wall Glazing & W10x49 Steel Patio Pavilion",
+    "vaulted_26ft_central_glass_gable_pavilion_40x27_open_great_room": true,
+    "two_sided_see_through_fireplace_with_stacked_wood_walnut_built_ins": true,
+    "chefs_kitchen_13_5ft_veined_stone_waterfall_island_and_walk_in_pantry": true,
+    "private_east_owners_wing_with_spa_bath_illuminated_closet_office_and_second_laundry": true,
+    "dual_west_wing_en_suite_bedrooms_plus_12x29_mudroom_laundry_corridor": true,
+    "massive_44x39_collector_garage_with_twin_16ft_full_view_glass_doors": true
   },
-  {
-   "namespace": "barnhaus",
-   "key": "garage_sqft",
-   "value": "1612",
-   "type": "number_integer"
+  "shopify_tags": [
+    "Modern Barnhaus Pavilion",
+    "Single Story",
+    "One Story",
+    "Collector Garage",
+    "Shop House",
+    "Glass Garage Doors",
+    "3 Bedrooms",
+    "Home Office",
+    "4 Bathrooms",
+    "Dual Laundry",
+    "Two-Sided Fireplace",
+    "Waterfall Island",
+    "Black Metal Siding",
+    "3000-3500 Sq Ft Living",
+    "5500+ Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "3226",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "3226",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "0",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "850",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "1612",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "5688",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "3",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "4",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "122'-8\" x 54'-6\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "26'-0\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 9678.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-LAIKEN-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "9678.00",
+        "sku": "BH-LAIKEN-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "total_under_roof_sqft",
-   "value": "5688",
-   "type": "number_integer"
+  "room_schedule": [
+    {
+      "number": "101",
+      "name": "Vaulted Great Room, Dining & Chef's Kitchen Pavilion (13.5' Waterfall Island & 2-Sided Fireplace)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 1091.0,
+      "approx_clear_dims_ft": "40.2' x 27.2'"
+    },
+    {
+      "number": "102",
+      "name": "Walk-In Pantry w/ Custom Walnut Shelving & Prep Counter",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 71.0,
+      "approx_clear_dims_ft": "7.1' x 10.1'"
+    },
+    {
+      "number": "103",
+      "name": "Mudroom Bench Lockers, Tall Storage & Main Laundry Suite #1",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 321.0,
+      "approx_clear_dims_ft": "12.3' x 28.8'"
+    },
+    {
+      "number": "104",
+      "name": "Vaulted Master Bedroom Retreat w/ Panoramic Glass Sliders",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 366.0,
+      "approx_clear_dims_ft": "22.1' x 16.6'"
+    },
+    {
+      "number": "105",
+      "name": "Master En-Suite Spa Bathroom (Freestanding Tub, Dark Marble Rain Shower, Dual Vanities & WC)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 145.0,
+      "approx_clear_dims_ft": "11.5' x 12.6'"
+    },
+    {
+      "number": "106",
+      "name": "Master Walk-In Wardrobe w/ Illuminated Custom Walnut Built-Ins",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 121.0,
+      "approx_clear_dims_ft": "12.0' x 10.1'"
+    },
+    {
+      "number": "107",
+      "name": "Private Home Office / Study w/ Independent Front-Porch French Doors",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 122.0,
+      "approx_clear_dims_ft": "10.2' x 12.0'"
+    },
+    {
+      "number": "108",
+      "name": "Full Guest / Office Bathroom 1 w/ Walk-In Tile Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 57.0,
+      "approx_clear_dims_ft": "6.6' x 8.7'"
+    },
+    {
+      "number": "109",
+      "name": "Owner's Wing Private Laundry Room #2",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 59.0,
+      "approx_clear_dims_ft": "6.6' x 9.0'"
+    },
+    {
+      "number": "110",
+      "name": "Bedroom 2 En-Suite (North-West Wing)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 184.0,
+      "approx_clear_dims_ft": "14.9' x 12.3'"
+    },
+    {
+      "number": "111",
+      "name": "En-Suite Bathroom 2 w/ Walk-In Shower, Private WC & Walk-In Closet 2",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 124.0,
+      "approx_clear_dims_ft": "7.5' x 16.5'"
+    },
+    {
+      "number": "112",
+      "name": "Bedroom 3 En-Suite (South-West Wing)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 209.0,
+      "approx_clear_dims_ft": "12.4' x 16.8'"
+    },
+    {
+      "number": "113",
+      "name": "En-Suite Bathroom 3 w/ Walk-In Shower, Private WC & Walk-In Closet 3",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 98.0,
+      "approx_clear_dims_ft": "5.8' x 16.8'"
+    },
+    {
+      "number": "114",
+      "name": "Showcase Two-Bay Collector Garage & Workshop (Twin 16'x8' Full-View Glass Overhead Doors)",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1.0",
+      "area_sqft": 1546.0,
+      "approx_clear_dims_ft": "44.6' x 38.8'"
+    },
+    {
+      "number": "115",
+      "name": "Covered Front Arrival Terrace Framing Symmetrical Glass Pavilion",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 274.0,
+      "approx_clear_dims_ft": "40.1' x 6.8'"
+    },
+    {
+      "number": "116",
+      "name": "L-Shaped Covered Rear Patio & W10x49 Steel-Framed Outdoor Pavilion",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 576.0,
+      "approx_clear_dims_ft": "63.8' x 12.8'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Center Vaulted Glass Pavilion: 40'x27' Great Room (25'-3\" Vault), Two-Sided Fireplace, Dining & Chef's Kitchen w/ 13.5' Stone Waterfall Island",
+    "East Private Owner's & Office Wing: 22'x17' Vaulted Master Suite, Soaking-Tub & Dark-Marble Spa Bath, Illuminated Walnut Closet, 10'x12' Office, Full Guest Bath 1 & Owner's Laundry",
+    "West En-Suite Bedrooms & Service Wing: En-Suite Bedrooms 2 & 3 w/ Walk-In Closets & Tile Showers, 7'x10' Walk-In Pantry & 12'x29' Mudroom/Main Laundry",
+    "West Collector Garage Wing: 44'x39' (1,612 SF gross / 1,546 SF clear) Showcase Two-Bay Garage & Workshop w/ Twin 16'x8' Full-View Glass Doors",
+    "Covered Indoor-Outdoor Terraces: 40'x7' (274 SF) Covered Front Arrival Porch + 576 SF L-Shaped W10x49 Steel-Framed Covered Rear Patio Pavilion"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_01_Exterior_South_Front_Pavilion_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_02_Exterior_SouthWest_Front_Garage_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_03_Exterior_SouthEast_Front_Pavilion_3Q_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_04_Exterior_NorthEast_Rear_Patio_Pavilion_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_05_Exterior_NorthWest_Rear_Golden_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_06_Front_Covered_Pavilion_Glass_Entry.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_07_Vaulted_Great_Room_Foyer_Reveal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_08_Living_Lounge_Two_Sided_Fireplace.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_09_Chefs_Kitchen_Waterfall_Island_Overview.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_10_Chefs_Kitchen_Pro_Range_Aisle.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_11_Mudroom_Lockers_and_Laundry_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_12_Showcase_Two_Bay_Glass_Collector_Garage.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_13_Vaulted_Master_Bedroom_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_14_Master_EnSuite_Spa_Bathroom.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_15_Covered_Rear_Patio_Pavilion_Finale.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_01_Exterior_South_Front_Pavilion_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_02_Exterior_SouthWest_Front_Garage_Wing_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_03_Exterior_SouthEast_Front_Pavilion_3Q_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_04_Exterior_NorthEast_Rear_Patio_Pavilion_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_05_Exterior_NorthWest_Rear_Golden_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_06_Front_Covered_Pavilion_Glass_Entry.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_07_Vaulted_Great_Room_Foyer_Reveal.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_08_Living_Lounge_Two_Sided_Fireplace.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_09_Chefs_Kitchen_Waterfall_Island_Overview.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_10_Chefs_Kitchen_Pro_Range_Aisle.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_11_Mudroom_Lockers_and_Laundry_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_12_Showcase_Two_Bay_Glass_Collector_Garage.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_13_Vaulted_Master_Bedroom_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_14_Master_EnSuite_Spa_Bathroom.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_15_Covered_Rear_Patio_Pavilion_Finale.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 3226,
+        "garage_sqft": 1612,
+        "porch_sqft": 850,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Floor_Plan_Level_1.png"
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "bedrooms",
-   "value": "3",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "bathrooms",
-   "value": "4",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "footprint",
-   "value": "122'-8\" x 54'-6\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "ridge_height",
-   "value": "26'-0\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "hero_video_reel_url",
-   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_FullHouse_Marketing_Enscape_v1.mp4",
-   "type": "url"
-  }
- ],
- "pricing_inputs": {
-  "study_set_pdf_usd": 2500.0,
-  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-  "full_engineered_steel_cd_total_usd": 9678.0,
+  "filter_style": "contemporary",
+  "shopify_handle": "the-laiken-barndominium-plan",
   "variants": [
-   {
-    "option1": "Architectural Study Set (PDF)",
-    "price": "2500.00",
-    "sku": "BH-LAIKEN-STUDY-V1",
-    "requires_shipping": false
-   },
-   {
-    "option1": "Full Engineered Steel CD Package",
-    "price": "9678.00",
-    "sku": "BH-LAIKEN-FULLCD-V1",
-    "requires_shipping": false
-   }
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440784638009"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440784670777"
+    }
   ]
- },
- "room_schedule": [
-  {
-   "number": "101",
-   "name": "Vaulted Great Room, Dining & Chef's Kitchen Pavilion (13.5' Waterfall Island & 2-Sided Fireplace)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 1091.0,
-   "approx_clear_dims_ft": "40.2' x 27.2'"
-  },
-  {
-   "number": "102",
-   "name": "Walk-In Pantry w/ Custom Walnut Shelving & Prep Counter",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 71.0,
-   "approx_clear_dims_ft": "7.1' x 10.1'"
-  },
-  {
-   "number": "103",
-   "name": "Mudroom Bench Lockers, Tall Storage & Main Laundry Suite #1",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 321.0,
-   "approx_clear_dims_ft": "12.3' x 28.8'"
-  },
-  {
-   "number": "104",
-   "name": "Vaulted Master Bedroom Retreat w/ Panoramic Glass Sliders",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 366.0,
-   "approx_clear_dims_ft": "22.1' x 16.6'"
-  },
-  {
-   "number": "105",
-   "name": "Master En-Suite Spa Bathroom (Freestanding Tub, Dark Marble Rain Shower, Dual Vanities & WC)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 145.0,
-   "approx_clear_dims_ft": "11.5' x 12.6'"
-  },
-  {
-   "number": "106",
-   "name": "Master Walk-In Wardrobe w/ Illuminated Custom Walnut Built-Ins",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 121.0,
-   "approx_clear_dims_ft": "12.0' x 10.1'"
-  },
-  {
-   "number": "107",
-   "name": "Private Home Office / Study w/ Independent Front-Porch French Doors",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 122.0,
-   "approx_clear_dims_ft": "10.2' x 12.0'"
-  },
-  {
-   "number": "108",
-   "name": "Full Guest / Office Bathroom 1 w/ Walk-In Tile Shower",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 57.0,
-   "approx_clear_dims_ft": "6.6' x 8.7'"
-  },
-  {
-   "number": "109",
-   "name": "Owner's Wing Private Laundry Room #2",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 59.0,
-   "approx_clear_dims_ft": "6.6' x 9.0'"
-  },
-  {
-   "number": "110",
-   "name": "Bedroom 2 En-Suite (North-West Wing)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 184.0,
-   "approx_clear_dims_ft": "14.9' x 12.3'"
-  },
-  {
-   "number": "111",
-   "name": "En-Suite Bathroom 2 w/ Walk-In Shower, Private WC & Walk-In Closet 2",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 124.0,
-   "approx_clear_dims_ft": "7.5' x 16.5'"
-  },
-  {
-   "number": "112",
-   "name": "Bedroom 3 En-Suite (South-West Wing)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 209.0,
-   "approx_clear_dims_ft": "12.4' x 16.8'"
-  },
-  {
-   "number": "113",
-   "name": "En-Suite Bathroom 3 w/ Walk-In Shower, Private WC & Walk-In Closet 3",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 98.0,
-   "approx_clear_dims_ft": "5.8' x 16.8'"
-  },
-  {
-   "number": "114",
-   "name": "Showcase Two-Bay Collector Garage & Workshop (Twin 16'x8' Full-View Glass Overhead Doors)",
-   "zone_type": "enclosed_garage",
-   "level": "Level 1.0",
-   "area_sqft": 1546.0,
-   "approx_clear_dims_ft": "44.6' x 38.8'"
-  },
-  {
-   "number": "115",
-   "name": "Covered Front Arrival Terrace Framing Symmetrical Glass Pavilion",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 274.0,
-   "approx_clear_dims_ft": "40.1' x 6.8'"
-  },
-  {
-   "number": "116",
-   "name": "L-Shaped Covered Rear Patio & W10x49 Steel-Framed Outdoor Pavilion",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 576.0,
-   "approx_clear_dims_ft": "63.8' x 12.8'"
-  }
- ],
- "plan_zone_labels": [
-  "Center Vaulted Glass Pavilion: 40'x27' Great Room (25'-3\" Vault), Two-Sided Fireplace, Dining & Chef's Kitchen w/ 13.5' Stone Waterfall Island",
-  "East Private Owner's & Office Wing: 22'x17' Vaulted Master Suite, Soaking-Tub & Dark-Marble Spa Bath, Illuminated Walnut Closet, 10'x12' Office, Full Guest Bath 1 & Owner's Laundry",
-  "West En-Suite Bedrooms & Service Wing: En-Suite Bedrooms 2 & 3 w/ Walk-In Closets & Tile Showers, 7'x10' Walk-In Pantry & 12'x29' Mudroom/Main Laundry",
-  "West Collector Garage Wing: 44'x39' (1,612 SF gross / 1,546 SF clear) Showcase Two-Bay Garage & Workshop w/ Twin 16'x8' Full-View Glass Doors",
-  "Covered Indoor-Outdoor Terraces: 40'x7' (274 SF) Covered Front Arrival Porch + 576 SF L-Shaped W10x49 Steel-Framed Covered Rear Patio Pavilion"
- ],
- "media_assets": {
-  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_FullHouse_Marketing_Enscape_v1.mp4",
-  "raw_walkthrough_money_shots_v1_wide": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_01_Exterior_South_Front_Pavilion_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_02_Exterior_SouthWest_Front_Garage_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_03_Exterior_SouthEast_Front_Pavilion_3Q_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_04_Exterior_NorthEast_Rear_Patio_Pavilion_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_05_Exterior_NorthWest_Rear_Golden_Elevation_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_06_Front_Covered_Pavilion_Glass_Entry.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_07_Vaulted_Great_Room_Foyer_Reveal.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_08_Living_Lounge_Two_Sided_Fireplace.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_09_Chefs_Kitchen_Waterfall_Island_Overview.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_10_Chefs_Kitchen_Pro_Range_Aisle.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_11_Mudroom_Lockers_and_Laundry_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_12_Showcase_Two_Bay_Glass_Collector_Garage.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_13_Vaulted_Master_Bedroom_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_14_Master_EnSuite_Spa_Bathroom.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/bases/Laiken_Base_15_Covered_Rear_Patio_Pavilion_Finale.png"
-  ],
-  "enhanced_standalone_money_shots": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_01_Exterior_South_Front_Pavilion_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_02_Exterior_SouthWest_Front_Garage_Wing_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_03_Exterior_SouthEast_Front_Pavilion_3Q_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_04_Exterior_NorthEast_Rear_Patio_Pavilion_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_05_Exterior_NorthWest_Rear_Golden_Elevation_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_06_Front_Covered_Pavilion_Glass_Entry.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_07_Vaulted_Great_Room_Foyer_Reveal.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_08_Living_Lounge_Two_Sided_Fireplace.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_09_Chefs_Kitchen_Waterfall_Island_Overview.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_10_Chefs_Kitchen_Pro_Range_Aisle.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_11_Mudroom_Lockers_and_Laundry_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_12_Showcase_Two_Bay_Glass_Collector_Garage.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_13_Vaulted_Master_Bedroom_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_14_Master_EnSuite_Spa_Bathroom.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Enhanced_15_Covered_Rear_Patio_Pavilion_Finale.png"
-  ],
-  "floorplans": [
-   {
-    "level": "Level 1",
-    "living_sqft": 3226,
-    "garage_sqft": 1612,
-    "porch_sqft": 850,
-    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_Floor_Plan_Level_1.png"
-   }
-  ]
- },
- "filter_style": "contemporary"
 }

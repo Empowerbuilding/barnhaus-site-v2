@@ -1,365 +1,378 @@
 {
- "schema_version": "barnhaus.catalog_shopify_data.v1",
- "plan_name": "Mystique",
- "slug": "mystique",
- "plan_code": "BH-MYS-3085",
- "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Mystique\\Mystique.rvt",
- "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Mystique\\Mystique - Marketing Test.rvt",
- "stories": 1,
- "archetype": "Single-Story Modern Ranch & Luxury Timber-Stone Barndominium w/ Cut-Limestone Center Gable, Heavy-Timber King-Post Truss, Vaulted Wide-Plank Wood Great Room, Multi-Slide Rear Patio Glass Wall, Chef's Waterfall-Island Kitchen & 8'x16' Walk-In Pantry, 3 All-En-Suite Bedrooms, Dedicated Vaulted Office, Locker Mudroom & 3-Car Side-Load Garage",
- "sqft_breakdown": {
-  "living_sqft_total": 3085,
-  "level1_living_sqft": 3085,
-  "level2_living_sqft": 0,
-  "net_interior_room_sum_sqft": 2650,
-  "garage_enclosed_sqft": 969,
-  "total_enclosed_sqft": 4054,
-  "porch_and_deck_sqft": 885,
-  "front_covered_porch_sqft": 237,
-  "rear_covered_outdoor_kitchen_porch_sqft": 648,
-  "covered_carport_sqft": 0,
-  "ground_footprint_under_roof_sqft": 4939,
-  "total_under_roof_sqft": 4939
- },
- "program_counts": {
-  "bedrooms": 3,
-  "bedrooms_note": "3 All-En-Suite Bedrooms (14'x18' Primary Suite w/ His & Hers Walk-In Closets + 14'x13' Guest/In-Law En-Suite Bed 1 + 12'x13' En-Suite Bed 2) + Dedicated 9'x7' Vaulted Front Home Office",
-  "full_bathrooms": 3,
-  "half_bathrooms": 1,
-  "bathrooms_display": "3.5 Bathrooms (Primary Spa Bath w/ Dual Vanities, Walk-In Shower & Private WC + Bed 1 Walk-In Shower En-Suite + Bed 2 Full En-Suite + Hallway Guest Powder Bath)",
-  "garage_bays": 3,
-  "garage_bays_note": "969 SF Gross / 886 SF Clear (24'x38', 11' Ceiling) 3-Car Side-Load Garage w/ Three Matte-Charcoal Glass-Lite Overhead Doors & Curved Asphalt Motor Court",
-  "window_count": 36,
-  "door_count": 36,
-  "lighting_fixture_count": 281,
-  "casework_element_count": 107,
-  "plumbing_fixture_count": 22
- },
- "envelope_dimensions": {
-  "overall_footprint_display": "106'-4\" x 67'-1\"",
-  "overall_footprint_with_eaves_note": "106'-4\" x 67'-1\" structural wall envelope (109'-11\" x 69'-8\" overall roof overhang & covered porch envelope; Study Set also includes optional detached 2-story Shop/Gym/Loft outbuilding)",
-  "overall_width_ft": 106.36,
-  "overall_depth_ft": 67.12,
-  "ridge_height_display": "25'-11\"",
-  "ridge_height_ft": 25.9,
-  "levels": [
-   {
-    "id": 722610,
-    "name": "Level 1.0",
-    "elevation": 0.0
-   }
-  ]
- },
- "architectural_features": {
-  "structural_system": "Barnhaus Engineered Structural Steel & Hybrid Framing + Natural Light-Gray Cut Texas Limestone Center Gable/Plinths/Wainscot, Deep Espresso Dark-Walnut Horizontal Wood Lap Siding, Matte-Charcoal Vertical Board-and-Batten Accent Gables, Matte-Charcoal Standing-Seam Metal Roof & Exposed Heavy-Timber Trusses",
-  "vaulted_33x35_wide_plank_wood_great_room_and_multi_slide_rear_glass_wall": true,
-  "statement_glass_pivot_entry_door_and_vaulted_front_home_office": true,
-  "chefs_12ft_waterfall_island_kitchen_coffee_bar_and_8x16_walk_in_prep_pantry": true,
-  "three_all_ensuite_bedroom_suites_plus_guest_powder_room": true,
-  "primary_retreat_with_spa_bath_and_dual_his_and_hers_walk_in_closets_with_makeup_vanity": true,
-  "locker_mudroom_laundry_suite_and_oversized_24x38_side_load_3_car_garage": true
- },
- "shopify_tags": [
-  "Single Story",
-  "Modern Ranch",
-  "Barndominium",
-  "Limestone and Timber",
-  "3 Bedrooms",
-  "All En-Suite Bedrooms",
-  "Home Office",
-  "3 Car Garage",
-  "Side Load Garage",
-  "Walk-In Pantry",
-  "Vaulted Wood Ceiling",
-  "Multi-Slide Glass Wall",
-  "3000+ Sq Ft Living",
-  "Under 5000 Sq Ft Under Roof"
- ],
- "shopify_metafields": [
-  {
-   "namespace": "barnhaus",
-   "key": "living_sqft",
-   "value": "3085",
-   "type": "number_integer"
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "Mystique",
+  "slug": "mystique",
+  "plan_code": "BH-MYS-3085",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\Mystique\\Mystique.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\Mystique\\Mystique - Marketing Test.rvt",
+  "stories": 1,
+  "archetype": "Single-Story Modern Ranch & Luxury Timber-Stone Barndominium w/ Cut-Limestone Center Gable, Heavy-Timber King-Post Truss, Vaulted Wide-Plank Wood Great Room, Multi-Slide Rear Patio Glass Wall, Chef's Waterfall-Island Kitchen & 8'x16' Walk-In Pantry, 3 All-En-Suite Bedrooms, Dedicated Vaulted Office, Locker Mudroom & 3-Car Side-Load Garage",
+  "sqft_breakdown": {
+    "living_sqft_total": 3085,
+    "level1_living_sqft": 3085,
+    "level2_living_sqft": 0,
+    "net_interior_room_sum_sqft": 2650,
+    "garage_enclosed_sqft": 969,
+    "total_enclosed_sqft": 4054,
+    "porch_and_deck_sqft": 885,
+    "front_covered_porch_sqft": 237,
+    "rear_covered_outdoor_kitchen_porch_sqft": 648,
+    "covered_carport_sqft": 0,
+    "ground_footprint_under_roof_sqft": 4939,
+    "total_under_roof_sqft": 4939
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level1_living_sqft",
-   "value": "3085",
-   "type": "number_integer"
+  "program_counts": {
+    "bedrooms": 3,
+    "bedrooms_note": "3 All-En-Suite Bedrooms (14'x18' Primary Suite w/ His & Hers Walk-In Closets + 14'x13' Guest/In-Law En-Suite Bed 1 + 12'x13' En-Suite Bed 2) + Dedicated 9'x7' Vaulted Front Home Office",
+    "full_bathrooms": 3,
+    "half_bathrooms": 1,
+    "bathrooms_display": "3.5 Bathrooms (Primary Spa Bath w/ Dual Vanities, Walk-In Shower & Private WC + Bed 1 Walk-In Shower En-Suite + Bed 2 Full En-Suite + Hallway Guest Powder Bath)",
+    "garage_bays": 3,
+    "garage_bays_note": "969 SF Gross / 886 SF Clear (24'x38', 11' Ceiling) 3-Car Side-Load Garage w/ Three Matte-Charcoal Glass-Lite Overhead Doors & Curved Asphalt Motor Court",
+    "window_count": 36,
+    "door_count": 36,
+    "lighting_fixture_count": 281,
+    "casework_element_count": 107,
+    "plumbing_fixture_count": 22
   },
-  {
-   "namespace": "barnhaus",
-   "key": "level2_living_sqft",
-   "value": "0",
-   "type": "number_integer"
+  "envelope_dimensions": {
+    "overall_footprint_display": "106'-4\" x 67'-1\"",
+    "overall_footprint_with_eaves_note": "106'-4\" x 67'-1\" structural wall envelope (109'-11\" x 69'-8\" overall roof overhang & covered porch envelope; Study Set also includes optional detached 2-story Shop/Gym/Loft outbuilding)",
+    "overall_width_ft": 106.36,
+    "overall_depth_ft": 67.12,
+    "ridge_height_display": "25'-11\"",
+    "ridge_height_ft": 25.9,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "porch_carport_sqft",
-   "value": "885",
-   "type": "number_integer"
+  "architectural_features": {
+    "structural_system": "Barnhaus Engineered Structural Steel & Hybrid Framing + Natural Light-Gray Cut Texas Limestone Center Gable/Plinths/Wainscot, Deep Espresso Dark-Walnut Horizontal Wood Lap Siding, Matte-Charcoal Vertical Board-and-Batten Accent Gables, Matte-Charcoal Standing-Seam Metal Roof & Exposed Heavy-Timber Trusses",
+    "vaulted_33x35_wide_plank_wood_great_room_and_multi_slide_rear_glass_wall": true,
+    "statement_glass_pivot_entry_door_and_vaulted_front_home_office": true,
+    "chefs_12ft_waterfall_island_kitchen_coffee_bar_and_8x16_walk_in_prep_pantry": true,
+    "three_all_ensuite_bedroom_suites_plus_guest_powder_room": true,
+    "primary_retreat_with_spa_bath_and_dual_his_and_hers_walk_in_closets_with_makeup_vanity": true,
+    "locker_mudroom_laundry_suite_and_oversized_24x38_side_load_3_car_garage": true
   },
-  {
-   "namespace": "barnhaus",
-   "key": "garage_sqft",
-   "value": "969",
-   "type": "number_integer"
+  "shopify_tags": [
+    "Single Story",
+    "Modern Ranch",
+    "Barndominium",
+    "Limestone and Timber",
+    "3 Bedrooms",
+    "All En-Suite Bedrooms",
+    "Home Office",
+    "3 Car Garage",
+    "Side Load Garage",
+    "Walk-In Pantry",
+    "Vaulted Wood Ceiling",
+    "Multi-Slide Glass Wall",
+    "3000+ Sq Ft Living",
+    "Under 5000 Sq Ft Under Roof"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "3085",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "3085",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "0",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "885",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "garage_sqft",
+      "value": "969",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "4939",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "3",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "3.5",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "106'-4\" x 67'-1\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "25'-11\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_FullHouse_Marketing_Enscape_v1.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 9255.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-MYSTIQUE-STUDY-V1",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "9255.00",
+        "sku": "BH-MYSTIQUE-FULLCD-V1",
+        "requires_shipping": false
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "total_under_roof_sqft",
-   "value": "4939",
-   "type": "number_integer"
+  "room_schedule": [
+    {
+      "number": "101",
+      "name": "Vaulted Wide-Plank Wood Great Room, Living, Dining & Chef's Waterfall-Island Kitchen",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 990.5,
+      "approx_clear_dims_ft": "32.6' x 35.4'"
+    },
+    {
+      "number": "102",
+      "name": "Walk-In Chef's Prep Pantry w/ Wraparound Counter, Drawers, Open Shelving & Freezer Alcove",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 176.1,
+      "approx_clear_dims_ft": "7.8' x 16.0'"
+    },
+    {
+      "number": "103",
+      "name": "Vaulted Front Home Office / Study w/ Exposed Wood Ceiling & Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 81.8,
+      "approx_clear_dims_ft": "9.0' x 7.4'"
+    },
+    {
+      "number": "104",
+      "name": "Guest Powder Bathroom (1/2 Bath)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 34.9,
+      "approx_clear_dims_ft": "6.9' x 5.1'"
+    },
+    {
+      "number": "105",
+      "name": "Mudroom & Laundry Suite w/ Built-In Lockers, Bench, Utility Sink & Dog-Run Door",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 156.4,
+      "approx_clear_dims_ft": "14.9' x 8.9'"
+    },
+    {
+      "number": "106",
+      "name": "Dedicated Mechanical & Storage Room",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 64.6,
+      "approx_clear_dims_ft": "7.8' x 10.4'"
+    },
+    {
+      "number": "107",
+      "name": "West Bedroom Wing Gallery Hallway",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 91.8,
+      "approx_clear_dims_ft": "21.2' x 5.8'"
+    },
+    {
+      "number": "108",
+      "name": "Primary King Bedroom Retreat (11' Ceiling)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 225.6,
+      "approx_clear_dims_ft": "14.4' x 18.2'"
+    },
+    {
+      "number": "109",
+      "name": "Primary En-Suite Spa Bathroom (Dual Custom Vanities, Walk-In Tiled Shower & Private WC)",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 145.2,
+      "approx_clear_dims_ft": "8.7' x 17.1'"
+    },
+    {
+      "number": "110",
+      "name": "Hers Primary Walk-In Dressing Closet w/ Built-In Makeup Vanity",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 95.5,
+      "approx_clear_dims_ft": "10.4' x 9.2'"
+    },
+    {
+      "number": "111",
+      "name": "His Primary Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 59.0,
+      "approx_clear_dims_ft": "8.7' x 6.8'"
+    },
+    {
+      "number": "112",
+      "name": "Bedroom 1 — Guest / In-Law En-Suite Retreat w/ Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 208.2,
+      "approx_clear_dims_ft": "13.5' x 13.5'"
+    },
+    {
+      "number": "113",
+      "name": "Bathroom 1 — Guest / In-Law En-Suite Full Bath w/ Walk-In Tiled Shower",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 80.7,
+      "approx_clear_dims_ft": "12.5' x 6.5'"
+    },
+    {
+      "number": "114",
+      "name": "Bedroom 2 — Private En-Suite Retreat w/ Walk-In Closet",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 168.9,
+      "approx_clear_dims_ft": "11.6' x 12.7'"
+    },
+    {
+      "number": "115",
+      "name": "Bathroom 2 — Private En-Suite Full Tub/Shower Bath",
+      "zone_type": "conditioned_interior",
+      "level": "Level 1.0",
+      "area_sqft": 71.3,
+      "approx_clear_dims_ft": "5.3' x 8.3'"
+    },
+    {
+      "number": "116",
+      "name": "3-Car Side-Load Collector Garage (11' Ceiling & 3 Glass-Lite Carriage Doors)",
+      "zone_type": "enclosed_garage",
+      "level": "Level 1.0",
+      "area_sqft": 886.0,
+      "approx_clear_dims_ft": "23.8' x 38.1'"
+    },
+    {
+      "number": "117",
+      "name": "Vaulted Covered Front Entry Porch w/ Stone Column Plinths & Pivot Entry Door",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 236.8,
+      "approx_clear_dims_ft": "32.4' x 7.6'"
+    },
+    {
+      "number": "118",
+      "name": "Vaulted Covered Rear Outdoor Living Patio w/ Multi-Slide Glass Wall",
+      "zone_type": "covered_porch",
+      "level": "Level 1.0",
+      "area_sqft": 648.3,
+      "approx_clear_dims_ft": "32.4' x 20.0'"
+    }
+  ],
+  "plan_zone_labels": [
+    "Central Vaulted Gathering Core: 33'x35' Wide-Plank Wood Ceiling Great Room, Black-Tile Fireplace w/ Built-Ins, Dining, 12' Waterfall-Island Kitchen, Coffee Bar & 9'x7' Vaulted Front Office",
+    "Culinary, Mudroom & Garage Wing: 8'x16' Walk-In Chef's Prep Pantry, Freezer Alcove, Dedicated Mechanical Room, 15'x9' Bench-Locker Mudroom/Laundry & 24'x38' Side-Load 3-Car Garage",
+    "Private West Bedroom Wing: 14'x18' Primary Suite w/ Spa Bath & Dual His/Hers Walk-In Closets (Makeup Vanity), 14'x13' In-Law/Guest En-Suite Bed 1, 12'x13' En-Suite Bed 2 & Powder Bath",
+    "Vaulted Covered Outdoor Living (885 SF): 32'x8' Covered Front Entry Porch w/ Pivot Door + 32'x20' Vaulted Covered Rear Patio Connected via Multi-Slide Glass Wall"
+  ],
+  "media_assets": {
+    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_FullHouse_Marketing_Enscape_v1.mp4",
+    "raw_walkthrough_money_shots_v1_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_01_Exterior_SouthEast_Front_Right_Gable_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_02_Exterior_South_Front_Limestone_Gable_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_03_Exterior_SouthWest_Front_Left_Porch_Wing_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_04_Exterior_East_3Car_Garage_Driveway_Court_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_05_Exterior_NorthWest_Rear_Vaulted_Patio_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_06_Exterior_North_Rear_Covered_Patio_Glass_Wall_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_07_Front_Covered_Porch_and_Pivot_Entry_Approach.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_08_Grand_Vaulted_Great_Room_and_Kitchen_Panorama.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_09_Dedicated_Front_Home_Office_Study.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_10_Vaulted_Great_Room_Fireplace_and_Built_Ins.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_11_Chefs_Kitchen_12ft_Waterfall_Island_and_Range_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_12_Walk_In_Chefs_Prep_Pantry_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_13_Mudroom_Custom_Lockers_and_Laundry_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_14_Primary_King_Bedroom_Suite_Retreat.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_15_Primary_Spa_Bathroom_Double_Vanity_and_Shower.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_16_Covered_Rear_Patio_and_Multi_Slide_Glass_Wall.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_01_Exterior_SouthEast_Front_Right_Gable_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_02_Exterior_South_Front_Limestone_Gable_Elevation_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_03_Exterior_SouthWest_Front_Left_Porch_Wing_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_04_Exterior_East_3Car_Garage_Driveway_Court_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_05_Exterior_NorthWest_Rear_Vaulted_Patio_Hero_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_06_Exterior_North_Rear_Covered_Patio_Glass_Wall_60FOV.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_07_Front_Covered_Porch_and_Pivot_Entry_Approach.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_08_Grand_Vaulted_Great_Room_and_Kitchen_Panorama.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_09_Dedicated_Front_Home_Office_Study.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_10_Vaulted_Great_Room_Fireplace_and_Built_Ins.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_11_Chefs_Kitchen_12ft_Waterfall_Island_and_Range_Wall.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_12_Walk_In_Chefs_Prep_Pantry_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_13_Mudroom_Custom_Lockers_and_Laundry_Suite.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_14_Primary_King_Bedroom_Suite_Retreat.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_15_Primary_Spa_Bathroom_Double_Vanity_and_Shower.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 3085,
+        "garage_sqft": 969,
+        "porch_sqft": 885,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Floor_Plan_Level_1.png"
+      }
+    ]
   },
-  {
-   "namespace": "barnhaus",
-   "key": "bedrooms",
-   "value": "3",
-   "type": "number_integer"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "bathrooms",
-   "value": "3.5",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "footprint",
-   "value": "106'-4\" x 67'-1\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "ridge_height",
-   "value": "25'-11\"",
-   "type": "single_line_text_field"
-  },
-  {
-   "namespace": "barnhaus",
-   "key": "hero_video_reel_url",
-   "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_FullHouse_Marketing_Enscape_v1.mp4",
-   "type": "url"
-  }
- ],
- "pricing_inputs": {
-  "study_set_pdf_usd": 2500.0,
-  "full_engineered_steel_cd_per_living_sf_usd": 3.0,
-  "full_engineered_steel_cd_total_usd": 9255.0,
+  "filter_style": "rustic",
+  "shopify_handle": "the-mystique-barndominium-plan",
   "variants": [
-   {
-    "option1": "Architectural Study Set (PDF)",
-    "price": "2500.00",
-    "sku": "BH-MYSTIQUE-STUDY-V1",
-    "requires_shipping": false
-   },
-   {
-    "option1": "Full Engineered Steel CD Package",
-    "price": "9255.00",
-    "sku": "BH-MYSTIQUE-FULLCD-V1",
-    "requires_shipping": false
-   }
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "51440789553209"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "2200.00",
+      "vid": "51440789585977"
+    }
   ]
- },
- "room_schedule": [
-  {
-   "number": "101",
-   "name": "Vaulted Wide-Plank Wood Great Room, Living, Dining & Chef's Waterfall-Island Kitchen",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 990.5,
-   "approx_clear_dims_ft": "32.6' x 35.4'"
-  },
-  {
-   "number": "102",
-   "name": "Walk-In Chef's Prep Pantry w/ Wraparound Counter, Drawers, Open Shelving & Freezer Alcove",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 176.1,
-   "approx_clear_dims_ft": "7.8' x 16.0'"
-  },
-  {
-   "number": "103",
-   "name": "Vaulted Front Home Office / Study w/ Exposed Wood Ceiling & Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 81.8,
-   "approx_clear_dims_ft": "9.0' x 7.4'"
-  },
-  {
-   "number": "104",
-   "name": "Guest Powder Bathroom (1/2 Bath)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 34.9,
-   "approx_clear_dims_ft": "6.9' x 5.1'"
-  },
-  {
-   "number": "105",
-   "name": "Mudroom & Laundry Suite w/ Built-In Lockers, Bench, Utility Sink & Dog-Run Door",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 156.4,
-   "approx_clear_dims_ft": "14.9' x 8.9'"
-  },
-  {
-   "number": "106",
-   "name": "Dedicated Mechanical & Storage Room",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 64.6,
-   "approx_clear_dims_ft": "7.8' x 10.4'"
-  },
-  {
-   "number": "107",
-   "name": "West Bedroom Wing Gallery Hallway",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 91.8,
-   "approx_clear_dims_ft": "21.2' x 5.8'"
-  },
-  {
-   "number": "108",
-   "name": "Primary King Bedroom Retreat (11' Ceiling)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 225.6,
-   "approx_clear_dims_ft": "14.4' x 18.2'"
-  },
-  {
-   "number": "109",
-   "name": "Primary En-Suite Spa Bathroom (Dual Custom Vanities, Walk-In Tiled Shower & Private WC)",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 145.2,
-   "approx_clear_dims_ft": "8.7' x 17.1'"
-  },
-  {
-   "number": "110",
-   "name": "Hers Primary Walk-In Dressing Closet w/ Built-In Makeup Vanity",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 95.5,
-   "approx_clear_dims_ft": "10.4' x 9.2'"
-  },
-  {
-   "number": "111",
-   "name": "His Primary Walk-In Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 59.0,
-   "approx_clear_dims_ft": "8.7' x 6.8'"
-  },
-  {
-   "number": "112",
-   "name": "Bedroom 1 \u2014 Guest / In-Law En-Suite Retreat w/ Walk-In Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 208.2,
-   "approx_clear_dims_ft": "13.5' x 13.5'"
-  },
-  {
-   "number": "113",
-   "name": "Bathroom 1 \u2014 Guest / In-Law En-Suite Full Bath w/ Walk-In Tiled Shower",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 80.7,
-   "approx_clear_dims_ft": "12.5' x 6.5'"
-  },
-  {
-   "number": "114",
-   "name": "Bedroom 2 \u2014 Private En-Suite Retreat w/ Walk-In Closet",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 168.9,
-   "approx_clear_dims_ft": "11.6' x 12.7'"
-  },
-  {
-   "number": "115",
-   "name": "Bathroom 2 \u2014 Private En-Suite Full Tub/Shower Bath",
-   "zone_type": "conditioned_interior",
-   "level": "Level 1.0",
-   "area_sqft": 71.3,
-   "approx_clear_dims_ft": "5.3' x 8.3'"
-  },
-  {
-   "number": "116",
-   "name": "3-Car Side-Load Collector Garage (11' Ceiling & 3 Glass-Lite Carriage Doors)",
-   "zone_type": "enclosed_garage",
-   "level": "Level 1.0",
-   "area_sqft": 886.0,
-   "approx_clear_dims_ft": "23.8' x 38.1'"
-  },
-  {
-   "number": "117",
-   "name": "Vaulted Covered Front Entry Porch w/ Stone Column Plinths & Pivot Entry Door",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 236.8,
-   "approx_clear_dims_ft": "32.4' x 7.6'"
-  },
-  {
-   "number": "118",
-   "name": "Vaulted Covered Rear Outdoor Living Patio w/ Multi-Slide Glass Wall",
-   "zone_type": "covered_porch",
-   "level": "Level 1.0",
-   "area_sqft": 648.3,
-   "approx_clear_dims_ft": "32.4' x 20.0'"
-  }
- ],
- "plan_zone_labels": [
-  "Central Vaulted Gathering Core: 33'x35' Wide-Plank Wood Ceiling Great Room, Black-Tile Fireplace w/ Built-Ins, Dining, 12' Waterfall-Island Kitchen, Coffee Bar & 9'x7' Vaulted Front Office",
-  "Culinary, Mudroom & Garage Wing: 8'x16' Walk-In Chef's Prep Pantry, Freezer Alcove, Dedicated Mechanical Room, 15'x9' Bench-Locker Mudroom/Laundry & 24'x38' Side-Load 3-Car Garage",
-  "Private West Bedroom Wing: 14'x18' Primary Suite w/ Spa Bath & Dual His/Hers Walk-In Closets (Makeup Vanity), 14'x13' In-Law/Guest En-Suite Bed 1, 12'x13' En-Suite Bed 2 & Powder Bath",
-  "Vaulted Covered Outdoor Living (885 SF): 32'x8' Covered Front Entry Porch w/ Pivot Door + 32'x20' Vaulted Covered Rear Patio Connected via Multi-Slide Glass Wall"
- ],
- "media_assets": {
-  "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_FullHouse_Marketing_Enscape_v1.mp4",
-  "raw_walkthrough_money_shots_v1_wide": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_01_Exterior_SouthEast_Front_Right_Gable_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_02_Exterior_South_Front_Limestone_Gable_Elevation_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_03_Exterior_SouthWest_Front_Left_Porch_Wing_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_04_Exterior_East_3Car_Garage_Driveway_Court_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_05_Exterior_NorthWest_Rear_Vaulted_Patio_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_06_Exterior_North_Rear_Covered_Patio_Glass_Wall_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_07_Front_Covered_Porch_and_Pivot_Entry_Approach.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_08_Grand_Vaulted_Great_Room_and_Kitchen_Panorama.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_09_Dedicated_Front_Home_Office_Study.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_10_Vaulted_Great_Room_Fireplace_and_Built_Ins.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_11_Chefs_Kitchen_12ft_Waterfall_Island_and_Range_Wall.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_12_Walk_In_Chefs_Prep_Pantry_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_13_Mudroom_Custom_Lockers_and_Laundry_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_14_Primary_King_Bedroom_Suite_Retreat.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_15_Primary_Spa_Bathroom_Double_Vanity_and_Shower.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/bases/Mystique_Base_16_Covered_Rear_Patio_and_Multi_Slide_Glass_Wall.png"
-  ],
-  "enhanced_standalone_money_shots": [
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_01_Exterior_SouthEast_Front_Right_Gable_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_02_Exterior_South_Front_Limestone_Gable_Elevation_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_03_Exterior_SouthWest_Front_Left_Porch_Wing_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_04_Exterior_East_3Car_Garage_Driveway_Court_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_05_Exterior_NorthWest_Rear_Vaulted_Patio_Hero_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_06_Exterior_North_Rear_Covered_Patio_Glass_Wall_60FOV.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_07_Front_Covered_Porch_and_Pivot_Entry_Approach.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_08_Grand_Vaulted_Great_Room_and_Kitchen_Panorama.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_09_Dedicated_Front_Home_Office_Study.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_10_Vaulted_Great_Room_Fireplace_and_Built_Ins.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_11_Chefs_Kitchen_12ft_Waterfall_Island_and_Range_Wall.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_12_Walk_In_Chefs_Prep_Pantry_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_13_Mudroom_Custom_Lockers_and_Laundry_Suite.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_14_Primary_King_Bedroom_Suite_Retreat.png",
-   "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Enhanced_15_Primary_Spa_Bathroom_Double_Vanity_and_Shower.png"
-  ],
-  "floorplans": [
-   {
-    "level": "Level 1",
-    "living_sqft": 3085,
-    "garage_sqft": 969,
-    "porch_sqft": 885,
-    "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_Floor_Plan_Level_1.png"
-   }
-  ]
- },
- "filter_style": "rustic"
 }
