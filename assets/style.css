@@ -577,3 +577,8 @@ body.bh-overlay-open #lb-make-it-yours{display:none!important}
 .mobile-menu a.mm-cta-outline:hover{border-color:#6B7280;color:#fff;background:none}
 .mobile-menu a.mm-cta-gold{text-align:center;background:linear-gradient(90deg,#B8860B,#966F09);color:#fff;font-weight:600;font-size:15px;padding:10px 20px;border-radius:10px;box-shadow:0 10px 15px -3px rgba(0,0,0,.3)}
 .mobile-menu a.mm-cta-gold:hover{background:linear-gradient(90deg,#966F09,#8B5A00);color:#fff}
+
+/* ============ v36: footer width parity with React pages (near-full-bleed card) ============ */
+footer>.wrap{max-width:none;padding:0 4px}
+@media(min-width:640px){footer>.wrap{padding:0 8px}}
+@media(min-width:1024px){footer>.wrap{padding:0 12px}}
