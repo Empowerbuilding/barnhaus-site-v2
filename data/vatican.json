@@ -241,7 +241,7 @@
     },
     {
       "number": "14",
-      "name": "Main-Floor Powder Bathroom (P Bath 1 \u2014 Half Bath)",
+      "name": "Main-Floor Powder Bathroom (P Bath 1 — Half Bath)",
       "zone_type": "conditioned_interior",
       "level": "Level 1.0",
       "area_sqft": 28.0,
@@ -410,9 +410,14 @@
   "shopify_handle": "the-vatican-modern-italian-farmhouse-7-bedrooms-4-5-bathrooms-multigenerational-house-plan",
   "variants": [
     {
-      "title": "PDF Plan Set",
+      "title": "PDF Study Set (Not For Construction)",
+      "price": "99.00",
+      "vid": "51441124606009"
+    },
+    {
+      "title": "PDF Construction Set",
       "price": "2200.00",
-      "vid": 45071136653369
+      "vid": "45071136653369"
     }
   ]
 }
