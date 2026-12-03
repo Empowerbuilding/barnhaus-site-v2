@@ -144,7 +144,8 @@ for plan in PLANS:
     # poster version bump for upgraded slugs
     if vb:
         html = html.replace(f'poster="/assets/plans/{slug}/hero.webp"', f'poster="/assets/plans/{slug}/hero.webp{vb}"')
-    gal = '\n'.join(
+    hero_line = f'          <img src="/assets/plans/{slug}/hero.webp{vb}" alt="{disp} — hero" class="zoomable" loading="lazy">'
+    gal = hero_line + '\n' + '\n'.join(
         f'          <img src="/assets/plans/{slug}/g{i:02d}.webp{vb}" alt="{disp} — view" class="zoomable" loading="lazy">'
         for i in range(1, gidx + 1))
     html = html.replace(GALLERY_REGION.replace('silverton', slug).replace('The Silverton', disp),
@@ -223,7 +224,7 @@ for plan in PLANS:
     assert html.count('</script>') == TPL.count('</script>'), f'{slug}: close drift'
     assert html.rstrip().endswith('</html>'), f'{slug}: truncated'
     zoom = html.count('class="zoomable"')
-    assert zoom == gidx + nfp, f'{slug}: zoomables {zoom} != {gidx + nfp}'
+    assert zoom == gidx + 1 + nfp, f'{slug}: zoomables {zoom} != {gidx + 1 + nfp}'  # +1 hero-first
     # quote balance on edited lines
     assert html.count('<source src=') == 1, f'{slug}: video source broken'
     assert 'poster="/assets/plans/' + slug + '/hero.webp' in html, f'{slug}: poster broken'

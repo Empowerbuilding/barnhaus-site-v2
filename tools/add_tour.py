@@ -89,7 +89,8 @@ for plan in PLANS:
     html = html.replace('BH-SLV-4735 · Modern', f'{code} · {slabel}')
     html = html.replace('silverton', slug)
     # gallery
-    gal = '\n'.join(
+    hero_line = f'          <img src="/assets/plans/{slug}/hero.webp" alt="{disp} — hero" class="zoomable" loading="lazy">'
+    gal = hero_line + '\n' + '\n'.join(
         f'          <img src="/assets/plans/{slug}/g{i:02d}.webp" alt="{disp} — view" class="zoomable" loading="lazy">'
         for i in range(1, gidx + 1))
     html = html.replace(GALLERY_REGION, '<div class="gallery">\n' + gal + '\n        </div>', 1)
@@ -144,7 +145,7 @@ for plan in PLANS:
     assert html.count('</script>') == TPL.count('</script>'), f'{slug}: close drift'
     assert html.rstrip().endswith('</html>'), f'{slug}: truncated'
     zoom_count = html.count('class="zoomable"')
-    expected_zoom = gidx + len(fps)
+    expected_zoom = gidx + 1 + len(fps)  # +1 hero-first (Mitch standing rule)
     assert zoom_count == expected_zoom, f'{slug}: zoomables {zoom_count} != {expected_zoom}'
     os.makedirs(f'{SITE}/plans/{slug}', exist_ok=True)
     open(f'{SITE}/plans/{slug}/index.html', 'w').write(html)
