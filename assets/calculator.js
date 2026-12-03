@@ -352,3 +352,18 @@ var CALC_MODAL_HTML = "<div id=\"calc-modal\" style=\"display:none; position:fix
           });
         }
         
+/* ===== smart sticky panel (12/2): panel taller than viewport -> pin its BOTTOM
+   (buy buttons stay reachable) instead of top-pinning with the CTA cut off ===== */
+(function(){
+  var p = document.querySelector('aside.panel');
+  if(!p) return;
+  function upd(){
+    if(window.innerWidth < 960){ p.style.top = ''; return; }
+    var h = p.offsetHeight, vh = window.innerHeight;
+    p.style.top = (h + 120 > vh) ? (vh - h - 24) + 'px' : '96px';
+  }
+  upd();
+  window.addEventListener('resize', upd);
+  window.addEventListener('load', upd);
+  setTimeout(upd, 800);
+})();
