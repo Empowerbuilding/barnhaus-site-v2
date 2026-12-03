@@ -527,7 +527,7 @@ document.querySelectorAll('.player').forEach(function(p){
   var p = (price && price.childNodes[0]) ? price.childNodes[0].textContent.trim() : '';
   var bar = document.createElement('div');
   bar.className = 'buybar';
-  bar.innerHTML = '<div class="bb-price"><b>' + p + '</b><button type="button" class="bb-book">or book a free session &rarr;</button></div><a class="btn-gold card-btn bb-btn" href="' + btn.href + '">Buy ' + p + '</a>';
+  bar.innerHTML = '<div class="bb-price"><span style="display:block;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9a855a;">' + label + '</span><b>' + p + '</b><button type="button" class="bb-book">or book a free session &rarr;</button></div><a class="btn-gold card-btn bb-btn" href="' + btn.href + '">Buy ' + p + '</a>';
   document.body.appendChild(bar);
   var bbk = bar.querySelector('.bb-book');
   if (bbk) bbk.addEventListener('click', function(){ if (window.openBookModal) openBookModal(window.BH_CALC_PLAN ? 'plan_' + window.BH_CALC_PLAN.key + '_buybar' : 'buybar'); });
