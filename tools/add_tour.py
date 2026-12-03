@@ -175,13 +175,8 @@ for plan in PLANS:
             <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6 6.5 3.5a1.7 1.7 0 0 0-2.4 0L3 4.6a1.7 1.7 0 0 0 0 2.4L5.5 9.5"/><path d="M15 6l2.5-2.5a1.7 1.7 0 0 1 2.4 0l1.1 1.1a1.7 1.7 0 0 1 0 2.4L18.5 9.5"/><path d="m9 15-2.5 2.5a1.7 1.7 0 0 1-2.4 0L3 16.4"/><path d="M15 15l2.5 2.5a1.7 1.7 0 0 0 2.4 0l1.1-1.1"/><path d="M2 12h20"/></svg><b>{baths_chip}</b><span>Baths</span></div>
             <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7l-2 5z"/><path d="M4 12h16"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><b>{pc['garage_bays']}-Car</b><span>Garage</span></div>
           </div>
-          <div class="price-row">
-            <div class="price-main"><b>$99</b><span>Study Set · instant download</span></div>
-            <div class="price-alt"><span><b>$2,200</b> · Full Set</span><span><b>from $500</b> · Modify</span></div>
-          </div>
           <div class="card-ctas">
             <a class="btn-gold card-btn" href="plans/{slug}/">View Plan</a>
-            <a class="txtlink" href="plans/{slug}/">Need modifications? &rarr;</a>
           </div>
         </div>
       </article>

@@ -118,13 +118,8 @@ for slug in ORDER:
             <div class="spec">{ICON_BATH}<b>{baths}</b><span>Baths</span></div>
             <div class="spec">{ICON_CAR}<b>{car_v}</b><span>{car_l}</span></div>
           </div>
-          <div class="price-row">
-            <div class="price-main"><b>$99</b><span>Study Set · instant download</span></div>
-            <div class="price-alt"><b>$2,200</b>Construction Set</div>
-          </div>
           <div class="card-ctas">
             <a class="btn-gold card-btn" href="#{s}">View Plan</a>
-            <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>''')

@@ -276,16 +276,6 @@ def gen_card(r):
     if r["baths"]:
         specs += f'\n            <div class="spec">{BATH_SVG}<b>{r["baths"]}</b><span>Baths</span></div>'
     specs += f'\n            <div class="spec">{FRAME_SVG}<b>Steel</b><span>Frame</span></div>'
-    if sv and cv:
-        price_row = f'''<div class="price-row">
-            <div class="price-main"><b>{money(sv["price"])}</b><span>Study Set · instant download</span></div>
-            <div class="price-alt"><b>{money(cv["price"])}</b>Construction Set</div>
-          </div>'''
-    else:
-        v = r["variants"][0]
-        price_row = f'''<div class="price-row">
-            <div class="price-main"><b>{money(v["price"])}</b><span>Plan Set · instant download</span></div>
-          </div>'''
     return f'''      <article class="card" data-source="store">
         <a href="plans/{slug}/" class="card-img" aria-label="View {name}">
           <img src="/assets/plans/{slug}/hero.webp" alt="{name} — exterior" loading="lazy">
@@ -299,10 +289,8 @@ def gen_card(r):
           <p class="card-arch">{r["archetype"]}</p>
           <div class="specs">{specs}
           </div>
-          {price_row}
           <div class="card-ctas">
             <a class="btn-gold card-btn" href="plans/{slug}/">View Plan</a>
-            <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free &rarr;</a>
           </div>
         </div>
       </article>'''
