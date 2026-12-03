@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=25">
+<link rel="stylesheet" href="/assets/style.css?v=26">
 </head>
 <body class="pdp">
 
@@ -106,27 +106,33 @@
           <span class="feat">Texas Limestone Fireplace</span>
           <span class="feat">Chef Kitchen Waterfall Island</span>
         </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
+        <div class="buybox2">
+          <div class="bk-hero" onclick="openBookModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openBookModal()" title="Free 30-minute session with our design team">
+            <span class="bk-eyebrow">Start Here &middot; Free</span>
+            <h3 class="bk-head">Book a Free Design Session</h3>
+            <p class="bk-sub">30 minutes with our design team &mdash; plan fit, your land, budget &amp; modifications.</p>
+            <span class="bk-btn">Book My Free Session &rarr;</span>
           </div>
-          <div class="rung">
+          <div class="bx-label">Buy the plans</div>
+          <a class="buyrow" href="https://store.barnhaussteelbuilders.com/cart/51440801742905:1">
+            <div class="t">PDF Study Set<em class="pop">Most Popular</em><span>Instant download</span></div>
+            <div class="p">$99 <b class="arr">&rarr;</b></div>
+          </a>
+          <a class="buyrow" href="https://store.barnhaussteelbuilders.com/cart/51440801775673:1">
             <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
+            <div class="p">$2,200 <b class="arr">&rarr;</b></div>
+          </a>
+          <div class="bx-label">Make it yours</div>
+          <div class="toolrow" onclick="openModModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openModModal()" title="Talk through your modifications with the Design Concierge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></svg>
+            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed &middot; from $500</span></div>
+            <b class="arr">&rarr;</b>
           </div>
-          <div class="rung custom modrung" onclick="openModModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openModModal()" title="Talk through your modifications with the Design Concierge">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed — talk it through with our concierge &rarr;</span></div>
-            <div class="p">from $500 &rarr;</div>
+          <div class="toolrow" onclick="openCalcModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openCalcModal()" title="Free instant build-cost estimate for this plan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h8M8 18h4"/></svg>
+            <div class="t">Estimate Your Build Cost<span>Free instant calculator for this plan</span></div>
+            <b class="arr">&rarr;</b>
           </div>
-          <div class="rung bookrung" onclick="openBookModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openBookModal()" title="Talk it through with our design team — free 30-minute session">
-            <div class="t">Book a Free Design Session<span>Not sure yet? Talk it through with our design team &rarr;</span></div>
-            <div class="p">Free &rarr;</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com/cart/51440801742905:1">Buy Study Set — $99</a>
-          <a class="btn-outline-dark card-btn" href="https://store.barnhaussteelbuilders.com/cart/51440801775673:1">Buy Construction Set — $2,200</a>
-          <a class="txtlink" href="#" onclick="openModModal(); return false;">Need modifications? &rarr;</a>
-          <a class="calc-cta" href="#" onclick="return openCalcModal()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h8M8 18h4"/></svg><span>Estimate your build cost — free tool</span><b class="arr">&rarr;</b></a>
           <div class="trust">
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
@@ -265,15 +271,15 @@ document.querySelectorAll('.player').forEach(function(p){
 });
 
 (function(){
-  var ladder = document.querySelector('.ladder');
-  var btn = document.querySelector('.ladder a.btn-gold');
+  var ladder = document.querySelector('.buybox2');
+  var btn = document.querySelector('.buybox2 a.buyrow');
   if(!ladder || !btn) return;
-  var rung = ladder.querySelector('.rung');
-  var price = rung ? rung.querySelector('.p') : null;
-  var t = rung ? rung.querySelector('.t') : null;
+  var rung = btn;
+  var price = rung.querySelector('.p');
+  var t = rung.querySelector('.t');
   var label = 'Plan Set';
   if(t && t.childNodes && t.childNodes[0]) label = t.childNodes[0].textContent.replace(/^PDF\s*/,'').trim() || 'Plan Set';
-  var p = price ? price.textContent.trim() : '';
+  var p = (price && price.childNodes[0]) ? price.childNodes[0].textContent.trim() : '';
   var bar = document.createElement('div');
   bar.className = 'buybar';
   bar.innerHTML = '<div class="bb-price"><b>' + p + '</b><span>' + label + ' · instant download</span></div><a class="btn-gold card-btn bb-btn" href="' + btn.href + '">Buy ' + p + '</a>';

@@ -468,3 +468,30 @@ body.bh-overlay-open #lb-make-it-yours{display:none!important}
 .sgrid .card{opacity:.62;filter:saturate(.72)}
 .sgrid .card:hover{opacity:.88;filter:saturate(.9)}
 .badge-soon{position:absolute;right:14px;bottom:12px;display:inline-flex;align-items:center;background:rgba(17,17,17,.82);backdrop-filter:blur(8px);color:var(--gold-bright);font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;padding:5px 11px;border-radius:999px;border:1px solid rgba(216,196,104,.4)}
+
+/* ===== buybox v2 (12/2 restructure: booking hero + clickable buy rows + tool tiles) ===== */
+.buybox2{padding:14px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(135deg,rgba(184,134,11,.12),rgba(150,111,9,.05));border:1px solid rgba(184,134,11,.35);border-radius:14px;margin-top:18px}
+.bk-hero{position:relative;padding:16px 16px 17px;border:1px solid rgba(218,165,32,.45);border-radius:12px;background:linear-gradient(160deg,rgba(218,165,32,.16),rgba(184,134,11,.05));cursor:pointer;outline:none;transition:border-color .2s,background .2s}
+.bk-hero:hover,.bk-hero:focus-visible{border-color:var(--gold-bright);background:linear-gradient(160deg,rgba(218,165,32,.22),rgba(184,134,11,.08))}
+.bk-eyebrow{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-bright);border:1px solid rgba(218,165,32,.4);border-radius:999px;padding:3px 9px;background:rgba(10,10,10,.35)}
+.bk-head{margin:9px 0 4px;font-size:19px;line-height:1.2;font-weight:800;color:#fff}
+.bk-sub{margin:0 0 12px;font-size:12px;line-height:1.5;color:var(--txt2)}
+.bk-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;background:linear-gradient(90deg,var(--gold),var(--gold2));color:#fff;font-weight:700;font-size:14px;border-radius:10px;transition:all .2s;box-shadow:0 10px 15px -6px rgba(0,0,0,.4)}
+.bk-hero:hover .bk-btn,.bk-hero:focus-visible .bk-btn{background:linear-gradient(90deg,var(--gold2),var(--gold3));transform:scale(1.01)}
+.bx-label{margin-top:4px;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--txt3)}
+.buyrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1px solid rgba(184,134,11,.35);border-radius:11px;background:rgba(10,10,10,.25);text-decoration:none;transition:border-color .2s,background .2s,transform .15s}
+.buyrow:hover{border-color:var(--gold-bright);background:rgba(184,134,11,.10);transform:translateY(-1px)}
+.buyrow .t{font-size:13px;font-weight:700;color:#fff}
+.buyrow .t span{display:block;font-size:11px;font-weight:500;color:var(--txt3);margin-top:1px}
+.buyrow .t .pop{display:inline-block;margin-left:7px;font-size:9px;font-weight:700;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#0d0d0d;background:linear-gradient(90deg,var(--gold-bright),var(--gold));border-radius:999px;padding:2px 7px;vertical-align:2px}
+.buyrow .p{display:flex;align-items:center;gap:7px;font-weight:800;font-size:16.5px;color:var(--gold-bright);white-space:nowrap}
+.buyrow .p .arr{font-weight:700;transition:transform .15s}
+.buyrow:hover .p .arr{transform:translateX(3px)}
+.toolrow{display:flex;align-items:center;gap:11px;padding:11px 13px;border:1px dashed rgba(184,134,11,.5);border-radius:11px;cursor:pointer;outline:none;transition:background .2s,border-color .2s}
+.toolrow:hover,.toolrow:focus-visible{background:rgba(184,134,11,.12);border-color:var(--gold-bright)}
+.toolrow svg{width:17px;height:17px;flex-shrink:0;color:var(--gold-bright)}
+.toolrow .t{font-size:12.5px;font-weight:700;color:var(--txt2)}
+.toolrow .t span{display:block;font-size:11px;font-weight:500;color:var(--txt3);margin-top:1px}
+.toolrow .arr{margin-left:auto;color:var(--gold-bright);font-weight:700}
+.toolrow:hover .t,.toolrow:focus-visible .t{color:#fff}
+.comingsoon-note{padding:12px 14px;border:1px solid rgba(184,134,11,.3);border-radius:11px;font-size:12px;line-height:1.5;color:var(--txt3);background:rgba(10,10,10,.25)}
