@@ -136,10 +136,43 @@ var CALC_MODAL_HTML = "<div id=\"calc-modal\" style=\"display:none; position:fix
           calcUpdate();
         }
 
+        // Attribution collector — catalog PDPs never load CRMTracking, so read
+        // URL params, the bh_* stashes (set by the booking script at page load),
+        // and the Meta pixel cookies. Mirrors openBookModal attribution. 12/3/26.
+        function calcAttr(){
+          try {
+            var qp = new URLSearchParams(location.search);
+            var ck = function(n){ var m = document.cookie.match(new RegExp('(^|;\\s*)'+n+'=([^;]+)')); return m ? decodeURIComponent(m[2]) : ''; };
+            var o = {
+              fbclid: qp.get('fbclid') || localStorage.getItem('bh_fbclid') || '',
+              fbp: ck('_fbp'),
+              fbc: ck('_fbc'),
+              anon: ck('bh_anon_id')
+            };
+            ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){
+              var v = qp.get(k) || sessionStorage.getItem('bh_'+k);
+              if (v) o[k] = v;
+            });
+            return o;
+          } catch(e) { return { fbclid:'', fbp:'', fbc:'', anon:'' }; }
+        }
         function openCalcModal(){
           document.getElementById('calc-modal').style.display = 'block';
           document.body.style.overflow = 'hidden';
           document.body.classList.add('bh-overlay-open');
+          try {
+            var bl = document.querySelector('#calc-modal a[href*="book/30-minute-consultation"]');
+            if (bl) {
+              var u = new URL(bl.href);
+              var a = calcAttr();
+              if (window.BH_CALC_PLAN && window.BH_CALC_PLAN.key) { u.searchParams.set('source', 'plan_' + window.BH_CALC_PLAN.key + '_calc'); u.searchParams.set('plan', window.BH_CALC_PLAN.title || ''); }
+              if (a.fbclid) u.searchParams.set('fbclid', a.fbclid);
+              if (a.fbp) u.searchParams.set('fbp', a.fbp);
+              if (a.fbc) u.searchParams.set('fbc', a.fbc);
+              ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){ if (a[k]) u.searchParams.set(k, a[k]); });
+              bl.href = u.href;
+            }
+          } catch(e) {}
           calcUpdate();
         }
         function closeCalcModal(){
@@ -313,10 +346,15 @@ var CALC_MODAL_HTML = "<div id=\"calc-modal\" style=\"display:none; position:fix
             source: 'plan_page_cost_calc',
             page_url: window.location.href,
             timestamp: new Date().toISOString(),
-            anonymous_id: window.CRMTracking?.getVisitorId() || '',
-            fbclid: window.CRMTracking?.getFbclid() || '',
-            fbp: (window.CRMTracking?.getFacebookCookies() || {}).fbp || '',
-            fbc: (window.CRMTracking?.getFacebookCookies() || {}).fbc || '',
+            anonymous_id: window.CRMTracking?.getVisitorId() || calcAttr().anon || '',
+            fbclid: window.CRMTracking?.getFbclid() || calcAttr().fbclid || '',
+            fbp: (window.CRMTracking?.getFacebookCookies() || {}).fbp || calcAttr().fbp || '',
+            fbc: (window.CRMTracking?.getFacebookCookies() || {}).fbc || calcAttr().fbc || '',
+            utm_source: calcAttr().utm_source || '',
+            utm_medium: calcAttr().utm_medium || '',
+            utm_campaign: calcAttr().utm_campaign || '',
+            utm_content: calcAttr().utm_content || '',
+            utm_term: calcAttr().utm_term || '',
             client_user_agent: navigator.userAgent,
             client_ip_address: ''
           };

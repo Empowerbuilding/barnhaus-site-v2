@@ -712,6 +712,8 @@ document.querySelectorAll('.player').forEach(function(p){
   var PRODUCT_HANDLE = 'the-ranch-view';
   var PRODUCT_TITLE = "The Ranch View";
   var CONCIERGE_BASE = 'https://modify.barnhaussteelbuilders.com';
+  // Attribution helper for the credit gate (same pattern as the booking modal). 12/3/26
+  function sdAttrib(){ try { var qp = new URLSearchParams(location.search); var ck = function(n){ var m = document.cookie.match(new RegExp('(^|;\\s*)'+n+'=([^;]+)')); return m ? m[2] : ''; }; var o = { fbclid: qp.get('fbclid') || localStorage.getItem('bh_fbclid') || '', fbp: ck('_fbp'), fbc: ck('_fbc') }; ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){ var v = qp.get(k) || sessionStorage.getItem('bh_'+k); if (v) o[k] = v; }); return o; } catch(e) { return {}; } }
 
   function getOrCreateAnonId() {
     var m = document.cookie.match(/(^|;\s*)bh_anon_id=([^;]+)/);
@@ -987,7 +989,10 @@ document.querySelectorAll('.player').forEach(function(p){
           consent_text_version: 'v1',
           project_type: r.projectType || undefined,
           budget_range: r.budgetRange || undefined,
-          consent_kit: r.showKitOffer ? r.kitConsent : false }) });
+          consent_kit: r.showKitOffer ? r.kitConsent : false,
+          fbclid: sdAttrib().fbclid || '', fbp: sdAttrib().fbp || '', fbc: sdAttrib().fbc || '',
+          utm_source: sdAttrib().utm_source || '', utm_medium: sdAttrib().utm_medium || '', utm_campaign: sdAttrib().utm_campaign || '',
+          utm_content: sdAttrib().utm_content || '', utm_term: sdAttrib().utm_term || '' }) });
       var data = await res.json();
       userEmail = email;
       localStorage.setItem(LS_EMAIL, email);
@@ -1073,6 +1078,6 @@ document.querySelectorAll('.player').forEach(function(p){
 </script>
 <script>window.BH_CALC_PLAN = {key: "ranch_view", title: "The Ranch View"};</script>
 <script src="/assets/floor-plans-data.js?v=2"></script>
-<script src="/assets/calculator.js?v=3"></script>
+<script src="/assets/calculator.js?v=4"></script>
 </body>
 </html>
