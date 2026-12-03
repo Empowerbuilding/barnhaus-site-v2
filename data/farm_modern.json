@@ -1,0 +1,43 @@
+{
+  "source": "shopify_store",
+  "slug": "farm_modern",
+  "name": "The Farm Modern",
+  "style": "Modern Farmhouse Barndominium",
+  "archetype": "Modern Farmhouse Barndominium Plan w/ 3,379 SF Living, 4 Bed / 3.5 Bath, Signature Silo, 4-Car Garage",
+  "beds": "4",
+  "baths": "3.5",
+  "sqft": "3379",
+  "feats": [
+    "Modern Farmhouse",
+    "Signature Silo",
+    "4-Car Garage",
+    "Outdoor Kitchen",
+    "Open Concept",
+    "Dual-System Frame"
+  ],
+  "video": {
+    "type": "youtube",
+    "id": "94KuP-BP7tA"
+  },
+  "handle": "farm-modern-barndominium-plan",
+  "store_url": "https://store.barnhaussteelbuilders.com/products/farm-modern-barndominium-plan",
+  "variants": [
+    {
+      "title": "PDF Study Set (Not for Construction)",
+      "price": "99.00",
+      "vid": "45935281864761"
+    },
+    {
+      "title": "PDF Construction Set",
+      "price": "1600.00",
+      "vid": "45935281897529"
+    },
+    {
+      "title": "Material Takeoffs",
+      "price": "199.00",
+      "vid": "45935355199545"
+    }
+  ],
+  "gallery_count": 9,
+  "filter_style": "farmhouse"
+}

@@ -1,0 +1,29 @@
+{
+  "source": "shopify_store",
+  "slug": "orlando",
+  "name": "The Orlando",
+  "style": "Industrial Modern Farmhouse",
+  "archetype": "Industrial Modern Farmhouse Plan w/ 1,939 SF Living, 3 Bed / 2.5 Bath, 2-Car Garage",
+  "beds": "3",
+  "baths": "2.5",
+  "sqft": "1939",
+  "feats": [
+    "Industrial Modern",
+    "Farmhouse",
+    "Open Concept",
+    "2-Car Garage",
+    "Two Patios"
+  ],
+  "video": null,
+  "handle": "the-orlando-barndominium-3-bedrooms-2-5-baths-1-939-sf-living-industrial-modern-farmhouse-design-blueprints",
+  "store_url": "https://store.barnhaussteelbuilders.com/products/the-orlando-barndominium-3-bedrooms-2-5-baths-1-939-sf-living-industrial-modern-farmhouse-design-blueprints",
+  "variants": [
+    {
+      "title": "Default Title",
+      "price": "1200.00",
+      "vid": "45071137243193"
+    }
+  ],
+  "gallery_count": 5,
+  "filter_style": "farmhouse"
+}

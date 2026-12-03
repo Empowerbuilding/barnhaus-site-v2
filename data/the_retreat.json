@@ -1,0 +1,398 @@
+{
+  "schema_version": "barnhaus.catalog_shopify_data.v1",
+  "plan_name": "The Retreat",
+  "slug": "the_retreat",
+  "plan_code": "BH-RET-4480",
+  "source_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Revit Files\\The Retreat\\The Retreat.rvt",
+  "working_rvt": "H:\\Shared drives\\Barnhaus\\Revit\\Revit\\Blueprint\\Marketing Test\\The Retreat\\The Retreat - Marketing Test.rvt",
+  "stories": 2,
+  "sqft_breakdown": {
+    "living_sqft_total": 4480,
+    "level1_living_sqft": 2669,
+    "level2_living_sqft": 1811,
+    "porch_and_portecochere_sqft": 4914,
+    "garage_enclosed_sqft": 0,
+    "total_under_roof_sqft": 9394
+  },
+  "program_counts": {
+    "bedrooms": 5,
+    "full_bathrooms": 2,
+    "half_bathrooms": 1,
+    "bathrooms_display": "2.5",
+    "window_count": 34,
+    "door_count": 25,
+    "lighting_fixture_count": 198,
+    "casework_element_count": 43,
+    "plumbing_fixture_count": 15
+  },
+  "envelope_dimensions": {
+    "overall_footprint_display": "93'-8\" x 105'-3\"",
+    "overall_width_ft": 0,
+    "overall_depth_ft": 0,
+    "ridge_height_display": "34'-1\"",
+    "ridge_height_ft": 0,
+    "levels": [
+      {
+        "id": 722610,
+        "name": "Level 1.0",
+        "elevation": 0.0
+      },
+      {
+        "id": 723660,
+        "name": "Level 2.0",
+        "elevation": 12.0
+      },
+      {
+        "id": 724245,
+        "name": "Level 3.00",
+        "elevation": 22.0
+      }
+    ]
+  },
+  "architectural_features": {
+    "structural_system": "Barnhaus Hybrid Structural Steel + Heavy Timber Trusses",
+    "wrap_around_porches": true,
+    "porte_cochere": true,
+    "two_story_vaulted_great_room": true,
+    "waterfall_kitchen_island": true,
+    "walk_in_butlers_pantry": true,
+    "gun_safe_vault_room": true,
+    "covered_outdoor_kitchen_and_fireplace": true,
+    "loft_overlook_balcony": true,
+    "walk_in_tile_showers": true
+  },
+  "shopify_tags": [
+    "5 Bedroom",
+    "2.5 Bath",
+    "Two Story",
+    "Wrap Around Porch",
+    "Porte Cochere",
+    "Gun Room",
+    "Butler Pantry",
+    "Outdoor Kitchen",
+    "Barnhaus Hybrid Steel",
+    "4000-5000 Sq Ft"
+  ],
+  "shopify_metafields": [
+    {
+      "namespace": "barnhaus",
+      "key": "living_sqft",
+      "value": "4480",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level1_living_sqft",
+      "value": "2669",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "level2_living_sqft",
+      "value": "1811",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "porch_carport_sqft",
+      "value": "4914",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "total_under_roof_sqft",
+      "value": "9394",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bedrooms",
+      "value": "5",
+      "type": "number_integer"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "bathrooms",
+      "value": "2.5",
+      "type": "number_decimal"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "footprint",
+      "value": "93'-8\" x 105'-3\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "ridge_height",
+      "value": "34'-1\"",
+      "type": "single_line_text_field"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "hero_video_reel_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Video_All4_Walkthrough_Reel_v6.mp4",
+      "type": "url"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "video_01_exterior_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Video_01_Exterior_Front_v6.mp4",
+      "type": "url"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "video_02_greatroom_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Video_02_Vaulted_GreatRoom_v6.mp4",
+      "type": "url"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "video_03_kitchen_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Video_03_Chefs_Kitchen_v6.mp4",
+      "type": "url"
+    },
+    {
+      "namespace": "barnhaus",
+      "key": "video_04_rear_porch_url",
+      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Video_04_Rear_Porch_Pavilion_v6.mp4",
+      "type": "url"
+    }
+  ],
+  "pricing_inputs": {
+    "study_set_pdf_usd": 2500.0,
+    "full_engineered_steel_cd_per_living_sf_usd": 3.0,
+    "full_engineered_steel_cd_total_usd": 13440.0,
+    "variants": [
+      {
+        "option1": "Architectural Study Set (PDF)",
+        "price": "2500.00",
+        "sku": "BH-RETREAT-STUDY-V5",
+        "requires_shipping": false
+      },
+      {
+        "option1": "Full Engineered Steel CD Package",
+        "price": "13440.00",
+        "sku": "BH-RETREAT-FULLCD-V5",
+        "requires_shipping": false
+      }
+    ]
+  },
+  "room_schedule": [
+    {
+      "id": 3573866,
+      "number": "241",
+      "name": "Room",
+      "level": "Level 1.0",
+      "area_sqft": 4396.9,
+      "approx_clear_dims_ft": "93.7' x 84.8'"
+    },
+    {
+      "id": 3546355,
+      "number": "225",
+      "name": "Room",
+      "level": "Level 1.0",
+      "area_sqft": 2668.7,
+      "approx_clear_dims_ft": "66.5' x 47.0'"
+    },
+    {
+      "id": 3769993,
+      "number": "250",
+      "name": "Room",
+      "level": "Level 1.0",
+      "area_sqft": 516.7,
+      "approx_clear_dims_ft": "25.7' x 20.3'"
+    },
+    {
+      "id": 3546369,
+      "number": "228",
+      "name": "Room",
+      "level": "Level 1.0",
+      "area_sqft": 205.4,
+      "approx_clear_dims_ft": "7.5' x 27.5'"
+    },
+    {
+      "id": 3618196,
+      "number": "246",
+      "name": "Room",
+      "level": "Level 1.0",
+      "area_sqft": 63.0,
+      "approx_clear_dims_ft": "9.1' x 6.9'"
+    },
+    {
+      "id": 3546363,
+      "number": "227",
+      "name": "Room",
+      "level": "Level 1.0",
+      "area_sqft": 51.3,
+      "approx_clear_dims_ft": "7.3' x 7.0'"
+    },
+    {
+      "id": 3546361,
+      "number": "226",
+      "name": "Room",
+      "level": "Level 1.0",
+      "area_sqft": 45.4,
+      "approx_clear_dims_ft": "6.5' x 7.0'"
+    },
+    {
+      "id": 3573870,
+      "number": "242",
+      "name": "Room",
+      "level": "Level 1.0",
+      "area_sqft": 38.0,
+      "approx_clear_dims_ft": "3.8' x 10.1'"
+    },
+    {
+      "id": 3546373,
+      "number": "229",
+      "name": "Room",
+      "level": "Level 1.0",
+      "area_sqft": 30.4,
+      "approx_clear_dims_ft": "4.3' x 7.1'"
+    },
+    {
+      "id": 3573872,
+      "number": "243",
+      "name": "Room",
+      "level": "Level 1.0",
+      "area_sqft": 19.2,
+      "approx_clear_dims_ft": "4.0' x 4.8'"
+    },
+    {
+      "id": 3636566,
+      "number": "249",
+      "name": "Room",
+      "level": "Level 1.0",
+      "area_sqft": 19.2,
+      "approx_clear_dims_ft": "4.0' x 4.8'"
+    },
+    {
+      "id": 3577368,
+      "number": "245",
+      "name": "Room",
+      "level": "Level 2.0",
+      "area_sqft": 685.0,
+      "approx_clear_dims_ft": "38.0' x 34.9'"
+    },
+    {
+      "id": 3577364,
+      "number": "244",
+      "name": "Room",
+      "level": "Level 2.0",
+      "area_sqft": 224.3,
+      "approx_clear_dims_ft": "19.1' x 11.7'"
+    },
+    {
+      "id": 3546834,
+      "number": "235",
+      "name": "Room",
+      "level": "Level 2.0",
+      "area_sqft": 146.5,
+      "approx_clear_dims_ft": "12.5' x 11.7'"
+    },
+    {
+      "id": 3546832,
+      "number": "234",
+      "name": "Room",
+      "level": "Level 2.0",
+      "area_sqft": 144.4,
+      "approx_clear_dims_ft": "12.3' x 11.7'"
+    },
+    {
+      "id": 3546830,
+      "number": "233",
+      "name": "Room",
+      "level": "Level 2.0",
+      "area_sqft": 140.5,
+      "approx_clear_dims_ft": "12.0' x 11.7'"
+    },
+    {
+      "id": 3546826,
+      "number": "231",
+      "name": "Room",
+      "level": "Level 2.0",
+      "area_sqft": 122.3,
+      "approx_clear_dims_ft": "10.4' x 11.7'"
+    },
+    {
+      "id": 3546842,
+      "number": "237",
+      "name": "Room",
+      "level": "Level 2.0",
+      "area_sqft": 59.1,
+      "approx_clear_dims_ft": "8.5' x 6.9'"
+    },
+    {
+      "id": 3546846,
+      "number": "239",
+      "name": "Room",
+      "level": "Level 2.0",
+      "area_sqft": 58.9,
+      "approx_clear_dims_ft": "8.5' x 6.9'"
+    },
+    {
+      "id": 3546844,
+      "number": "238",
+      "name": "Room",
+      "level": "Level 2.0",
+      "area_sqft": 28.6,
+      "approx_clear_dims_ft": "4.2' x 6.9'"
+    },
+    {
+      "id": 3631000,
+      "number": "248",
+      "name": "Room",
+      "level": "Level 2.0",
+      "area_sqft": 28.5,
+      "approx_clear_dims_ft": "4.2' x 6.8'"
+    },
+    {
+      "id": 3630998,
+      "number": "247",
+      "name": "Room",
+      "level": "Level 2.0",
+      "area_sqft": 25.9,
+      "approx_clear_dims_ft": "3.8' x 6.9'"
+    },
+    {
+      "id": 3546848,
+      "number": "240",
+      "name": "Room",
+      "level": "Level 2.0",
+      "area_sqft": 25.9,
+      "approx_clear_dims_ft": "3.8' x 6.9'"
+    }
+  ],
+  "plan_zone_labels": [],
+  "media_assets": {
+    "walkthrough_video_v8_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_FullHouse_Marketing_Enscape_v8_wide.mp4",
+    "raw_walkthrough_money_shots_v8_wide": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Marketing_01_FullExterior_v8_wide.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Marketing_02_RearPavilion_v8_wide.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Marketing_03_Kitchen_FullPan_v8_wide.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Marketing_04_ButlersPantry_v8_wide.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Marketing_05_Bath_WalkInShower_v8_wide.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Marketing_06_Upstairs_Suites_v8_wide.png"
+    ],
+    "enhanced_standalone_money_shots": [
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Render_01_Exterior_Front_v6.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Render_02_Vaulted_GreatRoom_v6.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Render_03_Chefs_Kitchen_v6.png",
+      "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_Render_04_Rear_Porch_Pavilion_v6.png"
+    ],
+    "floorplans": [
+      {
+        "level": "Level 1",
+        "living_sqft": 2669,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_FloorPlan_Level1_v6.png"
+      },
+      {
+        "level": "Level 2",
+        "living_sqft": 1811,
+        "url": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/retreat-shopify-20261129/Retreat_FloorPlan_Level2_v6.png"
+      }
+    ]
+  },
+  "filter_style": "hill_country"
+}
