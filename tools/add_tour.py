@@ -130,7 +130,7 @@ for plan in PLANS:
         rel_cards.append(f'          <img src="/assets/plans/{r}/hero.webp{rel_meta[r]["v"]}" alt="{rel_meta[r]["name"]}" loading="lazy">')
         rel_cards.append('          <div class="rc-body">')
         rel_cards.append(f'            <div class="rc-name">{rel_meta[r]["name"]}</div>')
-        rel_cards.append(f'            <div class="rc-meta"><span>{rel_meta[r]["code"]}</span><b>from $99</b></div>')
+        rel_cards.append(f'            <div class="rc-meta"><span>{rel_meta[r]["code"]}</span></div>')
         rel_cards.append('          </div>')
         rel_cards.append('        </a>')
     rel_new = '<div class="rel-grid">\n' + '\n'.join(rel_cards) + '\n    </div>\n  </div>\n</section>'

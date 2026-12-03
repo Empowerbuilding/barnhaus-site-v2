@@ -92,7 +92,7 @@ def rel_card(href, img, name, meta_l, meta_b):
             f'          <img src="/assets/plans/{href}/hero.webp{img}" alt="{name}" loading="lazy">\n'
             f'          <div class="rc-body">\n'
             f'            <div class="rc-name">{name}</div>\n'
-            f'            <div class="rc-meta"><span>{meta_l}</span><b>{meta_b}</b></div>\n'
+            f'            <div class="rc-meta"><span>{meta_l}</span></div>\n'
             f'          </div>\n'
             f'        </a>')
 

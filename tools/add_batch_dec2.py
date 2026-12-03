@@ -189,7 +189,7 @@ for plan in PLANS:
         rel_cards.append(f'          <img src="/assets/plans/{r}/hero.webp{ri["v"]}" alt="{ri["name"]}" loading="lazy">')
         rel_cards.append('          <div class="rc-body">')
         rel_cards.append(f'            <div class="rc-name">{ri["name"]}</div>')
-        rel_cards.append(f'            <div class="rc-meta"><span>{ri["code"]}</span><b>from $99</b></div>')
+        rel_cards.append(f'            <div class="rc-meta"><span>{ri["code"]}</span></div>')
         rel_cards.append('          </div>')
         rel_cards.append('        </a>')
     cur_rel = re.search(r'<div class="rel-grid">.*?</a>\n    </div>\n  </div>\n</section>', html, re.S).group(0)
