@@ -1963,14 +1963,11 @@ lb.addEventListener('click', function(){ lb.classList.remove('open'); });
 </script>
 
 <script>
-/* CRM page-view tracking (12/4/26): restores CRM visit visibility on catalog pages. Prod host only. */
+/* CRM page-view tracking (12/4/26 v2): restores CRM visit visibility on catalog pages. Prod host only. Parse-time insertion via document.write so tracking.js reads its own tag for site/endpoint — dynamically appended scripts lose the last-script race to the Cloudflare beacon. */
 (function(){
   var h=location.hostname;
   if(h!=='barnhaussteelbuilders.com'&&h!=='www.barnhaussteelbuilders.com'){return;}
-  var s=document.createElement('script');
-  s.src='https://crm.empowerbuilding.ai/tracking.js';
-  s.setAttribute('data-site','barnhaus');
-  document.body.appendChild(s);
+  document.write('<script src="https://crm.empowerbuilding.ai/tracking.js" data-site="barnhaus"></'+'script>');
 })();
 </script>
 </body>
