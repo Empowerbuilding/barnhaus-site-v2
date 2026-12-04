@@ -1060,5 +1060,16 @@ document.querySelectorAll('.player').forEach(function(p){
 <script>window.BH_CALC_PLAN = {key: "the-orlando-barndominium-3-bedrooms-2-5-baths-1-939-sf-living-industrial-modern-farmhouse-design-blueprints", title: "The Orlando"};</script>
 <script src="/assets/floor-plans-data.js?v=2"></script>
 <script src="/assets/calculator.js?v=4"></script>
+<script>
+/* CRM page-view tracking (12/4/26): restores CRM visit visibility on catalog pages. Prod host only. */
+(function(){
+  var h=location.hostname;
+  if(h!=='barnhaussteelbuilders.com'&&h!=='www.barnhaussteelbuilders.com'){return;}
+  var s=document.createElement('script');
+  s.src='https://crm.empowerbuilding.ai/tracking.js';
+  s.setAttribute('data-site','barnhaus');
+  document.body.appendChild(s);
+})();
+</script>
 </body>
 </html>
