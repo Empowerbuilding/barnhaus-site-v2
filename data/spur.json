@@ -152,7 +152,7 @@
     {
       "namespace": "barnhaus",
       "key": "hero_video_reel_url",
-      "value": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_FullHouse_Marketing_Enscape_v1.mp4",
+      "value": "https://media.barnhaussteelbuilders.com/opt/plans/spur-tour.mp4",
       "type": "url"
     }
   ],
@@ -305,7 +305,7 @@
     "Rear Outdoor Living Pavilion: Deep Covered Outdoor Pavilion w/ Built-In BBQ Kitchen & Bar Island, Vaulted Cedar Ceiling, and Direct Access to Sunlit Pool Deck"
   ],
   "media_assets": {
-    "walkthrough_video_v1_wide_mp4": "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/The_Spur_FullHouse_Marketing_Enscape_v1.mp4",
+    "walkthrough_video_v1_wide_mp4": "https://media.barnhaussteelbuilders.com/opt/plans/spur-tour.mp4",
     "raw_walkthrough_money_shots_v1_wide": [
       "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/bases/The_Spur_Base_01_Exterior_Front_Entry_South_60FOV.png",
       "https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/the_spur/bases/The_Spur_Base_02_Exterior_Front_Corner_SW_60FOV.png",
