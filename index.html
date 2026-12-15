@@ -386,7 +386,7 @@
           <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
         </div>
         <div class="nav-cta">
-          <a class="btn-outline-dark" href="https://barnhaussteelbuilders.com/cost-calculator">Cost Calculator</a>
+          <a class="btn-outline-dark" href="https://site.barnhaussteelbuilders.com/?source=site_nav">Site &amp; Plan Studio</a>
           <a class="btn-gold" href="https://barnhaussteelbuilders.com/contact">Get Started</a>
         </div>
       </div>
@@ -395,7 +395,7 @@
         <a href="https://barnhaussteelbuilders.com/our-process">Our Process</a>
         <a href="/" class="active">Plan Catalog</a>
         <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
-        <a class="mm-cta-outline" href="https://barnhaussteelbuilders.com/cost-calculator">Cost Calculator</a>
+        <a class="mm-cta-outline" href="https://site.barnhaussteelbuilders.com/?source=site_nav">Site &amp; Plan Studio</a>
         <a class="mm-cta-gold" href="https://barnhaussteelbuilders.com/contact">Get Started</a>
       </div>
     </div>
@@ -414,6 +414,11 @@
       <span class="chip"><span class="dot"></span>Instant PDF download</span>
       <span class="chip"><span class="dot"></span>First AI customization free</span>
           </div>
+    <!-- bh-studio-catalog -->
+    <div class="studio-cta" style="margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px">
+      <a class="btn-gold" href="https://site.barnhaussteelbuilders.com/?source=catalog" target="_blank" rel="noopener">Test-Fit a Plan on Your Land &rarr;</a>
+      <span style="font-size:13px;color:var(--txt3)">Free &middot; in the Site &amp; Plan Studio</span>
+    </div>
   </div>
 </header>
 
@@ -1816,6 +1821,7 @@
             <a href="https://barnhaussteelbuilders.com/our-process">Our Process</a>
             <a href="/">Plan Catalog</a>
             <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
+            <a href="https://site.barnhaussteelbuilders.com/?source=site_footer">Site &amp; Plan Studio</a>
             <a href="https://barnhaussteelbuilders.com/cost-calculator">Cost Calculator</a>
             <a href="https://barnhaussteelbuilders.com/contact">Contact Us</a>
           </div>
@@ -1932,12 +1938,12 @@ lb.addEventListener('click', function(){ lb.classList.remove('open'); });
     var u = new URL(BOOKING_URL);
     try{
       var qp = new URLSearchParams(location.search);
-      var fb = qp.get('fbclid') || localStorage.getItem('bh_fbclid');
+      var fb = qp.get('fbclid') || localStorage.getItem('bh_fbclid') || localStorage.getItem('fbclid');
       if (fb) u.searchParams.set('fbclid', fb);
       var fbpm = document.cookie.match(/_fbp=([^;]+)/); if (fbpm) u.searchParams.set('fbp', fbpm[1]);
       var fbcm = document.cookie.match(/_fbc=([^;]+)/); if (fbcm) u.searchParams.set('fbc', fbcm[1]);
       ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){
-        var v = qp.get(k) || sessionStorage.getItem('bh_'+k);
+        var v = qp.get(k) || sessionStorage.getItem('bh_'+k) || sessionStorage.getItem(k);
         if (v) u.searchParams.set(k, v);
       });
     }catch(e){}
@@ -1970,5 +1976,6 @@ lb.addEventListener('click', function(){ lb.classList.remove('open'); });
   document.write('<script src="https://crm.empowerbuilding.ai/tracking.js" data-site="barnhaus"></'+'script>');
 })();
 </script>
+<script src="/assets/studio-link.js?v=1" defer></script>
 </body>
 </html>

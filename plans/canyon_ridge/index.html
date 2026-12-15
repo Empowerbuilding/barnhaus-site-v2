@@ -177,6 +177,12 @@
             <p class="bk-sub">30 minutes with our design team &mdash; plan fit, your land, budget &amp; modifications.</p>
             <span class="bk-btn">Book My Free Session &rarr;</span>
           </div>
+          <!-- bh-studio-pdp -->
+          <a class="toolrow" href="https://site.barnhaussteelbuilders.com/?plan=canyon_ridge&amp;source=plan_canyon_ridge" target="_blank" rel="noopener" title="Open the Site &amp; Plan Studio with The Canyon Ridge loaded">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div class="t">Test-Fit The Canyon Ridge on Your Land<span>Free &middot; see setbacks, sunlight and budget on your own lot</span></div>
+            <b class="arr">&rarr;</b>
+          </a>
           <div class="bx-label">Buy the plans</div>
           <a class="buyrow" href="https://store.barnhaussteelbuilders.com/cart/51440737845305:1">
             <div class="t">PDF Study Set<em class="pop">Most Popular</em><span>Instant download</span></div>
@@ -312,6 +318,7 @@ function sfClose(){document.getElementById('sf-overlay').style.display='none';do
             <a href="https://barnhaussteelbuilders.com/our-process">Our Process</a>
             <a href="/">Plan Catalog</a>
             <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
+            <a href="https://site.barnhaussteelbuilders.com/?source=site_footer">Site &amp; Plan Studio</a>
             <a href="https://barnhaussteelbuilders.com/cost-calculator">Cost Calculator</a>
             <a href="https://barnhaussteelbuilders.com/contact">Contact Us</a>
           </div>
@@ -663,12 +670,12 @@ document.querySelectorAll('.player').forEach(function(p){
     var u = new URL(BOOKING_URL);
     try{
       var qp = new URLSearchParams(location.search);
-      var fb = qp.get('fbclid') || localStorage.getItem('bh_fbclid');
+      var fb = qp.get('fbclid') || localStorage.getItem('bh_fbclid') || localStorage.getItem('fbclid');
       if (fb) u.searchParams.set('fbclid', fb);
       var fbpm = document.cookie.match(/_fbp=([^;]+)/); if (fbpm) u.searchParams.set('fbp', fbpm[1]);
       var fbcm = document.cookie.match(/_fbc=([^;]+)/); if (fbcm) u.searchParams.set('fbc', fbcm[1]);
       ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){
-        var v = qp.get(k) || sessionStorage.getItem('bh_'+k);
+        var v = qp.get(k) || sessionStorage.getItem('bh_'+k) || sessionStorage.getItem(k);
         if (v) u.searchParams.set(k, v);
       });
     }catch(e){}
@@ -705,7 +712,7 @@ document.querySelectorAll('.player').forEach(function(p){
   var PRODUCT_TITLE = "Canyon Ridge";
   var CONCIERGE_BASE = 'https://modify.barnhaussteelbuilders.com';
   // Attribution helper for the credit gate (same pattern as the booking modal). 12/3/26
-  function sdAttrib(){ try { var qp = new URLSearchParams(location.search); var ck = function(n){ var m = document.cookie.match(new RegExp('(^|;\\s*)'+n+'=([^;]+)')); return m ? m[2] : ''; }; var o = { fbclid: qp.get('fbclid') || localStorage.getItem('bh_fbclid') || '', fbp: ck('_fbp'), fbc: ck('_fbc') }; ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){ var v = qp.get(k) || sessionStorage.getItem('bh_'+k); if (v) o[k] = v; }); return o; } catch(e) { return {}; } }
+  function sdAttrib(){ try { var qp = new URLSearchParams(location.search); var ck = function(n){ var m = document.cookie.match(new RegExp('(^|;\\s*)'+n+'=([^;]+)')); return m ? m[2] : ''; }; var o = { fbclid: qp.get('fbclid') || localStorage.getItem('bh_fbclid') || localStorage.getItem('fbclid') || '', fbp: ck('_fbp'), fbc: ck('_fbc') }; ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){ var v = qp.get(k) || sessionStorage.getItem('bh_'+k) || sessionStorage.getItem(k); if (v) o[k] = v; }); return o; } catch(e) { return {}; } }
 
   function getOrCreateAnonId() {
     var m = document.cookie.match(/(^|;\s*)bh_anon_id=([^;]+)/);
@@ -1079,5 +1086,6 @@ document.querySelectorAll('.player').forEach(function(p){
   document.write('<script src="https://crm.empowerbuilding.ai/tracking.js" data-site="barnhaus"></'+'script>');
 })();
 </script>
+<script src="/assets/studio-link.js?v=1" defer></script>
 </body>
 </html>
