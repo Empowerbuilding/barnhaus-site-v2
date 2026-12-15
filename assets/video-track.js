@@ -123,12 +123,13 @@
     };
   }
 
+  /* Sent with fetch and keepalive, so a report still goes out while the page is closing.
+     sendBeacon is not used on purpose: it always sends cookies, and the CRM then has to answer with
+     the site's own address instead of "*", which it does not do. */
   function post(payload) {
-    var text = JSON.stringify(payload);
     try {
-      if (navigator.sendBeacon) { navigator.sendBeacon(ENDPOINT, new Blob([text], { type: 'application/json' })); return; }
+      fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload), keepalive: true, credentials: 'omit' }).catch(function () {});
     } catch (e) {}
-    try { fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: text, keepalive: true }).catch(function () {}); } catch (e) {}
   }
 
   /* One report per reason, unless forced (the running totals have grown since). */
