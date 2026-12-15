@@ -198,6 +198,15 @@
       send(s, s.muted(), 'ended');
     });
     v.addEventListener('loadedmetadata', function () { if (isFinite(v.duration) && v.duration > 0) s.duration = v.duration; });
+
+    /* On the React pages this script loads a moment after the page. A video that is already playing
+       when the tracker arrives starts its session now (the first seconds are not counted). */
+    if (!v.paused && !v.ended) {
+      started(s);
+      s.lastTick = Date.now();
+      s.lastProgressAt = Date.now();
+      s.timer = setInterval(tick, 1000);
+    }
   }
 
   // ---------------------------------------------------------------- YouTube walkthroughs
