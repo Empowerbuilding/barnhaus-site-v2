@@ -983,7 +983,16 @@ document.querySelectorAll('.player').forEach(function(p){
   window.openModModal = function() {
     var ifr = document.getElementById('calc-iframe');
     if (!calcLoaded) {
-      ifr.src = CONCIERGE_BASE + '?mode=widget&handle=' + encodeURIComponent(PRODUCT_HANDLE);
+      // bh-concierge-attribution: send the visitor's campaign values with the widget link, as the
+      // booking tile does; the widget passes them to the CRM with the lead.
+      var ap = (typeof sdAttrib === 'function' ? sdAttrib() : {}) || {}, aq = [];
+      ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','fbp','fbc'].forEach(function(k){ if (ap[k]) aq.push(k + '=' + encodeURIComponent(ap[k])); });
+      var ag = new URLSearchParams(location.search).get('gclid') || '';
+      try { if (!ag) ag = sessionStorage.getItem('gclid') || ''; } catch (e) {}
+      if (ag) aq.push('gclid=' + encodeURIComponent(ag));
+      var an = (document.cookie.match(/(?:^|;\s*)bh_anon_id=([^;]+)/) || [])[1] || '';
+      if (an) aq.push('anonymous_id=' + encodeURIComponent(an));
+      ifr.src = CONCIERGE_BASE + '?mode=widget&handle=' + encodeURIComponent(PRODUCT_HANDLE) + (aq.length ? '&' + aq.join('&') : '');
       calcLoaded = true;
     }
     document.getElementById('calc-overlay').classList.add('active');
