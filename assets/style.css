@@ -359,6 +359,10 @@ body.pdp .detail-head h3{font-size:clamp(26px,4vw,40px)}
   #lb-compare-bar{bottom:80px!important}
 }
 
+/* v40: phones in landscape. The screen is too short there for the pill to sit under the photo,
+   so it covered the photo. Hidden in landscape on phone-height screens; it returns in portrait. (Mitch, 12/15) */
+@media (orientation:landscape) and (max-height:500px){#lb-make-it-yours{display:none!important}}
+
 /* v36: what's-included expandable under the buy rows */
 .setinfo{margin:10px 0 2px;border:1px solid rgba(184,134,11,.28);border-radius:10px;background:rgba(184,134,11,.05);overflow:hidden}
 .setinfo summary{cursor:pointer;list-style:none;padding:11px 14px;font-size:.8rem;font-weight:600;color:#E8C468;display:flex;align-items:center;gap:8px;user-select:none}
