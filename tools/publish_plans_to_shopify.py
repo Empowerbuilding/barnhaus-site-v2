@@ -88,6 +88,8 @@ def specs_line(d):
     baths = pc.get("bathrooms_display") or f"{pc.get('full_bathrooms', '?')} Bath"
     parts = []
     if living: parts.append(f"{living:,} Sq Ft Living")
+    storage = sq.get("storage_sqft")
+    if storage: parts.append(f"{storage:,} Sq Ft Storage")
     if garage: parts.append(f"{garage:,} Sq Ft Garage/Shop")
     if beds: parts.append(f"{beds} Bed")
     bs = bath_short(pc)
@@ -145,10 +147,11 @@ def build_body(slug, d, video_url):
     pc_baths = bath_short(pc) or "—"
     tags = d.get("shopify_tags", [])
     feat_line = ", ".join(tags[:6]) + "." if tags else ""
+    storage_line = f"<li><b>Storage:</b> {sq['storage_sqft']:,} Sq. Ft.</li>\n" if sq.get("storage_sqft") else ""
     key_specs = f"""<p><b>Key Specifications:</b></p>
 <ul>
 <li><b>Living Area:</b> {sq.get('living_sqft_total', '?'):,} Sq. Ft.</li>
-<li><b>Garage/Shop:</b> {sq.get('garage_enclosed_sqft', 0):,} Sq. Ft.</li>
+{storage_line}<li><b>Garage/Shop:</b> {sq.get('garage_enclosed_sqft', 0):,} Sq. Ft.</li>
 <li><b>Porches &amp; Decks:</b> {sq.get('porch_and_deck_sqft', 0):,} Sq. Ft.</li>
 <li><b>Total Under Roof:</b> {sq.get('total_under_roof_sqft', sq.get('total_enclosed_sqft', '?')):,} Sq. Ft.</li>
 <li><b>Bedrooms:</b> {pc.get('bedrooms', '?')}</li>

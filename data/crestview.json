@@ -8,7 +8,9 @@
   "stories": 2,
   "archetype": "Two-Story Gambrel Luxury Toy-Barn / Shouse Barndominium w/ 2,420 SF 4-Way Drive-Through RV & Auto Shop, Savaria Panoramic Glass Elevator, 1,062 SF Vaulted Bonus Loft, 40'x10' Covered Upper Balcony & Wraparound Porches",
   "sqft_breakdown": {
-    "living_sqft_total": 2616,
+    "living_sqft_total": 1304,
+    "storage_sqft": 1116,
+    "living_sqft_note": "Corrected 12/29/2026 on Mitch's word: 1,304 SF living and 1,116 SF storage. Until then living_sqft_total was 2,616 (98 + 1,375 + 1,143), which counted the Level 2 storage loft as living; the floor plan sheet names that room Storage. The level fields below are the earlier Revit gross figures and do not add up to the corrected total.",
     "level1_living_sqft": 98,
     "level2_living_sqft": 2518,
     "level2_main_residence_sqft": 1375,
@@ -84,14 +86,14 @@
     "2.5 Bathrooms",
     "Wraparound Porch",
     "Barnhaus Hybrid Steel",
-    "2500-3000 Sq Ft Living",
+    "1000-1500 Sq Ft Living",
     "5000+ Sq Ft Enclosed"
   ],
   "shopify_metafields": [
     {
       "namespace": "barnhaus",
       "key": "living_sqft",
-      "value": "2616",
+      "value": "1304",
       "type": "number_integer"
     },
     {
